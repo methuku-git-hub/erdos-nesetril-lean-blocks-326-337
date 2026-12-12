@@ -1,0 +1,42 @@
+module
+
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0000.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0032.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0064.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0096.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0128.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0160.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0192.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0224.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0256.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0288.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0320.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0352.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0384.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0416.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0448.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0480.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0512.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0544.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0576.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0608.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0640.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0672.Proofs
+public import EN.Certificate.ReplayFlagActions.Block326.Representatives0704.Proofs
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayFlagActions.Block326
+
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block326 VerifiedFlagAction
+
+def representatives : Array (Representative block root flagsPresent) :=
+  (#[Representatives0000.representativesPart, Representatives0032.representativesPart, Representatives0064.representativesPart, Representatives0096.representativesPart, Representatives0128.representativesPart, Representatives0160.representativesPart, Representatives0192.representativesPart, Representatives0224.representativesPart, Representatives0256.representativesPart, Representatives0288.representativesPart, Representatives0320.representativesPart, Representatives0352.representativesPart, Representatives0384.representativesPart, Representatives0416.representativesPart, Representatives0448.representativesPart, Representatives0480.representativesPart, Representatives0512.representativesPart, Representatives0544.representativesPart, Representatives0576.representativesPart, Representatives0608.representativesPart, Representatives0640.representativesPart, Representatives0672.representativesPart, Representatives0704.representativesPart]).flatten
+
+def fallbackRepresentative : Representative block root flagsPresent := Representatives0000.representative0
+
+end EN.Certificate.ReplayFlagActions.Block326
