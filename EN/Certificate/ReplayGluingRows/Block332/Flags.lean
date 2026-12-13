@@ -1,24 +1,24 @@
 module
 
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent000
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent001
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent002
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent003
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent004
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent005
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent006
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent007
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent008
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent009
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent010
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent011
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent012
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent013
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent014
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent015
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent016
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent017
-public import EN.Certificate.ReplayGluingRows.Block332.FlagPresent018
+public import ENReplay.Batches.PresentBlock332.B0000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 @[expose] public section
 
