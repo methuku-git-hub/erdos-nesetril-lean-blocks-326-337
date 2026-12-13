@@ -1,4 +1,5 @@
 module
+public import EN.Certificate.ReplayPackedRoutes
 
 public import EN.Certificate.ReplayFlagActions.Block329.Representatives
 public import EN.Certificate.ReplayFlagActions.Block329.Actions
@@ -509,5 +510,10 @@ def representativePages : Array (RepresentativePage block root flagsPresent) :=
   #[page0000, page0032, page0064, page0096, page0128, page0160, page0192, page0224, page0256, page0288, page0320, page0352, page0384, page0416, page0448, page0480, page0512, page0544, page0576, page0608, page0640, page0672, page0704, page0736, page0768, page0800, page0832, page0864, page0896, page0928, page0960, page0992, page1024, page1056, page1088, page1120, page1152, page1184, page1216, page1248, page1280, page1312, page1344, page1376, page1408, page1440, page1472, page1504, page1536, page1568, page1600, page1632, page1664, page1696, page1728, page1760, page1792, page1824, page1856, page1888, page1920, page1952, page1984, page2016, page2048, page2080, page2112, page2144, page2176, page2208, page2240, page2272, page2304, page2336, page2368, page2400, page2432, page2464, page2496, page2528, page2560, page2592, page2624, page2656, page2688, page2720, page2752, page2784, page2816, page2848, page2880, page2912, page2944, page2976, page3008, page3040, page3072, page3104, page3136, page3168, page3200, page3232, page3264, page3296, page3328, page3360, page3392, page3424, page3456, page3488, page3520, page3552, page3584, page3616, page3648, page3680, page3712, page3744, page3776, page3808]
 
 theorem fallbackCoordinates_eq : fallbackCoordinates = fallbackRepresentative.coordinates := rfl
+
+def packedImages : Fin 1 → ℕ := ![24518092279658966568414314597701213408390433952548128584801942859942137638563312552021093038874430434331689079780641272860602117345389390543006886728774263995089888168024305425769106869332635619776654523136725098957464657834696572421241376391169]
+
+theorem packedImages_eq : ∀ (g : Fin 1) (i : Fin 116),
+    packedImage 7 (packedImages g) i.val = (imageTable g)[i.val]! := by decide +kernel
 
 end EN.Certificate.ReplayFlagActions.Block329
