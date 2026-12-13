@@ -1,4 +1,5 @@
 module
+public import ENReplay.ReplayPlan326_337
 public import ENReplay.Coefficients.Block330UpperMerge08Part0000Slice000
 public import ENReplay.Coefficients.Block330UpperMerge08Part0000Slice017
 
@@ -12,13 +13,13 @@ set_option maxHeartbeats 80000000
 
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.source ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.source
-noncomputable def schedule : List (ℕ × ℕ) := [(464, 66), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (512, 0), (278, 0)]
+noncomputable def schedule : List (ℕ × ℕ × ℕ) := [(464, 66, 29122520011177258005723351916296491379285), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (512, 0, 0), (278, 0, 0)]
 noncomputable def rows : ReplayTerms := EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice000.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice001.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice002.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice003.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice004.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice005.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice006.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice007.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice008.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice009.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice010.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice011.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice012.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice013.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice014.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice015.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice016.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice017.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice018.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice019.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice020.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice021.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice022.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice023.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice024.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice025.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice026.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice027.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice028.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice029.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice030.rows ++ EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice031.rows
 
-theorem rowsMatch : mergeCollectedSlices replayPatternDescending schedule EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.rows EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.rows = rows := by
+theorem rowsMatch : ReplayPlan326_337.slices schedule EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.rows EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.rows = rows := by
   have leftEnd : EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.rows.drop 16102 = [] := List.drop_eq_nil_of_le (by decide +kernel)
   have rightEnd : EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.rows.drop 66 = [] := List.drop_eq_nil_of_le (by decide +kernel)
-  simp only [schedule, mergeCollectedSlices, List.drop_drop, List.drop_zero, List.take_zero, Nat.reduceAdd,
+  simp only [schedule, ReplayPlan326_337.slices, List.drop_drop, List.drop_zero, List.take_zero, Nat.reduceAdd,
     EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice000.checked,
     EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice001.checked,
     EN.Certificate.ReplayResidualRows.Block330UpperMerge08Part0000Slice002.checked,
@@ -54,11 +55,11 @@ theorem rowsMatch : mergeCollectedSlices replayPatternDescending schedule EN.Cer
 
 theorem checked : ReplayCoefficientsEq source rows :=
   (EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.checked.append EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.checked).trans
-    (replayCoefficientsEq_mergeSlices _ _ EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.rows EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.rows rows rowsMatch)
+    (ReplayPlan326_337.sliceCoefficients _ EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.rows EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.rows rows rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows :=
   (EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.keysMatch.append EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.keysMatch).trans
-    (replaySameKeys_mergeSlices _ _ EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.rows EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.rows rows rowsMatch)
+    (ReplayPlan326_337.sliceKeys _ EN.Certificate.ReplayResidualRows.Block330UpperMerge07Part0000.rows EN.Certificate.ReplayResidualRows.Block330UpperMerge03Part0016.rows rows rowsMatch)
 
 
 

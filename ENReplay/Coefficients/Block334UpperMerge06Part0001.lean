@@ -2,7 +2,6 @@ module
 meta import ENReplay.ReplayLiteral
 meta import ENReplay.KernelRfl
 public import ENReplay.Coefficients.Block334UpperMerge05Part0002
-public import ENReplay.Coefficients.Block334UpperMerge05Part0003
 
 @[expose] public section
 

@@ -8,7 +8,6 @@ public import ENReplay.Batches.ProofsBlock335.B0000
 
 
 
-public import ENReplay.Batches.ProofsBlock335.B0001
 
 
 
@@ -16,7 +15,6 @@ public import ENReplay.Batches.ProofsBlock335.B0001
 
 
 
-public import ENReplay.Batches.ProofsBlock335.B0002
 
 
 
