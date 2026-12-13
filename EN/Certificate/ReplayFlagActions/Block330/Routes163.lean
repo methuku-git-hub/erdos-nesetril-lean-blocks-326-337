@@ -24,7 +24,9 @@ abbrev RouteRow163Check (j : Fin 102) : Prop :=
 theorem RouteRow163OK : ∀ j : Fin 102, RouteRow163Check j :=
   Scan326_337.checkRow (w := 102) RouteRow163 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow163Reversals j == 1)
-    (163, 163 + j)) (by decide +kernel) (by decide +kernel)
+    (163, 163 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -40,7 +42,9 @@ abbrev RouteRow164Check (j : Fin 101) : Prop :=
 theorem RouteRow164OK : ∀ j : Fin 101, RouteRow164Check j :=
   Scan326_337.checkRow (w := 101) RouteRow164 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow164Reversals j == 1)
-    (164, 164 + j)) (by decide +kernel) (by decide +kernel)
+    (164, 164 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -56,7 +60,9 @@ abbrev RouteRow165Check (j : Fin 100) : Prop :=
 theorem RouteRow165OK : ∀ j : Fin 100, RouteRow165Check j :=
   Scan326_337.checkRow (w := 100) RouteRow165 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow165Reversals j == 1)
-    (165, 165 + j)) (by decide +kernel) (by decide +kernel)
+    (165, 165 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -72,7 +78,9 @@ abbrev RouteRow166Check (j : Fin 99) : Prop :=
 theorem RouteRow166OK : ∀ j : Fin 99, RouteRow166Check j :=
   Scan326_337.checkRow (w := 99) RouteRow166 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow166Reversals j == 1)
-    (166, 166 + j)) (by decide +kernel) (by decide +kernel)
+    (166, 166 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -99,7 +107,9 @@ abbrev RouteRow167Check (j : Fin 98) : Prop :=
 theorem RouteRow167OK : ∀ j : Fin 98, RouteRow167Check j :=
   Scan326_337.checkRow (w := 98) RouteRow167 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow167Reversals j == 1)
-    (167, 167 + j)) (by decide +kernel) (by decide +kernel)
+    (167, 167 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -115,7 +125,9 @@ abbrev RouteRow168Check (j : Fin 97) : Prop :=
 theorem RouteRow168OK : ∀ j : Fin 97, RouteRow168Check j :=
   Scan326_337.checkRow (w := 97) RouteRow168 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow168Reversals j == 1)
-    (168, 168 + j)) (by decide +kernel) (by decide +kernel)
+    (168, 168 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -131,7 +143,9 @@ abbrev RouteRow169Check (j : Fin 96) : Prop :=
 theorem RouteRow169OK : ∀ j : Fin 96, RouteRow169Check j :=
   Scan326_337.checkRow (w := 96) RouteRow169 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow169Reversals j == 1)
-    (169, 169 + j)) (by decide +kernel) (by decide +kernel)
+    (169, 169 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -147,7 +161,9 @@ abbrev RouteRow170Check (j : Fin 95) : Prop :=
 theorem RouteRow170OK : ∀ j : Fin 95, RouteRow170Check j :=
   Scan326_337.checkRow (w := 95) RouteRow170 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow170Reversals j == 1)
-    (170, 170 + j)) (by decide +kernel) (by decide +kernel)
+    (170, 170 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -174,7 +190,9 @@ abbrev RouteRow171Check (j : Fin 94) : Prop :=
 theorem RouteRow171OK : ∀ j : Fin 94, RouteRow171Check j :=
   Scan326_337.checkRow (w := 94) RouteRow171 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow171Reversals j == 1)
-    (171, 171 + j)) (by decide +kernel) (by decide +kernel)
+    (171, 171 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -190,7 +208,9 @@ abbrev RouteRow172Check (j : Fin 93) : Prop :=
 theorem RouteRow172OK : ∀ j : Fin 93, RouteRow172Check j :=
   Scan326_337.checkRow (w := 93) RouteRow172 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow172Reversals j == 1)
-    (172, 172 + j)) (by decide +kernel) (by decide +kernel)
+    (172, 172 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -206,7 +226,9 @@ abbrev RouteRow173Check (j : Fin 92) : Prop :=
 theorem RouteRow173OK : ∀ j : Fin 92, RouteRow173Check j :=
   Scan326_337.checkRow (w := 92) RouteRow173 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow173Reversals j == 1)
-    (173, 173 + j)) (by decide +kernel) (by decide +kernel)
+    (173, 173 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -222,7 +244,9 @@ abbrev RouteRow174Check (j : Fin 91) : Prop :=
 theorem RouteRow174OK : ∀ j : Fin 91, RouteRow174Check j :=
   Scan326_337.checkRow (w := 91) RouteRow174 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow174Reversals j == 1)
-    (174, 174 + j)) (by decide +kernel) (by decide +kernel)
+    (174, 174 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -249,7 +273,9 @@ abbrev RouteRow175Check (j : Fin 90) : Prop :=
 theorem RouteRow175OK : ∀ j : Fin 90, RouteRow175Check j :=
   Scan326_337.checkRow (w := 90) RouteRow175 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow175Reversals j == 1)
-    (175, 175 + j)) (by decide +kernel) (by decide +kernel)
+    (175, 175 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -265,7 +291,9 @@ abbrev RouteRow176Check (j : Fin 89) : Prop :=
 theorem RouteRow176OK : ∀ j : Fin 89, RouteRow176Check j :=
   Scan326_337.checkRow (w := 89) RouteRow176 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow176Reversals j == 1)
-    (176, 176 + j)) (by decide +kernel) (by decide +kernel)
+    (176, 176 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -281,7 +309,9 @@ abbrev RouteRow177Check (j : Fin 88) : Prop :=
 theorem RouteRow177OK : ∀ j : Fin 88, RouteRow177Check j :=
   Scan326_337.checkRow (w := 88) RouteRow177 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow177Reversals j == 1)
-    (177, 177 + j)) (by decide +kernel) (by decide +kernel)
+    (177, 177 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -297,7 +327,9 @@ abbrev RouteRow178Check (j : Fin 87) : Prop :=
 theorem RouteRow178OK : ∀ j : Fin 87, RouteRow178Check j :=
   Scan326_337.checkRow (w := 87) RouteRow178 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow178Reversals j == 1)
-    (178, 178 + j)) (by decide +kernel) (by decide +kernel)
+    (178, 178 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -324,7 +356,9 @@ abbrev RouteRow179Check (j : Fin 86) : Prop :=
 theorem RouteRow179OK : ∀ j : Fin 86, RouteRow179Check j :=
   Scan326_337.checkRow (w := 86) RouteRow179 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow179Reversals j == 1)
-    (179, 179 + j)) (by decide +kernel) (by decide +kernel)
+    (179, 179 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -340,7 +374,9 @@ abbrev RouteRow180Check (j : Fin 85) : Prop :=
 theorem RouteRow180OK : ∀ j : Fin 85, RouteRow180Check j :=
   Scan326_337.checkRow (w := 85) RouteRow180 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow180Reversals j == 1)
-    (180, 180 + j)) (by decide +kernel) (by decide +kernel)
+    (180, 180 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -356,7 +392,9 @@ abbrev RouteRow181Check (j : Fin 84) : Prop :=
 theorem RouteRow181OK : ∀ j : Fin 84, RouteRow181Check j :=
   Scan326_337.checkRow (w := 84) RouteRow181 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow181Reversals j == 1)
-    (181, 181 + j)) (by decide +kernel) (by decide +kernel)
+    (181, 181 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -372,7 +410,9 @@ abbrev RouteRow182Check (j : Fin 83) : Prop :=
 theorem RouteRow182OK : ∀ j : Fin 83, RouteRow182Check j :=
   Scan326_337.checkRow (w := 83) RouteRow182 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow182Reversals j == 1)
-    (182, 182 + j)) (by decide +kernel) (by decide +kernel)
+    (182, 182 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -399,7 +439,9 @@ abbrev RouteRow183Check (j : Fin 82) : Prop :=
 theorem RouteRow183OK : ∀ j : Fin 82, RouteRow183Check j :=
   Scan326_337.checkRow (w := 82) RouteRow183 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow183Reversals j == 1)
-    (183, 183 + j)) (by decide +kernel) (by decide +kernel)
+    (183, 183 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -415,7 +457,9 @@ abbrev RouteRow184Check (j : Fin 81) : Prop :=
 theorem RouteRow184OK : ∀ j : Fin 81, RouteRow184Check j :=
   Scan326_337.checkRow (w := 81) RouteRow184 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow184Reversals j == 1)
-    (184, 184 + j)) (by decide +kernel) (by decide +kernel)
+    (184, 184 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -431,7 +475,9 @@ abbrev RouteRow185Check (j : Fin 80) : Prop :=
 theorem RouteRow185OK : ∀ j : Fin 80, RouteRow185Check j :=
   Scan326_337.checkRow (w := 80) RouteRow185 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow185Reversals j == 1)
-    (185, 185 + j)) (by decide +kernel) (by decide +kernel)
+    (185, 185 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
@@ -447,7 +493,9 @@ abbrev RouteRow186Check (j : Fin 79) : Prop :=
 theorem RouteRow186OK : ∀ j : Fin 79, RouteRow186Check j :=
   Scan326_337.checkRow (w := 79) RouteRow186 (fun j route =>
     numericPackedEitherRouteOK 265 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow186Reversals j == 1)
-    (186, 186 + j)) (by decide +kernel) (by decide +kernel)
+    (186, 186 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
