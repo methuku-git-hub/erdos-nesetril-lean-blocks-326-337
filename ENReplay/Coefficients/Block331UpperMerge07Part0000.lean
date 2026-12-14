@@ -3,7 +3,7 @@ public import ENReplay.ReplayPlan326_337
 meta import ENReplay.ReplayLiteral
 meta import ENReplay.KernelRfl
 public import ENReplay.Coefficients.Block331UpperMerge06Part0000
-public import ENReplay.Coefficients.Block331UpperMerge03Part0008
+public import ENReplay.Coefficients.Block331UpperMerge02Part0014
 public import EN.Certificate.ReplayMergePageWindow
 
 public import ENReplay.PrefixCheck326_337
@@ -264,7 +264,7 @@ noncomputable def schedule : List (ℕ × ℕ × ℕ) := [(510, 13, 260632924815
 noncomputable def rows : ReplayTerms := EN.Certificate.ReplayResidualRows.Block331UpperMerge07Part0000Slice000.rows ++ EN.Certificate.ReplayResidualRows.Block331UpperMerge07Part0000Slice001.rows ++ EN.Certificate.ReplayResidualRows.Block331UpperMerge07Part0000Slice002.rows ++ EN.Certificate.ReplayResidualRows.Block331UpperMerge07Part0000Slice003.rows ++ EN.Certificate.ReplayResidualRows.Block331UpperMerge07Part0000Slice004.rows ++ EN.Certificate.ReplayResidualRows.Block331UpperMerge07Part0000Slice005.rows ++ EN.Certificate.ReplayResidualRows.Block331UpperMerge07Part0000Slice006.rows ++ EN.Certificate.ReplayResidualRows.Block331UpperMerge07Part0000Slice007.rows
 
 theorem rowsMatch : ReplayPlan326_337.slices schedule EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000.rows EN.Certificate.ReplayResidualRows.Block331UpperMerge03Part0008.rows = rows := by
-  have leftEnd : EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000.rows.drop 4003 = [] := List.drop_eq_nil_of_le (by decide +kernel)
+  have leftEnd : EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000.rows.drop 4003 = [] := List.drop_eq_nil_of_le (le_of_eq (PrefixCheck326_337.add (PrefixCheck326_337.add (PrefixCheck326_337.add (PrefixCheck326_337.add (PrefixCheck326_337.add (PrefixCheck326_337.add (PrefixCheck326_337.add EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000Slice000.prefixPageLength EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000Slice001.prefixPageLength) EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000Slice002.prefixPageLength) EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000Slice003.prefixPageLength) EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000Slice004.prefixPageLength) EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000Slice005.prefixPageLength) EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000Slice006.prefixPageLength) EN.Certificate.ReplayResidualRows.Block331UpperMerge06Part0000Slice007.prefixPageLength))
   have rightEnd : EN.Certificate.ReplayResidualRows.Block331UpperMerge03Part0008.rows.drop 33 = [] := List.drop_eq_nil_of_le (by decide +kernel)
   simp only [schedule, ReplayPlan326_337.slices, List.drop_drop, List.drop_zero, List.take_zero, Nat.reduceAdd,
     EN.Certificate.ReplayResidualRows.Block331UpperMerge07Part0000Slice000.checked,
