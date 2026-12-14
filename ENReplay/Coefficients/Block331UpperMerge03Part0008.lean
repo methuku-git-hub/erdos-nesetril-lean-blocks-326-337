@@ -222,17 +222,17 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayResidualRows.Bloc
 
 noncomputable def rows : ReplayTerms := patternRows% "5687567256677 2251799813685248 6 16383 3 8 0 0 0 1 0 0;42635957688557 2251799813685248 6 16383 3 7 0 0 0 1 0 0;5687567256677 2251799813685248 6 15871 10 13 0 1 0 0 0 0;42635957688557 2251799813685248 6 15871 10 11 0 1 0 0 0 0;537216648571 70368744177664 5 511 2 6 0 1 0 0 0;-45786792858457 2251799813685248 5 511 2 6 0 0 1 0 0;-71700181309 140737488355328 5 511 2 5 0 1 0 0 0;37047744261505 2251799813685248 5 511 2 5 0 0 1 0 0;-22493442975449 2251799813685248 5 511 0 7 0 1 0 0 0"
 
-theorem rowsMatch : mergeCollected replayPatternDescending
-    (EN.Certificate.ReplayResidualRows.BlockSource331UpperRows130Count001.rows.length + EN.Certificate.ReplayResidualRows.BlockSource331UpperRows131Count001.rows.length) EN.Certificate.ReplayResidualRows.BlockSource331UpperRows130Count001.rows EN.Certificate.ReplayResidualRows.BlockSource331UpperRows131Count001.rows = rows := by
+theorem rowsMatch : ReplayPlan326_337.merge 16 174728
+    EN.Certificate.ReplayResidualRows.BlockSource331UpperRows130Count001.rows EN.Certificate.ReplayResidualRows.BlockSource331UpperRows131Count001.rows = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
   (EN.Certificate.ReplayResidualRows.BlockSource331UpperRows130Count001.checked.append EN.Certificate.ReplayResidualRows.BlockSource331UpperRows131Count001.checked).trans
-    (replayCoefficientsEq_mergeCollected _ EN.Certificate.ReplayResidualRows.BlockSource331UpperRows130Count001.rows EN.Certificate.ReplayResidualRows.BlockSource331UpperRows131Count001.rows rows rowsMatch)
+    (ReplayPlan326_337.coefficients EN.Certificate.ReplayResidualRows.BlockSource331UpperRows130Count001.rows EN.Certificate.ReplayResidualRows.BlockSource331UpperRows131Count001.rows rows rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows :=
   (EN.Certificate.ReplayResidualRows.BlockSource331UpperRows130Count001.keysMatch.append EN.Certificate.ReplayResidualRows.BlockSource331UpperRows131Count001.keysMatch).trans
-    (replaySameKeys_mergeCollected _ EN.Certificate.ReplayResidualRows.BlockSource331UpperRows130Count001.rows EN.Certificate.ReplayResidualRows.BlockSource331UpperRows131Count001.rows rows rowsMatch)
+    (ReplayPlan326_337.keys EN.Certificate.ReplayResidualRows.BlockSource331UpperRows130Count001.rows EN.Certificate.ReplayResidualRows.BlockSource331UpperRows131Count001.rows rows rowsMatch)
 
 
 
