@@ -33,11 +33,7 @@ public import EN.Certificate.ReplayCompact.Counts7Part052
 public import EN.Certificate.ReplayCompact.Counts7Part070
 public import EN.Certificate.ReplayCompact.Counts7Part071
 public import EN.Certificate.ReplayCompact.Counts7Part073
-public import EN.Certificate.ReplayFastImages.Mask0044337
-public import EN.Certificate.ReplayFastImages.Mask0044339
-public import EN.Certificate.ReplayFastImages.Mask0044341
-public import EN.Certificate.ReplayFastImages.Mask0044342
-public import EN.Certificate.ReplayFastImages.Mask0044343
+public import EN.Certificate.ReplayFastImages.Mask0044287
 public import EN.Certificate.ReplayFastTargetImages
 public import EN.Certificate.ReplayCompact.Counts7Part074
 public import EN.Certificate.ReplayCompact.Counts7Part075
@@ -61,8 +57,6 @@ public import EN.Certificate.ReplayCompact.Counts7Part055
 public import EN.Certificate.ReplayCompact.Counts7Part065
 public import EN.Certificate.ReplayCompact.Counts7Part066
 public import EN.Certificate.ReplayCompact.Counts7Part067
-public import EN.Certificate.ReplayFastImages.Mask0044477
-public import EN.Certificate.ReplayFastImages.Mask0044478
 public import EN.Certificate.ReplayTargetKeys.Mask0044471
 public import EN.Certificate.ReplayTargetKeys.Mask0044474
 public import ENReplay.Batches.FlagBlock337MaskMovesPart.B0001
@@ -71,12 +65,8 @@ public import ENReplay.Keys.P048
 public import EN.Certificate.ReplayCompact.Counts7Part068
 public import EN.Certificate.ReplayCompact.Counts7Part069
 public import ENReplay.Keys.P044
-public import EN.Certificate.ReplayFastImages.Mask0044479
-public import EN.Certificate.ReplayFastImages.Mask0044534
-public import EN.Certificate.ReplayFastImages.Mask0044857
-public import EN.Certificate.ReplayFastImages.Mask0044859
-public import EN.Certificate.ReplayFastImages.Mask0044862
-public import EN.Certificate.ReplayFastImages.Mask0048048
+public import EN.Certificate.ReplayFastImages.Mask0044539
+public import EN.Certificate.ReplayFastImages.Mask0045055
 public import EN.Certificate.ReplayTargetKeys.Mask0044536
 public import EN.Certificate.ReplayTargetKeys.Mask0044538
 public import ENReplay.Keys.P005

@@ -71,11 +71,7 @@ public import EN.Certificate.ReplayCompact.Counts7Part060
 public import EN.Certificate.ReplayCompact.Counts7Part069
 public import EN.Certificate.ReplayCompact.Counts7Part070
 public import EN.Certificate.ReplayCompact.Counts7Part073
-public import EN.Certificate.ReplayFastImages.Mask0044337
-public import EN.Certificate.ReplayFastImages.Mask0044339
-public import EN.Certificate.ReplayFastImages.Mask0044341
-public import EN.Certificate.ReplayFastImages.Mask0044342
-public import EN.Certificate.ReplayFastImages.Mask0044343
+public import EN.Certificate.ReplayFastImages.Mask0044287
 public import EN.Certificate.ReplayFastTargetImages
 public import ENReplay.Keys.P037
 public import ENReplay.Keys.P041
@@ -88,12 +84,6 @@ public import EN.Certificate.ReplayCompact.Counts7Part074
 public import EN.Certificate.ReplayCompact.Counts7Part075
 public import ENReplay.Keys.P042
 public import ENReplay.Keys.P047
-public import EN.Certificate.ReplayFastImages.Mask0044477
-public import EN.Certificate.ReplayFastImages.Mask0044478
-public import EN.Certificate.ReplayFastImages.Mask0044479
-public import EN.Certificate.ReplayFastImages.Mask0044526
-public import EN.Certificate.ReplayFastImages.Mask0044527
-public import EN.Certificate.ReplayFastImages.Mask0044534
 public import ENReplay.Batches.FlagBlock328MaskMovesPart.B0001
 public import ENReplay.Keys.P048
 
