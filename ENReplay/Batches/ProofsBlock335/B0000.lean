@@ -14,7 +14,7 @@ public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
 public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
 public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
 public import EN.Certificate.ReplayCatalogueKeys.Size5Part002
-public import EN.Certificate.ReplayCompact.Counts3Part000
+public import EN.Certificate.ReplayCompact.Counts2Part000
 public import EN.Certificate.ReplayPreparedTargets
 public import EN.Certificate.ReplayGluingMaskMoves
 public import ENReplay.Batches.FlagBlock335FlagMarksPart.B0000

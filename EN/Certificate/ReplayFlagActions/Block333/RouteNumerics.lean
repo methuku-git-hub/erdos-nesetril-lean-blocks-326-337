@@ -1,10 +1,85 @@
 module
-
-public import EN.Certificate.ReplayFlagActions.Block333.Actions
+public import ENReplay.Batches.FlagBlock333Action0Part.B0000
 public import EN.Certificate.ReplayNumericRoutes
 
 @[expose] public section
 
+/- EN.Certificate.ReplayFlagActions.Block333.Actions -/
+section
+namespace EN.Certificate.ReplayFlagActions.Block333
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block333
+
+def action0 : VerifiedFlagAction block root flagsPresent where
+  perm := action0Perm
+  status := by decide +kernel
+  adj := by decide +kernel
+  images := action0Images
+  valid := by
+    change ∀ i : Fin 302, action0Check i
+    apply forallFin_of_slices
+    intro i
+    fin_cases i
+    · exact action0Part0
+    · exact action0Part1
+    · exact action0Part2
+    · exact action0Part3
+    · exact action0Part4
+    · exact action0Part5
+    · exact action0Part6
+    · exact action0Part7
+    · exact action0Part8
+    · exact action0Part9
+    · exact action0Part10
+    · exact action0Part11
+    · exact action0Part12
+    · exact action0Part13
+    · exact action0Part14
+    · exact action0Part15
+    · exact action0Part16
+    · exact action0Part17
+    · exact action0Part18
+
+def action1 : VerifiedFlagAction block root flagsPresent where
+  perm := action1Perm
+  status := by decide +kernel
+  adj := by decide +kernel
+  images := action1Images
+  valid := by
+    change ∀ i : Fin 302, action1Check i
+    apply forallFin_of_slices
+    intro i
+    fin_cases i
+    · exact action1Part0
+    · exact action1Part1
+    · exact action1Part2
+    · exact action1Part3
+    · exact action1Part4
+    · exact action1Part5
+    · exact action1Part6
+    · exact action1Part7
+    · exact action1Part8
+    · exact action1Part9
+    · exact action1Part10
+    · exact action1Part11
+    · exact action1Part12
+    · exact action1Part13
+    · exact action1Part14
+    · exact action1Part15
+    · exact action1Part16
+    · exact action1Part17
+    · exact action1Part18
+
+def actions : Fin 2 → VerifiedFlagAction block root flagsPresent := ![action0, action1]
+
+end EN.Certificate.ReplayFlagActions.Block333
+end
+
+/- EN.Certificate.ReplayFlagActions.Block333.RouteNumerics -/
+section
 namespace EN.Certificate.ReplayFlagActions.Block333
 
 
@@ -301,3 +376,4 @@ def points4384 : Array (ℕ × ℕ) := #[(275, 295), (275, 296), (275, 298), (27
 def numericPages : Array (Array (ℕ × ℕ)) := #[points0000, points0032, points0064, points0096, points0128, points0160, points0192, points0224, points0256, points0288, points0320, points0352, points0384, points0416, points0448, points0480, points0512, points0544, points0576, points0608, points0640, points0672, points0704, points0736, points0768, points0800, points0832, points0864, points0896, points0928, points0960, points0992, points1024, points1056, points1088, points1120, points1152, points1184, points1216, points1248, points1280, points1312, points1344, points1376, points1408, points1440, points1472, points1504, points1536, points1568, points1600, points1632, points1664, points1696, points1728, points1760, points1792, points1824, points1856, points1888, points1920, points1952, points1984, points2016, points2048, points2080, points2112, points2144, points2176, points2208, points2240, points2272, points2304, points2336, points2368, points2400, points2432, points2464, points2496, points2528, points2560, points2592, points2624, points2656, points2688, points2720, points2752, points2784, points2816, points2848, points2880, points2912, points2944, points2976, points3008, points3040, points3072, points3104, points3136, points3168, points3200, points3232, points3264, points3296, points3328, points3360, points3392, points3424, points3456, points3488, points3520, points3552, points3584, points3616, points3648, points3680, points3712, points3744, points3776, points3808, points3840, points3872, points3904, points3936, points3968, points4000, points4032, points4064, points4096, points4128, points4160, points4192, points4224, points4256, points4288, points4320, points4352, points4384]
 
 end EN.Certificate.ReplayFlagActions.Block333
+end

@@ -8,13 +8,13 @@ public import EN.Certificate.ReplayDirectWitness
 public import EN.Certificate.ReplayCompactTargets
 public import EN.Certificate.ReplayMin.Minimum7
 public import EN.Certificate.ReplayCompact.Counts7Part039
-public import EN.Certificate.ReplayCompact.Counts7Part040
-public import EN.Certificate.ReplayCompact.Counts7Part041
-public import EN.Certificate.ReplayCompact.Counts7Part042
+
+
+
 public import EN.Certificate.ReplayPreparedTargets
 public import EN.Certificate.ReplayFastImages.Mask0048828
 public import EN.Certificate.ReplayFastTargetImages
-public import EN.Certificate.ReplayTargetKeys.Mask0048822
+public import EN.Certificate.ReplayTargetKeys.Mask0048756
 public import EN.Certificate.ReplayTargetKeys.Mask0048892
 public import EN.Certificate.ReplayFastImages.Mask0061176
 public import EN.Certificate.ReplayFastImages.Mask0111991
@@ -25,8 +25,8 @@ public import EN.Certificate.ReplayRepresentativeBuilders
 public import ENReplay.Batches.FlagBlock333FlagMarksPart.B0000
 public import ENReplay.Batches.FlagBlock333MaskMovesPart.B0000
 public import ENReplay.Batches.FlagBlock333TemplatesPart.B0000
-public import EN.Certificate.ReplayCompact.Counts7Part043
-public import EN.Certificate.ReplayCompact.Counts7Part044
+
+
 public import EN.Certificate.ReplayFastImages.Mask0059132
 public import EN.Certificate.ReplayFastImages.Mask0128831
 public import EN.Certificate.ReplayFlagActions.Block333.FlagMarks.Part012
@@ -45,8 +45,8 @@ public import ENReplay.Keys.P067
 public import ENReplay.Keys.P070
 public import EN.Certificate.ReplayFastImages.Mask0259965
 public import ENReplay.Keys.P062
-public import EN.Certificate.ReplayCompact.Counts7Part057
-public import EN.Certificate.ReplayCompact.Counts7Part058
+public import EN.Certificate.ReplayCompact.Counts7Part053
+
 public import EN.Certificate.ReplayTargetKeys.Mask0040698
 public import ENReplay.Keys.P060
 public import ENReplay.Keys.P071

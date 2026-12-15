@@ -1,7 +1,7 @@
 module
 
 meta import ENReplay.MatrixLiteral
-public import EN.Certificate.ReplaySquareRows.Block328Input
+public import EN.Certificate.ReplaySquareRows.Block327Input
 public import EN.Certificate.ReplayMatrixTiles
 
 @[expose] public section
