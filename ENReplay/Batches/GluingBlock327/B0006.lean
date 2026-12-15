@@ -1,4 +1,5 @@
 module
+public import ENReplay.GluingTables.Block327
 meta import ENReplay.RowLiteral
 public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part009
@@ -54,12 +55,14 @@ noncomputable def Row072From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row072From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07404/EN.Certificate.RowMoves326337.m568 v12498/EN.Certificate.RowMoves326337.m597;v07352/EN.Certificate.RowMoves326337.m568 v12461/EN.Certificate.RowMoves326337.m597;v07322/EN.Certificate.RowMoves326337.m568 v12482/EN.Certificate.RowMoves326337.m597;v07382/EN.Certificate.RowMoves326337.m628 v12482/EN.Certificate.RowMoves326337.m648;v07399/EN.Certificate.RowMoves326337.m628 v12502/EN.Certificate.RowMoves326337.m646;v10096/EN.Certificate.RowMoves326337.m569 v13174/EN.Certificate.RowMoves326337.m598;v10209/EN.Certificate.RowMoves326337.m569 v13348/EN.Certificate.RowMoves326337.m598;v10190/EN.Certificate.RowMoves326337.m569 v13329/EN.Certificate.RowMoves326337.m598;v10175/EN.Certificate.RowMoves326337.m570 v13304/EN.Certificate.RowMoves326337.m598;v10109/EN.Certificate.RowMoves326337.m570 v13265/EN.Certificate.RowMoves326337.m598;v10136/EN.Certificate.RowMoves326337.m569 v13218/EN.Certificate.RowMoves326337.m598;v10201/EN.Certificate.RowMoves326337.m570 v13355/EN.Certificate.RowMoves326337.m598;v09701/EN.Certificate.RowMoves326337.m575 v12942/EN.Certificate.RowMoves326337.m612;v09733/EN.Certificate.RowMoves326337.m576 v12986/EN.Certificate.RowMoves326337.m612;v09646/EN.Certificate.RowMoves326337.m576 v12856/EN.Certificate.RowMoves326337.m612;v09661/EN.Certificate.RowMoves326337.m575 v12902/EN.Certificate.RowMoves326337.m612;v09714/EN.Certificate.RowMoves326337.m576 v12967/EN.Certificate.RowMoves326337.m612;v09727/EN.Certificate.RowMoves326337.m575 v12992/EN.Certificate.RowMoves326337.m612;v12925/EN.Certificate.RowMoves326337.m577 v14523/EN.Certificate.RowMoves326337.m613;v13026/EN.Certificate.RowMoves326337.m578 v14533/EN.Certificate.RowMoves326337.m616;v13020/EN.Certificate.RowMoves326337.m577 v14523/EN.Certificate.RowMoves326337.m656;v12924/EN.Certificate.RowMoves326337.m578 v14521/EN.Certificate.RowMoves326337.m616;v12870/EN.Certificate.RowMoves326337.m578 v14528/EN.Certificate.RowMoves326337.m658;v13019/EN.Certificate.RowMoves326337.m578 v14521/EN.Certificate.RowMoves326337.m617;v12981/EN.Certificate.RowMoves326337.m578 v14528/EN.Certificate.RowMoves326337.m660;v10173/EN.Certificate.RowMoves326337.m583 v13301/EN.Certificate.RowMoves326337.m622;v10205/EN.Certificate.RowMoves326337.m584 v13345/EN.Certificate.RowMoves326337.m622;v10092/EN.Certificate.RowMoves326337.m584 v13171/EN.Certificate.RowMoves326337.m622;v10107/EN.Certificate.RowMoves326337.m583 v13261/EN.Certificate.RowMoves326337.m622;v10132/EN.Certificate.RowMoves326337.m584 v13215/EN.Certificate.RowMoves326337.m622;v10186/EN.Certificate.RowMoves326337.m584 v13326/EN.Certificate.RowMoves326337.m622;v10199/EN.Certificate.RowMoves326337.m583 v13351/EN.Certificate.RowMoves326337.m622;v13284/EN.Certificate.RowMoves326337.m585 v14584/EN.Certificate.RowMoves326337.m623;v13385/EN.Certificate.RowMoves326337.m586 v14594/EN.Certificate.RowMoves326337.m626;v13379/EN.Certificate.RowMoves326337.m585 v14584/EN.Certificate.RowMoves326337.m670;v13283/EN.Certificate.RowMoves326337.m586 v14582/EN.Certificate.RowMoves326337.m626;v13185/EN.Certificate.RowMoves326337.m586 v14589/EN.Certificate.RowMoves326337.m672;v13229/EN.Certificate.RowMoves326337.m586 v14549/EN.Certificate.RowMoves326337.m626;v13378/EN.Certificate.RowMoves326337.m586 v14582/EN.Certificate.RowMoves326337.m627;v13340/EN.Certificate.RowMoves326337.m586 v14589/EN.Certificate.RowMoves326337.m674;v02468/EN.Certificate.RowMoves326337.m26;v02494/EN.Certificate.RowMoves326337.m31;v02462/EN.Certificate.RowMoves326337.m31;v02480/EN.Certificate.RowMoves326337.m29"
 
+def Row072From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape207, shape207, shape207, shape207, shape207, shape208, shape208, shape208, shape208, shape208, shape208, shape208, shape209, shape209, shape209, shape209, shape209, shape209, shape210, shape210, shape210, shape210, shape210, shape210, shape210, shape211, shape211, shape211, shape211, shape211, shape211, shape211, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape213, shape213, shape213, shape213]
+
 noncomputable def Row072From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row072From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 72) (Row072From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 72) (Row072From000Column j)
+      (stored _) (stored _) (Row072From000Shapes[j.val]?.getD shape0)
       (Row072From000Witnesses[j.val]?.getD []) (Row072From000[j.val]?.getD ([], [])).1
 
 abbrev Row072From000Claim (j : Fin 116) : Prop := Row072From000Test j = true
@@ -76,7 +79,8 @@ theorem Row072From000OK (j : Fin 116) (hupper : 72 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 72).val] = some F ∧
       decodeFlag root block.flags[(Row072From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row072From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row072From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 72) (Row072From000Column j) (stored _) (stored _) (Row072From000Shapes[j.val]?.getD shape0) _ _ (Row072From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -86,12 +90,14 @@ noncomputable def Row073From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row073From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07327/EN.Certificate.RowMoves326337.m568 v12446/EN.Certificate.RowMoves326337.m597;v07304/EN.Certificate.RowMoves326337.m568 v12451/EN.Certificate.RowMoves326337.m597;v07339/EN.Certificate.RowMoves326337.m628 v12451/EN.Certificate.RowMoves326337.m648;v07346/EN.Certificate.RowMoves326337.m628 v12466/EN.Certificate.RowMoves326337.m646;v10082/EN.Certificate.RowMoves326337.m569 v13162/EN.Certificate.RowMoves326337.m598;v10175/EN.Certificate.RowMoves326337.m570 v13304/EN.Certificate.RowMoves326337.m598;v10168/EN.Certificate.RowMoves326337.m570 v13298/EN.Certificate.RowMoves326337.m598;v10142/EN.Certificate.RowMoves326337.m570 v13292/EN.Certificate.RowMoves326337.m598;v10074/EN.Certificate.RowMoves326337.m570 v13251/EN.Certificate.RowMoves326337.m598;v10121/EN.Certificate.RowMoves326337.m570 v13206/EN.Certificate.RowMoves326337.m598;v10154/EN.Certificate.RowMoves326337.m570 v13311/EN.Certificate.RowMoves326337.m598;v09632/EN.Certificate.RowMoves326337.m576 v12844/EN.Certificate.RowMoves326337.m612;v09646/EN.Certificate.RowMoves326337.m576 v12856/EN.Certificate.RowMoves326337.m612;v09613/EN.Certificate.RowMoves326337.m576 v12831/EN.Certificate.RowMoves326337.m612;v09620/EN.Certificate.RowMoves326337.m576 v12837/EN.Certificate.RowMoves326337.m612;v09639/EN.Certificate.RowMoves326337.m576 v12850/EN.Certificate.RowMoves326337.m612;v09653/EN.Certificate.RowMoves326337.m576 v12862/EN.Certificate.RowMoves326337.m612;v12883/EN.Certificate.RowMoves326337.m578 v14503/EN.Certificate.RowMoves326337.m616;v12924/EN.Certificate.RowMoves326337.m578 v14521/EN.Certificate.RowMoves326337.m616;v12917/EN.Certificate.RowMoves326337.m578 v14517/EN.Certificate.RowMoves326337.m616;v12876/EN.Certificate.RowMoves326337.m578 v14492/EN.Certificate.RowMoves326337.m616;v12838/EN.Certificate.RowMoves326337.m578 v14498/EN.Certificate.RowMoves326337.m616;v12910/EN.Certificate.RowMoves326337.m578 v14508/EN.Certificate.RowMoves326337.m616;v12896/EN.Certificate.RowMoves326337.m578 v14513/EN.Certificate.RowMoves326337.m616;v10078/EN.Certificate.RowMoves326337.m584 v13159/EN.Certificate.RowMoves326337.m622;v10092/EN.Certificate.RowMoves326337.m584 v13171/EN.Certificate.RowMoves326337.m622;v10052/EN.Certificate.RowMoves326337.m584 v13140/EN.Certificate.RowMoves326337.m622;v10059/EN.Certificate.RowMoves326337.m584 v13152/EN.Certificate.RowMoves326337.m622;v10064/EN.Certificate.RowMoves326337.m584 v13146/EN.Certificate.RowMoves326337.m622;v10085/EN.Certificate.RowMoves326337.m584 v13165/EN.Certificate.RowMoves326337.m622;v10099/EN.Certificate.RowMoves326337.m584 v13177/EN.Certificate.RowMoves326337.m622;v13242/EN.Certificate.RowMoves326337.m586 v14564/EN.Certificate.RowMoves326337.m626;v13283/EN.Certificate.RowMoves326337.m586 v14582/EN.Certificate.RowMoves326337.m626;v13276/EN.Certificate.RowMoves326337.m586 v14578/EN.Certificate.RowMoves326337.m626;v13235/EN.Certificate.RowMoves326337.m586 v14553/EN.Certificate.RowMoves326337.m626;v13153/EN.Certificate.RowMoves326337.m586 v14559/EN.Certificate.RowMoves326337.m626;v13197/EN.Certificate.RowMoves326337.m586 v14543/EN.Certificate.RowMoves326337.m626;v13269/EN.Certificate.RowMoves326337.m586 v14569/EN.Certificate.RowMoves326337.m626;v13255/EN.Certificate.RowMoves326337.m586 v14574/EN.Certificate.RowMoves326337.m626;v02450/EN.Certificate.RowMoves326337.m31;v02462/EN.Certificate.RowMoves326337.m31;v02421/EN.Certificate.RowMoves326337.m31;v02437/EN.Certificate.RowMoves326337.m31"
 
+def Row073From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape207, shape207, shape207, shape207, shape208, shape208, shape208, shape208, shape208, shape208, shape208, shape209, shape209, shape209, shape209, shape209, shape209, shape210, shape210, shape210, shape210, shape210, shape210, shape210, shape211, shape211, shape211, shape211, shape211, shape211, shape211, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape213, shape213, shape213, shape213]
+
 noncomputable def Row073From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row073From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 73) (Row073From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 73) (Row073From000Column j)
+      (stored _) (stored _) (Row073From000Shapes[j.val]?.getD shape0)
       (Row073From000Witnesses[j.val]?.getD []) (Row073From000[j.val]?.getD ([], [])).1
 
 abbrev Row073From000Claim (j : Fin 116) : Prop := Row073From000Test j = true
@@ -108,7 +114,8 @@ theorem Row073From000OK (j : Fin 116) (hupper : 73 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 73).val] = some F ∧
       decodeFlag root block.flags[(Row073From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row073From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row073From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 73) (Row073From000Column j) (stored _) (stored _) (Row073From000Shapes[j.val]?.getD shape0) _ _ (Row073From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows072From000
 end
@@ -126,12 +133,14 @@ noncomputable def Row074From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row074From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07299/EN.Certificate.RowMoves326337.m568 v12472/EN.Certificate.RowMoves326337.m597;v07311/EN.Certificate.RowMoves326337.m628 v12477/EN.Certificate.RowMoves326337.m646;v07317/EN.Certificate.RowMoves326337.m628 v12487/EN.Certificate.RowMoves326337.m646;v10061/EN.Certificate.RowMoves326337.m570 v13156/EN.Certificate.RowMoves326337.m598;v10109/EN.Certificate.RowMoves326337.m570 v13265/EN.Certificate.RowMoves326337.m598;v10102/EN.Certificate.RowMoves326337.m570 v13258/EN.Certificate.RowMoves326337.m598;v10074/EN.Certificate.RowMoves326337.m570 v13251/EN.Certificate.RowMoves326337.m598;v10055/EN.Certificate.RowMoves326337.m570 v13238/EN.Certificate.RowMoves326337.m598;v10067/EN.Certificate.RowMoves326337.m570 v13200/EN.Certificate.RowMoves326337.m598;v10088/EN.Certificate.RowMoves326337.m570 v13272/EN.Certificate.RowMoves326337.m598;v09626/EN.Certificate.RowMoves326337.m575 v12888/EN.Certificate.RowMoves326337.m612;v09661/EN.Certificate.RowMoves326337.m575 v12902/EN.Certificate.RowMoves326337.m612;v09620/EN.Certificate.RowMoves326337.m576 v12837/EN.Certificate.RowMoves326337.m612;v09614/EN.Certificate.RowMoves326337.m575 v12875/EN.Certificate.RowMoves326337.m612;v09654/EN.Certificate.RowMoves326337.m575 v12895/EN.Certificate.RowMoves326337.m612;v09640/EN.Certificate.RowMoves326337.m575 v12909/EN.Certificate.RowMoves326337.m612;v12839/EN.Certificate.RowMoves326337.m577 v14499/EN.Certificate.RowMoves326337.m614;v12870/EN.Certificate.RowMoves326337.m578 v14528/EN.Certificate.RowMoves326337.m658;v12864/EN.Certificate.RowMoves326337.m577 v14514/EN.Certificate.RowMoves326337.m614;v12838/EN.Certificate.RowMoves326337.m578 v14498/EN.Certificate.RowMoves326337.m616;v12832/EN.Certificate.RowMoves326337.m578 v14493/EN.Certificate.RowMoves326337.m658;v12863/EN.Certificate.RowMoves326337.m578 v14513/EN.Certificate.RowMoves326337.m617;v12851/EN.Certificate.RowMoves326337.m578 v14509/EN.Certificate.RowMoves326337.m658;v10072/EN.Certificate.RowMoves326337.m583 v13247/EN.Certificate.RowMoves326337.m622;v10107/EN.Certificate.RowMoves326337.m583 v13261/EN.Certificate.RowMoves326337.m622;v10059/EN.Certificate.RowMoves326337.m584 v13152/EN.Certificate.RowMoves326337.m622;v10053/EN.Certificate.RowMoves326337.m583 v13234/EN.Certificate.RowMoves326337.m622;v10065/EN.Certificate.RowMoves326337.m583 v13196/EN.Certificate.RowMoves326337.m622;v10100/EN.Certificate.RowMoves326337.m583 v13254/EN.Certificate.RowMoves326337.m622;v10086/EN.Certificate.RowMoves326337.m583 v13268/EN.Certificate.RowMoves326337.m622;v13154/EN.Certificate.RowMoves326337.m585 v14560/EN.Certificate.RowMoves326337.m624;v13185/EN.Certificate.RowMoves326337.m586 v14589/EN.Certificate.RowMoves326337.m672;v13179/EN.Certificate.RowMoves326337.m585 v14575/EN.Certificate.RowMoves326337.m624;v13153/EN.Certificate.RowMoves326337.m586 v14559/EN.Certificate.RowMoves326337.m626;v13141/EN.Certificate.RowMoves326337.m586 v14554/EN.Certificate.RowMoves326337.m672;v13147/EN.Certificate.RowMoves326337.m586 v14544/EN.Certificate.RowMoves326337.m672;v13178/EN.Certificate.RowMoves326337.m586 v14574/EN.Certificate.RowMoves326337.m627;v13166/EN.Certificate.RowMoves326337.m586 v14570/EN.Certificate.RowMoves326337.m672;v02440/EN.Certificate.RowMoves326337.m27;v02480/EN.Certificate.RowMoves326337.m29;v02437/EN.Certificate.RowMoves326337.m31;v02423/EN.Certificate.RowMoves326337.m29"
 
+def Row074From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape207, shape207, shape207, shape208, shape208, shape208, shape208, shape208, shape208, shape208, shape209, shape209, shape209, shape209, shape209, shape209, shape210, shape210, shape210, shape210, shape210, shape210, shape210, shape211, shape211, shape211, shape211, shape211, shape211, shape211, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape213, shape213, shape213, shape213]
+
 noncomputable def Row074From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row074From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 74) (Row074From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 74) (Row074From000Column j)
+      (stored _) (stored _) (Row074From000Shapes[j.val]?.getD shape0)
       (Row074From000Witnesses[j.val]?.getD []) (Row074From000[j.val]?.getD ([], [])).1
 
 abbrev Row074From000Claim (j : Fin 116) : Prop := Row074From000Test j = true
@@ -148,7 +157,8 @@ theorem Row074From000OK (j : Fin 116) (hupper : 74 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 74).val] = some F ∧
       decodeFlag root block.flags[(Row074From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row074From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row074From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 74) (Row074From000Column j) (stored _) (stored _) (Row074From000Shapes[j.val]?.getD shape0) _ _ (Row074From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -158,12 +168,14 @@ noncomputable def Row075From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row075From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07364/EN.Certificate.RowMoves326337.m568 v12477/EN.Certificate.RowMoves326337.m649;v07376/EN.Certificate.RowMoves326337.m568 v12493/EN.Certificate.RowMoves326337.m647;v10075/EN.Certificate.RowMoves326337.m569 v13156/EN.Certificate.RowMoves326337.m650;v10162/EN.Certificate.RowMoves326337.m569 v13265/EN.Certificate.RowMoves326337.m650;v10155/EN.Certificate.RowMoves326337.m569 v13258/EN.Certificate.RowMoves326337.m650;v10148/EN.Certificate.RowMoves326337.m570 v13251/EN.Certificate.RowMoves326337.m650;v10081/EN.Certificate.RowMoves326337.m570 v13244/EN.Certificate.RowMoves326337.m598;v10122/EN.Certificate.RowMoves326337.m569 v13200/EN.Certificate.RowMoves326337.m650;v10169/EN.Certificate.RowMoves326337.m569 v13279/EN.Certificate.RowMoves326337.m650;v09674/EN.Certificate.RowMoves326337.m576 v12888/EN.Certificate.RowMoves326337.m653;v09686/EN.Certificate.RowMoves326337.m576 v12902/EN.Certificate.RowMoves326337.m653;v09625/EN.Certificate.RowMoves326337.m576 v12837/EN.Certificate.RowMoves326337.m653;v09633/EN.Certificate.RowMoves326337.m575 v12882/EN.Certificate.RowMoves326337.m612;v09679/EN.Certificate.RowMoves326337.m576 v12895/EN.Certificate.RowMoves326337.m653;v09693/EN.Certificate.RowMoves326337.m576 v12916/EN.Certificate.RowMoves326337.m653;v12890/EN.Certificate.RowMoves326337.m577 v14499/EN.Certificate.RowMoves326337.m657;v12956/EN.Certificate.RowMoves326337.m578 v14528/EN.Certificate.RowMoves326337.m659;v12950/EN.Certificate.RowMoves326337.m577 v14514/EN.Certificate.RowMoves326337.m657;v12889/EN.Certificate.RowMoves326337.m578 v14498/EN.Certificate.RowMoves326337.m661;v12845/EN.Certificate.RowMoves326337.m578 v14504/EN.Certificate.RowMoves326337.m658;v12949/EN.Certificate.RowMoves326337.m578 v14513/EN.Certificate.RowMoves326337.m662;v12937/EN.Certificate.RowMoves326337.m578 v14518/EN.Certificate.RowMoves326337.m659;v10146/EN.Certificate.RowMoves326337.m584 v13247/EN.Certificate.RowMoves326337.m667;v10158/EN.Certificate.RowMoves326337.m584 v13261/EN.Certificate.RowMoves326337.m667;v10071/EN.Certificate.RowMoves326337.m584 v13152/EN.Certificate.RowMoves326337.m667;v10079/EN.Certificate.RowMoves326337.m583 v13241/EN.Certificate.RowMoves326337.m622;v10118/EN.Certificate.RowMoves326337.m584 v13196/EN.Certificate.RowMoves326337.m667;v10151/EN.Certificate.RowMoves326337.m584 v13254/EN.Certificate.RowMoves326337.m667;v10165/EN.Certificate.RowMoves326337.m584 v13275/EN.Certificate.RowMoves326337.m667;v13249/EN.Certificate.RowMoves326337.m585 v14560/EN.Certificate.RowMoves326337.m671;v13315/EN.Certificate.RowMoves326337.m586 v14589/EN.Certificate.RowMoves326337.m673;v13309/EN.Certificate.RowMoves326337.m585 v14575/EN.Certificate.RowMoves326337.m671;v13248/EN.Certificate.RowMoves326337.m586 v14559/EN.Certificate.RowMoves326337.m675;v13160/EN.Certificate.RowMoves326337.m586 v14565/EN.Certificate.RowMoves326337.m672;v13204/EN.Certificate.RowMoves326337.m586 v14544/EN.Certificate.RowMoves326337.m673;v13308/EN.Certificate.RowMoves326337.m586 v14574/EN.Certificate.RowMoves326337.m676;v13296/EN.Certificate.RowMoves326337.m586 v14579/EN.Certificate.RowMoves326337.m673;v02440/EN.Certificate.RowMoves326337.m28;v02480/EN.Certificate.RowMoves326337.m30;v02437/EN.Certificate.RowMoves326337.m32;v02452/EN.Certificate.RowMoves326337.m29"
 
+def Row075From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape207, shape207, shape208, shape208, shape208, shape208, shape208, shape208, shape208, shape209, shape209, shape209, shape209, shape209, shape209, shape210, shape210, shape210, shape210, shape210, shape210, shape210, shape211, shape211, shape211, shape211, shape211, shape211, shape211, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape213, shape213, shape213, shape213]
+
 noncomputable def Row075From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row075From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 75) (Row075From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 75) (Row075From000Column j)
+      (stored _) (stored _) (Row075From000Shapes[j.val]?.getD shape0)
       (Row075From000Witnesses[j.val]?.getD []) (Row075From000[j.val]?.getD ([], [])).1
 
 abbrev Row075From000Claim (j : Fin 116) : Prop := Row075From000Test j = true
@@ -180,7 +192,8 @@ theorem Row075From000OK (j : Fin 116) (hupper : 75 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 75).val] = some F ∧
       decodeFlag root block.flags[(Row075From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row075From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row075From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 75) (Row075From000Column j) (stored _) (stored _) (Row075From000Shapes[j.val]?.getD shape0) _ _ (Row075From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows072From000
 end
@@ -198,12 +211,14 @@ noncomputable def Row076From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row076From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07393/EN.Certificate.RowMoves326337.m568 v12512/EN.Certificate.RowMoves326337.m597;v10110/EN.Certificate.RowMoves326337.m569 v13187/EN.Certificate.RowMoves326337.m598;v10214/EN.Certificate.RowMoves326337.m570 v13361/EN.Certificate.RowMoves326337.m598;v10202/EN.Certificate.RowMoves326337.m569 v13342/EN.Certificate.RowMoves326337.m598;v10161/EN.Certificate.RowMoves326337.m570 v13317/EN.Certificate.RowMoves326337.m598;v10095/EN.Certificate.RowMoves326337.m570 v13286/EN.Certificate.RowMoves326337.m598;v10135/EN.Certificate.RowMoves326337.m570 v13231/EN.Certificate.RowMoves326337.m598;v10189/EN.Certificate.RowMoves326337.m570 v13381/EN.Certificate.RowMoves326337.m598;v09687/EN.Certificate.RowMoves326337.m575 v12955/EN.Certificate.RowMoves326337.m612;v09740/EN.Certificate.RowMoves326337.m576 v12999/EN.Certificate.RowMoves326337.m612;v09660/EN.Certificate.RowMoves326337.m576 v12869/EN.Certificate.RowMoves326337.m612;v09647/EN.Certificate.RowMoves326337.m575 v12923/EN.Certificate.RowMoves326337.m612;v09726/EN.Certificate.RowMoves326337.m576 v12980/EN.Certificate.RowMoves326337.m612;v09715/EN.Certificate.RowMoves326337.m575 v13018/EN.Certificate.RowMoves326337.m612;v12904/EN.Certificate.RowMoves326337.m577 v14529/EN.Certificate.RowMoves326337.m613;v13000/EN.Certificate.RowMoves326337.m578 v14537/EN.Certificate.RowMoves326337.m616;v12994/EN.Certificate.RowMoves326337.m577 v14529/EN.Certificate.RowMoves326337.m656;v12903/EN.Certificate.RowMoves326337.m578 v14527/EN.Certificate.RowMoves326337.m616;v12857/EN.Certificate.RowMoves326337.m578 v14522/EN.Certificate.RowMoves326337.m658;v12993/EN.Certificate.RowMoves326337.m578 v14527/EN.Certificate.RowMoves326337.m617;v12968/EN.Certificate.RowMoves326337.m578 v14522/EN.Certificate.RowMoves326337.m660;v10159/EN.Certificate.RowMoves326337.m583 v13314/EN.Certificate.RowMoves326337.m622;v10212/EN.Certificate.RowMoves326337.m584 v13358/EN.Certificate.RowMoves326337.m622;v10106/EN.Certificate.RowMoves326337.m584 v13184/EN.Certificate.RowMoves326337.m622;v10093/EN.Certificate.RowMoves326337.m583 v13282/EN.Certificate.RowMoves326337.m622;v10133/EN.Certificate.RowMoves326337.m583 v13228/EN.Certificate.RowMoves326337.m622;v10198/EN.Certificate.RowMoves326337.m584 v13339/EN.Certificate.RowMoves326337.m622;v10187/EN.Certificate.RowMoves326337.m583 v13377/EN.Certificate.RowMoves326337.m622;v13263/EN.Certificate.RowMoves326337.m585 v14590/EN.Certificate.RowMoves326337.m623;v13359/EN.Certificate.RowMoves326337.m586 v14598/EN.Certificate.RowMoves326337.m626;v13353/EN.Certificate.RowMoves326337.m585 v14590/EN.Certificate.RowMoves326337.m670;v13262/EN.Certificate.RowMoves326337.m586 v14588/EN.Certificate.RowMoves326337.m626;v13172/EN.Certificate.RowMoves326337.m586 v14583/EN.Certificate.RowMoves326337.m672;v13216/EN.Certificate.RowMoves326337.m586 v14550/EN.Certificate.RowMoves326337.m672;v13352/EN.Certificate.RowMoves326337.m586 v14588/EN.Certificate.RowMoves326337.m627;v13327/EN.Certificate.RowMoves326337.m586 v14583/EN.Certificate.RowMoves326337.m674;v02484/EN.Certificate.RowMoves326337.m26;v02506/EN.Certificate.RowMoves326337.m31;v02478/EN.Certificate.RowMoves326337.m31;v02464/EN.Certificate.RowMoves326337.m29"
 
+def Row076From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape207, shape208, shape208, shape208, shape208, shape208, shape208, shape208, shape209, shape209, shape209, shape209, shape209, shape209, shape210, shape210, shape210, shape210, shape210, shape210, shape210, shape211, shape211, shape211, shape211, shape211, shape211, shape211, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape212, shape213, shape213, shape213, shape213]
+
 noncomputable def Row076From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row076From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 76) (Row076From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 76) (Row076From000Column j)
+      (stored _) (stored _) (Row076From000Shapes[j.val]?.getD shape0)
       (Row076From000Witnesses[j.val]?.getD []) (Row076From000[j.val]?.getD ([], [])).1
 
 abbrev Row076From000Claim (j : Fin 116) : Prop := Row076From000Test j = true
@@ -220,7 +235,8 @@ theorem Row076From000OK (j : Fin 116) (hupper : 76 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 76).val] = some F ∧
       decodeFlag root block.flags[(Row076From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row076From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row076From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 76) (Row076From000Column j) (stored _) (stored _) (Row076From000Shapes[j.val]?.getD shape0) _ _ (Row076From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -230,12 +246,14 @@ noncomputable def Row077From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row077From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11260/EN.Certificate.RowMoves326337.m629 v14055/EN.Certificate.RowMoves326337.m651;v11292/EN.Certificate.RowMoves326337.m629 v14087/EN.Certificate.RowMoves326337.m651;v11286/EN.Certificate.RowMoves326337.m630 v14081/EN.Certificate.RowMoves326337.m652;v11279/EN.Certificate.RowMoves326337.m629 v14074/EN.Certificate.RowMoves326337.m651;v11266/EN.Certificate.RowMoves326337.m629 v14068/EN.Certificate.RowMoves326337.m651;v11273/EN.Certificate.RowMoves326337.m630 v14062/EN.Certificate.RowMoves326337.m652;v11299/EN.Certificate.RowMoves326337.m630 v14100/EN.Certificate.RowMoves326337.m652;v13602/EN.Certificate.RowMoves326337.m631 v14782/EN.Certificate.RowMoves326337.m654;v13554/EN.Certificate.RowMoves326337.m632 v14821/EN.Certificate.RowMoves326337.m654;v13507/EN.Certificate.RowMoves326337.m632 v14729/EN.Certificate.RowMoves326337.m654;v13501/EN.Certificate.RowMoves326337.m631 v14789/EN.Certificate.RowMoves326337.m654;v13587/EN.Certificate.RowMoves326337.m632 v14807/EN.Certificate.RowMoves326337.m654;v13581/EN.Certificate.RowMoves326337.m631 v14814/EN.Certificate.RowMoves326337.m654;v14687/EN.Certificate.RowMoves326337.m634 v15130/EN.Certificate.RowMoves326337.m663;v14701/EN.Certificate.RowMoves326337.m633 v15187/EN.Certificate.RowMoves326337.m663;v14694/EN.Certificate.RowMoves326337.m633 v15156/EN.Certificate.RowMoves326337.m663;v14707/EN.Certificate.RowMoves326337.m634 v15149/EN.Certificate.RowMoves326337.m663;v14693/EN.Certificate.RowMoves326337.m634 v15142/EN.Certificate.RowMoves326337.m663;v14718/EN.Certificate.RowMoves326337.m634 v15173/EN.Certificate.RowMoves326337.m663;v14712/EN.Certificate.RowMoves326337.m634 v15166/EN.Certificate.RowMoves326337.m663;v14603/EN.Certificate.RowMoves326337.m635 v14958/EN.Certificate.RowMoves326337.m668;v14620/EN.Certificate.RowMoves326337.m635 v15012/EN.Certificate.RowMoves326337.m668;v14612/EN.Certificate.RowMoves326337.m641 v14964/EN.Certificate.RowMoves326337.m669;v14608/EN.Certificate.RowMoves326337.m637 v14970/EN.Certificate.RowMoves326337.m668;v14608/EN.Certificate.RowMoves326337.m638 v14895/EN.Certificate.RowMoves326337.m668;v14632/EN.Certificate.RowMoves326337.m636 v14984/EN.Certificate.RowMoves326337.m668;v14625/EN.Certificate.RowMoves326337.m635 v14991/EN.Certificate.RowMoves326337.m668;v14885/EN.Certificate.RowMoves326337.m644 v15292/EN.Certificate.RowMoves326337.m677;v14932/EN.Certificate.RowMoves326337.m644 v15349/EN.Certificate.RowMoves326337.m677;v14918/EN.Certificate.RowMoves326337.m644 v15318/EN.Certificate.RowMoves326337.m677;v14911/EN.Certificate.RowMoves326337.m644 v15311/EN.Certificate.RowMoves326337.m677;v14897/EN.Certificate.RowMoves326337.m644 v15304/EN.Certificate.RowMoves326337.m677;v14890/EN.Certificate.RowMoves326337.m645 v15268/EN.Certificate.RowMoves326337.m677;v14946/EN.Certificate.RowMoves326337.m644 v15335/EN.Certificate.RowMoves326337.m677;v14939/EN.Certificate.RowMoves326337.m644 v15328/EN.Certificate.RowMoves326337.m677;v02795/EN.Certificate.RowMoves326337.m33;v02892/EN.Certificate.RowMoves326337.m33;v02850/EN.Certificate.RowMoves326337.m33;v02829/EN.Certificate.RowMoves326337.m33"
 
+def Row077From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape214, shape214, shape214, shape214, shape214, shape214, shape214, shape215, shape215, shape215, shape215, shape215, shape215, shape216, shape216, shape216, shape216, shape216, shape216, shape216, shape217, shape217, shape217, shape217, shape217, shape217, shape217, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape219, shape219, shape219, shape219]
+
 noncomputable def Row077From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row077From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 77) (Row077From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 77) (Row077From000Column j)
+      (stored _) (stored _) (Row077From000Shapes[j.val]?.getD shape0)
       (Row077From000Witnesses[j.val]?.getD []) (Row077From000[j.val]?.getD ([], [])).1
 
 abbrev Row077From000Claim (j : Fin 116) : Prop := Row077From000Test j = true
@@ -252,7 +270,8 @@ theorem Row077From000OK (j : Fin 116) (hupper : 77 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 77).val] = some F ∧
       decodeFlag root block.flags[(Row077From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row077From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row077From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 77) (Row077From000Column j) (stored _) (stored _) (Row077From000Shapes[j.val]?.getD shape0) _ _ (Row077From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows072From000
 end
@@ -270,12 +289,14 @@ noncomputable def Row078From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row078From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11459/EN.Certificate.RowMoves326337.m629 v14286/EN.Certificate.RowMoves326337.m651;v11439/EN.Certificate.RowMoves326337.m630 v14259/EN.Certificate.RowMoves326337.m652;v11412/EN.Certificate.RowMoves326337.m629 v14226/EN.Certificate.RowMoves326337.m651;v11331/EN.Certificate.RowMoves326337.m629 v14194/EN.Certificate.RowMoves326337.m651;v11379/EN.Certificate.RowMoves326337.m630 v14148/EN.Certificate.RowMoves326337.m652;v11466/EN.Certificate.RowMoves326337.m630 v14299/EN.Certificate.RowMoves326337.m652;v13554/EN.Certificate.RowMoves326337.m632 v14821/EN.Certificate.RowMoves326337.m654;v13521/EN.Certificate.RowMoves326337.m632 v14870/EN.Certificate.RowMoves326337.m655;v13467/EN.Certificate.RowMoves326337.m632 v14775/EN.Certificate.RowMoves326337.m654;v13487/EN.Certificate.RowMoves326337.m631 v14853/EN.Certificate.RowMoves326337.m654;v13528/EN.Certificate.RowMoves326337.m632 v14863/EN.Certificate.RowMoves326337.m655;v13540/EN.Certificate.RowMoves326337.m632 v14877/EN.Certificate.RowMoves326337.m655;v14701/EN.Certificate.RowMoves326337.m633 v15187/EN.Certificate.RowMoves326337.m663;v14786/EN.Certificate.RowMoves326337.m633 v15254/EN.Certificate.RowMoves326337.m663;v14733/EN.Certificate.RowMoves326337.m633 v15187/EN.Certificate.RowMoves326337.m664;v14800/EN.Certificate.RowMoves326337.m633 v15236/EN.Certificate.RowMoves326337.m665;v14757/EN.Certificate.RowMoves326337.m634 v15230/EN.Certificate.RowMoves326337.m663;v14825/EN.Certificate.RowMoves326337.m633 v15236/EN.Certificate.RowMoves326337.m666;v14811/EN.Certificate.RowMoves326337.m633 v15230/EN.Certificate.RowMoves326337.m664;v14620/EN.Certificate.RowMoves326337.m635 v15012/EN.Certificate.RowMoves326337.m668;v14636/EN.Certificate.RowMoves326337.m641 v15123/EN.Certificate.RowMoves326337.m669;v14617/EN.Certificate.RowMoves326337.m641 v15011/EN.Certificate.RowMoves326337.m669;v14624/EN.Certificate.RowMoves326337.m639 v15042/EN.Certificate.RowMoves326337.m669;v14631/EN.Certificate.RowMoves326337.m638 v14951/EN.Certificate.RowMoves326337.m668;v14640/EN.Certificate.RowMoves326337.m643 v15098/EN.Certificate.RowMoves326337.m668;v14647/EN.Certificate.RowMoves326337.m637 v15117/EN.Certificate.RowMoves326337.m668;v14932/EN.Certificate.RowMoves326337.m644 v15349/EN.Certificate.RowMoves326337.m677;v15107/EN.Certificate.RowMoves326337.m644 v15416/EN.Certificate.RowMoves326337.m677;v15062/EN.Certificate.RowMoves326337.m644 v15349/EN.Certificate.RowMoves326337.m678;v15038/EN.Certificate.RowMoves326337.m644 v15398/EN.Certificate.RowMoves326337.m679;v14993/EN.Certificate.RowMoves326337.m644 v15392/EN.Certificate.RowMoves326337.m677;v14945/EN.Certificate.RowMoves326337.m645 v15286/EN.Certificate.RowMoves326337.m677;v15112/EN.Certificate.RowMoves326337.m645 v15398/EN.Certificate.RowMoves326337.m680;v15092/EN.Certificate.RowMoves326337.m645 v15392/EN.Certificate.RowMoves326337.m678;v02892/EN.Certificate.RowMoves326337.m33;v03065/EN.Certificate.RowMoves326337.m33;v03006/EN.Certificate.RowMoves326337.m34;v02989/EN.Certificate.RowMoves326337.m33"
 
+def Row078From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape214, shape214, shape214, shape214, shape214, shape214, shape215, shape215, shape215, shape215, shape215, shape215, shape216, shape216, shape216, shape216, shape216, shape216, shape216, shape217, shape217, shape217, shape217, shape217, shape217, shape217, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape219, shape219, shape219, shape219]
+
 noncomputable def Row078From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row078From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 78) (Row078From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 78) (Row078From000Column j)
+      (stored _) (stored _) (Row078From000Shapes[j.val]?.getD shape0)
       (Row078From000Witnesses[j.val]?.getD []) (Row078From000[j.val]?.getD ([], [])).1
 
 abbrev Row078From000Claim (j : Fin 116) : Prop := Row078From000Test j = true
@@ -292,7 +313,8 @@ theorem Row078From000OK (j : Fin 116) (hupper : 78 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 78).val] = some F ∧
       decodeFlag root block.flags[(Row078From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row078From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row078From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 78) (Row078From000Column j) (stored _) (stored _) (Row078From000Shapes[j.val]?.getD shape0) _ _ (Row078From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -302,12 +324,14 @@ noncomputable def Row079From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row079From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11432/EN.Certificate.RowMoves326337.m629 v14252/EN.Certificate.RowMoves326337.m651;v11406/EN.Certificate.RowMoves326337.m629 v14220/EN.Certificate.RowMoves326337.m651;v11325/EN.Certificate.RowMoves326337.m629 v14188/EN.Certificate.RowMoves326337.m651;v11372/EN.Certificate.RowMoves326337.m630 v14141/EN.Certificate.RowMoves326337.m652;v11453/EN.Certificate.RowMoves326337.m629 v14280/EN.Certificate.RowMoves326337.m651;v13614/EN.Certificate.RowMoves326337.m631 v14796/EN.Certificate.RowMoves326337.m654;v13561/EN.Certificate.RowMoves326337.m632 v14845/EN.Certificate.RowMoves326337.m655;v13514/EN.Certificate.RowMoves326337.m632 v14747/EN.Certificate.RowMoves326337.m654;v13515/EN.Certificate.RowMoves326337.m631 v14834/EN.Certificate.RowMoves326337.m655;v13594/EN.Certificate.RowMoves326337.m632 v14838/EN.Certificate.RowMoves326337.m655;v13595/EN.Certificate.RowMoves326337.m631 v14852/EN.Certificate.RowMoves326337.m655;v14708/EN.Certificate.RowMoves326337.m633 v15180/EN.Certificate.RowMoves326337.m663;v14793/EN.Certificate.RowMoves326337.m633 v15248/EN.Certificate.RowMoves326337.m663;v14740/EN.Certificate.RowMoves326337.m633 v15180/EN.Certificate.RowMoves326337.m664;v14836/EN.Certificate.RowMoves326337.m634 v15222/EN.Certificate.RowMoves326337.m665;v14750/EN.Certificate.RowMoves326337.m634 v15223/EN.Certificate.RowMoves326337.m663;v14857/EN.Certificate.RowMoves326337.m633 v15222/EN.Certificate.RowMoves326337.m666;v14843/EN.Certificate.RowMoves326337.m633 v15223/EN.Certificate.RowMoves326337.m664;v14620/EN.Certificate.RowMoves326337.m636 v14998/EN.Certificate.RowMoves326337.m668;v14642/EN.Certificate.RowMoves326337.m635 v15097/EN.Certificate.RowMoves326337.m669;v14628/EN.Certificate.RowMoves326337.m643 v14983/EN.Certificate.RowMoves326337.m669;v14631/EN.Certificate.RowMoves326337.m637 v15028/EN.Certificate.RowMoves326337.m669;v14624/EN.Certificate.RowMoves326337.m640 v14937/EN.Certificate.RowMoves326337.m668;v14646/EN.Certificate.RowMoves326337.m642 v15085/EN.Certificate.RowMoves326337.m669;v14647/EN.Certificate.RowMoves326337.m638 v15090/EN.Certificate.RowMoves326337.m669;v14925/EN.Certificate.RowMoves326337.m644 v15342/EN.Certificate.RowMoves326337.m677;v15081/EN.Certificate.RowMoves326337.m644 v15410/EN.Certificate.RowMoves326337.m677;v15055/EN.Certificate.RowMoves326337.m644 v15342/EN.Certificate.RowMoves326337.m678;v15031/EN.Certificate.RowMoves326337.m644 v15384/EN.Certificate.RowMoves326337.m679;v14986/EN.Certificate.RowMoves326337.m644 v15385/EN.Certificate.RowMoves326337.m677;v14938/EN.Certificate.RowMoves326337.m645 v15280/EN.Certificate.RowMoves326337.m679;v15093/EN.Certificate.RowMoves326337.m644 v15384/EN.Certificate.RowMoves326337.m680;v15086/EN.Certificate.RowMoves326337.m645 v15385/EN.Certificate.RowMoves326337.m678;v02871/EN.Certificate.RowMoves326337.m33;v03044/EN.Certificate.RowMoves326337.m33;v02964/EN.Certificate.RowMoves326337.m34;v02968/EN.Certificate.RowMoves326337.m33"
 
+def Row079From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape214, shape214, shape214, shape214, shape214, shape215, shape215, shape215, shape215, shape215, shape215, shape216, shape216, shape216, shape216, shape216, shape216, shape216, shape217, shape217, shape217, shape217, shape217, shape217, shape217, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape219, shape219, shape219, shape219]
+
 noncomputable def Row079From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row079From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 79) (Row079From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 79) (Row079From000Column j)
+      (stored _) (stored _) (Row079From000Shapes[j.val]?.getD shape0)
       (Row079From000Witnesses[j.val]?.getD []) (Row079From000[j.val]?.getD ([], [])).1
 
 abbrev Row079From000Claim (j : Fin 116) : Prop := Row079From000Test j = true
@@ -324,7 +348,8 @@ theorem Row079From000OK (j : Fin 116) (hupper : 79 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 79).val] = some F ∧
       decodeFlag root block.flags[(Row079From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row079From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row079From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 79) (Row079From000Column j) (stored _) (stored _) (Row079From000Shapes[j.val]?.getD shape0) _ _ (Row079From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows072From000
 end
@@ -342,12 +367,14 @@ noncomputable def Row080From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row080From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11399/EN.Certificate.RowMoves326337.m629 v14213/EN.Certificate.RowMoves326337.m651;v11318/EN.Certificate.RowMoves326337.m629 v14181/EN.Certificate.RowMoves326337.m651;v11358/EN.Certificate.RowMoves326337.m630 v14127/EN.Certificate.RowMoves326337.m652;v11419/EN.Certificate.RowMoves326337.m630 v14239/EN.Certificate.RowMoves326337.m652;v13507/EN.Certificate.RowMoves326337.m632 v14729/EN.Certificate.RowMoves326337.m654;v13467/EN.Certificate.RowMoves326337.m632 v14775/EN.Certificate.RowMoves326337.m654;v13460/EN.Certificate.RowMoves326337.m632 v14722/EN.Certificate.RowMoves326337.m654;v13481/EN.Certificate.RowMoves326337.m632 v14736/EN.Certificate.RowMoves326337.m654;v13474/EN.Certificate.RowMoves326337.m632 v14761/EN.Certificate.RowMoves326337.m654;v13493/EN.Certificate.RowMoves326337.m632 v14768/EN.Certificate.RowMoves326337.m654;v14707/EN.Certificate.RowMoves326337.m634 v15149/EN.Certificate.RowMoves326337.m663;v14800/EN.Certificate.RowMoves326337.m633 v15236/EN.Certificate.RowMoves326337.m665;v14751/EN.Certificate.RowMoves326337.m633 v15173/EN.Certificate.RowMoves326337.m664;v14831/EN.Certificate.RowMoves326337.m634 v15200/EN.Certificate.RowMoves326337.m665;v14739/EN.Certificate.RowMoves326337.m634 v15206/EN.Certificate.RowMoves326337.m665;v14849/EN.Certificate.RowMoves326337.m634 v15212/EN.Certificate.RowMoves326337.m665;v14842/EN.Certificate.RowMoves326337.m634 v15217/EN.Certificate.RowMoves326337.m665;v14612/EN.Certificate.RowMoves326337.m641 v14964/EN.Certificate.RowMoves326337.m669;v14617/EN.Certificate.RowMoves326337.m641 v15011/EN.Certificate.RowMoves326337.m669;v14601/EN.Certificate.RowMoves326337.m643 v14957/EN.Certificate.RowMoves326337.m669;v14607/EN.Certificate.RowMoves326337.m641 v14969/EN.Certificate.RowMoves326337.m669;v14611/EN.Certificate.RowMoves326337.m643 v14902/EN.Certificate.RowMoves326337.m668;v14616/EN.Certificate.RowMoves326337.m643 v14997/EN.Certificate.RowMoves326337.m669;v14629/EN.Certificate.RowMoves326337.m641 v15004/EN.Certificate.RowMoves326337.m669;v14911/EN.Certificate.RowMoves326337.m644 v15311/EN.Certificate.RowMoves326337.m677;v15038/EN.Certificate.RowMoves326337.m644 v15398/EN.Certificate.RowMoves326337.m679;v15024/EN.Certificate.RowMoves326337.m645 v15335/EN.Certificate.RowMoves326337.m678;v15019/EN.Certificate.RowMoves326337.m645 v15362/EN.Certificate.RowMoves326337.m679;v14972/EN.Certificate.RowMoves326337.m644 v15368/EN.Certificate.RowMoves326337.m679;v14910/EN.Certificate.RowMoves326337.m645 v15274/EN.Certificate.RowMoves326337.m679;v15037/EN.Certificate.RowMoves326337.m645 v15374/EN.Certificate.RowMoves326337.m679;v15030/EN.Certificate.RowMoves326337.m645 v15379/EN.Certificate.RowMoves326337.m679;v02850/EN.Certificate.RowMoves326337.m33;v03006/EN.Certificate.RowMoves326337.m34;v02930/EN.Certificate.RowMoves326337.m34;v02949/EN.Certificate.RowMoves326337.m34"
 
+def Row080From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape214, shape214, shape214, shape214, shape215, shape215, shape215, shape215, shape215, shape215, shape216, shape216, shape216, shape216, shape216, shape216, shape216, shape217, shape217, shape217, shape217, shape217, shape217, shape217, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape219, shape219, shape219, shape219]
+
 noncomputable def Row080From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row080From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 80) (Row080From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 80) (Row080From000Column j)
+      (stored _) (stored _) (Row080From000Shapes[j.val]?.getD shape0)
       (Row080From000Witnesses[j.val]?.getD []) (Row080From000[j.val]?.getD ([], [])).1
 
 abbrev Row080From000Claim (j : Fin 116) : Prop := Row080From000Test j = true
@@ -364,7 +391,8 @@ theorem Row080From000OK (j : Fin 116) (hupper : 80 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 80).val] = some F ∧
       decodeFlag root block.flags[(Row080From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row080From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row080From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 80) (Row080From000Column j) (stored _) (stored _) (Row080From000Shapes[j.val]?.getD shape0) _ _ (Row080From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -374,12 +402,14 @@ noncomputable def Row081From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row081From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11305/EN.Certificate.RowMoves326337.m629 v14175/EN.Certificate.RowMoves326337.m651;v11312/EN.Certificate.RowMoves326337.m630 v14120/EN.Certificate.RowMoves326337.m652;v11338/EN.Certificate.RowMoves326337.m630 v14207/EN.Certificate.RowMoves326337.m652;v13501/EN.Certificate.RowMoves326337.m631 v14789/EN.Certificate.RowMoves326337.m654;v13487/EN.Certificate.RowMoves326337.m631 v14853/EN.Certificate.RowMoves326337.m654;v13481/EN.Certificate.RowMoves326337.m632 v14736/EN.Certificate.RowMoves326337.m654;v13461/EN.Certificate.RowMoves326337.m631 v14828/EN.Certificate.RowMoves326337.m654;v13494/EN.Certificate.RowMoves326337.m631 v14839/EN.Certificate.RowMoves326337.m654;v13475/EN.Certificate.RowMoves326337.m631 v14846/EN.Certificate.RowMoves326337.m654;v14693/EN.Certificate.RowMoves326337.m634 v15142/EN.Certificate.RowMoves326337.m663;v14757/EN.Certificate.RowMoves326337.m634 v15230/EN.Certificate.RowMoves326337.m663;v14744/EN.Certificate.RowMoves326337.m634 v15166/EN.Certificate.RowMoves326337.m664;v14739/EN.Certificate.RowMoves326337.m634 v15206/EN.Certificate.RowMoves326337.m665;v14725/EN.Certificate.RowMoves326337.m634 v15201/EN.Certificate.RowMoves326337.m663;v14771/EN.Certificate.RowMoves326337.m634 v15217/EN.Certificate.RowMoves326337.m666;v14764/EN.Certificate.RowMoves326337.m634 v15213/EN.Certificate.RowMoves326337.m663;v14608/EN.Certificate.RowMoves326337.m637 v14970/EN.Certificate.RowMoves326337.m668;v14624/EN.Certificate.RowMoves326337.m639 v15042/EN.Certificate.RowMoves326337.m669;v14607/EN.Certificate.RowMoves326337.m641 v14969/EN.Certificate.RowMoves326337.m669;v14602/EN.Certificate.RowMoves326337.m639 v15018/EN.Certificate.RowMoves326337.m669;v14613/EN.Certificate.RowMoves326337.m637 v14909/EN.Certificate.RowMoves326337.m668;v14630/EN.Certificate.RowMoves326337.m639 v15029/EN.Certificate.RowMoves326337.m668;v14619/EN.Certificate.RowMoves326337.m637 v15036/EN.Certificate.RowMoves326337.m668;v14897/EN.Certificate.RowMoves326337.m644 v15304/EN.Certificate.RowMoves326337.m677;v14993/EN.Certificate.RowMoves326337.m644 v15392/EN.Certificate.RowMoves326337.m677;v14979/EN.Certificate.RowMoves326337.m644 v15328/EN.Certificate.RowMoves326337.m678;v14972/EN.Certificate.RowMoves326337.m644 v15368/EN.Certificate.RowMoves326337.m679;v14960/EN.Certificate.RowMoves326337.m644 v15363/EN.Certificate.RowMoves326337.m677;v14903/EN.Certificate.RowMoves326337.m645 v15275/EN.Certificate.RowMoves326337.m677;v15007/EN.Certificate.RowMoves326337.m644 v15379/EN.Certificate.RowMoves326337.m680;v15000/EN.Certificate.RowMoves326337.m644 v15375/EN.Certificate.RowMoves326337.m677;v02829/EN.Certificate.RowMoves326337.m33;v02989/EN.Certificate.RowMoves326337.m33;v02949/EN.Certificate.RowMoves326337.m34;v02934/EN.Certificate.RowMoves326337.m33"
 
+def Row081From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape214, shape214, shape214, shape215, shape215, shape215, shape215, shape215, shape215, shape216, shape216, shape216, shape216, shape216, shape216, shape216, shape217, shape217, shape217, shape217, shape217, shape217, shape217, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape219, shape219, shape219, shape219]
+
 noncomputable def Row081From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row081From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 81) (Row081From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 81) (Row081From000Column j)
+      (stored _) (stored _) (Row081From000Shapes[j.val]?.getD shape0)
       (Row081From000Witnesses[j.val]?.getD []) (Row081From000[j.val]?.getD ([], [])).1
 
 abbrev Row081From000Claim (j : Fin 116) : Prop := Row081From000Test j = true
@@ -396,7 +426,8 @@ theorem Row081From000OK (j : Fin 116) (hupper : 81 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 81).val] = some F ∧
       decodeFlag root block.flags[(Row081From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row081From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row081From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 81) (Row081From000Column j) (stored _) (stored _) (Row081From000Shapes[j.val]?.getD shape0) _ _ (Row081From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows080From000
 end
@@ -414,12 +445,14 @@ noncomputable def Row082From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row082From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11351/EN.Certificate.RowMoves326337.m629 v14113/EN.Certificate.RowMoves326337.m651;v11393/EN.Certificate.RowMoves326337.m629 v14169/EN.Certificate.RowMoves326337.m651;v13608/EN.Certificate.RowMoves326337.m632 v14697/EN.Certificate.RowMoves326337.m654;v13547/EN.Certificate.RowMoves326337.m632 v14714/EN.Certificate.RowMoves326337.m655;v13500/EN.Certificate.RowMoves326337.m632 v14690/EN.Certificate.RowMoves326337.m654;v13508/EN.Certificate.RowMoves326337.m631 v14704/EN.Certificate.RowMoves326337.m654;v13580/EN.Certificate.RowMoves326337.m632 v14710/EN.Certificate.RowMoves326337.m655;v13588/EN.Certificate.RowMoves326337.m631 v14715/EN.Certificate.RowMoves326337.m654;v14700/EN.Certificate.RowMoves326337.m634 v15135/EN.Certificate.RowMoves326337.m665;v14804/EN.Certificate.RowMoves326337.m634 v15193/EN.Certificate.RowMoves326337.m665;v14758/EN.Certificate.RowMoves326337.m633 v15160/EN.Certificate.RowMoves326337.m665;v14792/EN.Certificate.RowMoves326337.m634 v15141/EN.Certificate.RowMoves326337.m665;v14732/EN.Certificate.RowMoves326337.m634 v15148/EN.Certificate.RowMoves326337.m665;v14817/EN.Certificate.RowMoves326337.m634 v15165/EN.Certificate.RowMoves326337.m665;v14810/EN.Certificate.RowMoves326337.m634 v15172/EN.Certificate.RowMoves326337.m665;v14612/EN.Certificate.RowMoves326337.m642 v14901/EN.Certificate.RowMoves326337.m669;v14628/EN.Certificate.RowMoves326337.m681 v14950/EN.Certificate.RowMoves326337.m669;v14606/EN.Certificate.RowMoves326337.m643 v14894/EN.Certificate.RowMoves326337.m669;v14611/EN.Certificate.RowMoves326337.m681 v14908/EN.Certificate.RowMoves326337.m669;v14607/EN.Certificate.RowMoves326337.m642 v14889/EN.Certificate.RowMoves326337.m669;v14623/EN.Certificate.RowMoves326337.m681 v14936/EN.Certificate.RowMoves326337.m669;v14629/EN.Certificate.RowMoves326337.m642 v14943/EN.Certificate.RowMoves326337.m669;v14904/EN.Certificate.RowMoves326337.m644 v15297/EN.Certificate.RowMoves326337.m679;v15006/EN.Certificate.RowMoves326337.m645 v15355/EN.Certificate.RowMoves326337.m679;v14978/EN.Certificate.RowMoves326337.m645 v15322/EN.Certificate.RowMoves326337.m679;v14971/EN.Certificate.RowMoves326337.m645 v15303/EN.Certificate.RowMoves326337.m679;v14965/EN.Certificate.RowMoves326337.m645 v15310/EN.Certificate.RowMoves326337.m679;v14896/EN.Certificate.RowMoves326337.m645 v15267/EN.Certificate.RowMoves326337.m679;v14992/EN.Certificate.RowMoves326337.m645 v15327/EN.Certificate.RowMoves326337.m679;v14985/EN.Certificate.RowMoves326337.m645 v15334/EN.Certificate.RowMoves326337.m679;v02810/EN.Certificate.RowMoves326337.m34;v02909/EN.Certificate.RowMoves326337.m34;v02825/EN.Certificate.RowMoves326337.m34;v02846/EN.Certificate.RowMoves326337.m34"
 
+def Row082From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape214, shape214, shape215, shape215, shape215, shape215, shape215, shape215, shape216, shape216, shape216, shape216, shape216, shape216, shape216, shape217, shape217, shape217, shape217, shape217, shape217, shape217, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape219, shape219, shape219, shape219]
+
 noncomputable def Row082From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row082From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 82) (Row082From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 82) (Row082From000Column j)
+      (stored _) (stored _) (Row082From000Shapes[j.val]?.getD shape0)
       (Row082From000Witnesses[j.val]?.getD []) (Row082From000[j.val]?.getD ([], [])).1
 
 abbrev Row082From000Claim (j : Fin 116) : Prop := Row082From000Test j = true
@@ -436,7 +469,8 @@ theorem Row082From000OK (j : Fin 116) (hupper : 82 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 82).val] = some F ∧
       decodeFlag root block.flags[(Row082From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row082From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row082From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 82) (Row082From000Column j) (stored _) (stored _) (Row082From000Shapes[j.val]?.getD shape0) _ _ (Row082From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -446,12 +480,14 @@ noncomputable def Row083From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row083From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11479/EN.Certificate.RowMoves326337.m629 v14325/EN.Certificate.RowMoves326337.m651;v13548/EN.Certificate.RowMoves326337.m631 v14802/EN.Certificate.RowMoves326337.m655;v13535/EN.Certificate.RowMoves326337.m632 v14813/EN.Certificate.RowMoves326337.m655;v13486/EN.Certificate.RowMoves326337.m632 v14754/EN.Certificate.RowMoves326337.m654;v13468/EN.Certificate.RowMoves326337.m631 v14795/EN.Certificate.RowMoves326337.m655;v13541/EN.Certificate.RowMoves326337.m631 v14806/EN.Certificate.RowMoves326337.m655;v13529/EN.Certificate.RowMoves326337.m631 v14820/EN.Certificate.RowMoves326337.m655;v14719/EN.Certificate.RowMoves326337.m633 v15194/EN.Certificate.RowMoves326337.m663;v14818/EN.Certificate.RowMoves326337.m633 v15258/EN.Certificate.RowMoves326337.m665;v14772/EN.Certificate.RowMoves326337.m633 v15194/EN.Certificate.RowMoves326337.m664;v14856/EN.Certificate.RowMoves326337.m634 v15229/EN.Certificate.RowMoves326337.m665;v14778/EN.Certificate.RowMoves326337.m634 v15237/EN.Certificate.RowMoves326337.m663;v14879/EN.Certificate.RowMoves326337.m634 v15229/EN.Certificate.RowMoves326337.m666;v14868/EN.Certificate.RowMoves326337.m633 v15237/EN.Certificate.RowMoves326337.m664;v14632/EN.Certificate.RowMoves326337.m635 v15005/EN.Certificate.RowMoves326337.m668;v14646/EN.Certificate.RowMoves326337.m641 v15116/EN.Certificate.RowMoves326337.m669;v14623/EN.Certificate.RowMoves326337.m643 v14990/EN.Certificate.RowMoves326337.m669;v14618/EN.Certificate.RowMoves326337.m639 v15035/EN.Certificate.RowMoves326337.m669;v14630/EN.Certificate.RowMoves326337.m640 v14944/EN.Certificate.RowMoves326337.m668;v14645/EN.Certificate.RowMoves326337.m643 v15091/EN.Certificate.RowMoves326337.m668;v14641/EN.Certificate.RowMoves326337.m639 v15111/EN.Certificate.RowMoves326337.m669;v14953/EN.Certificate.RowMoves326337.m644 v15356/EN.Certificate.RowMoves326337.m677;v15119/EN.Certificate.RowMoves326337.m644 v15420/EN.Certificate.RowMoves326337.m679;v15067/EN.Certificate.RowMoves326337.m645 v15356/EN.Certificate.RowMoves326337.m678;v15043/EN.Certificate.RowMoves326337.m645 v15391/EN.Certificate.RowMoves326337.m679;v15014/EN.Certificate.RowMoves326337.m644 v15399/EN.Certificate.RowMoves326337.m677;v14952/EN.Certificate.RowMoves326337.m645 v15285/EN.Certificate.RowMoves326337.m679;v15118/EN.Certificate.RowMoves326337.m645 v15391/EN.Certificate.RowMoves326337.m680;v15099/EN.Certificate.RowMoves326337.m645 v15399/EN.Certificate.RowMoves326337.m678;v02913/EN.Certificate.RowMoves326337.m33;v03080/EN.Certificate.RowMoves326337.m34;v02985/EN.Certificate.RowMoves326337.m34;v03010/EN.Certificate.RowMoves326337.m33"
 
+def Row083From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape214, shape215, shape215, shape215, shape215, shape215, shape215, shape216, shape216, shape216, shape216, shape216, shape216, shape216, shape217, shape217, shape217, shape217, shape217, shape217, shape217, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape218, shape219, shape219, shape219, shape219]
+
 noncomputable def Row083From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row083From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 83) (Row083From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 83) (Row083From000Column j)
+      (stored _) (stored _) (Row083From000Shapes[j.val]?.getD shape0)
       (Row083From000Witnesses[j.val]?.getD []) (Row083From000[j.val]?.getD ([], [])).1
 
 abbrev Row083From000Claim (j : Fin 116) : Prop := Row083From000Test j = true
@@ -468,7 +504,8 @@ theorem Row083From000OK (j : Fin 116) (hupper : 83 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 83).val] = some F ∧
       decodeFlag root block.flags[(Row083From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row083From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row083From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 83) (Row083From000Column j) (stored _) (stored _) (Row083From000Shapes[j.val]?.getD shape0) _ _ (Row083From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows080From000
 end
@@ -492,12 +529,14 @@ noncomputable def Row084From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row084From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07863/EN.Certificate.RowMoves326337.m682 v12986/EN.Certificate.RowMoves326337.m689;v07777/EN.Certificate.RowMoves326337.m682 v12942/EN.Certificate.RowMoves326337.m689;v07745/EN.Certificate.RowMoves326337.m682 v12856/EN.Certificate.RowMoves326337.m689;v07837/EN.Certificate.RowMoves326337.m682 v12967/EN.Certificate.RowMoves326337.m689;v07818/EN.Certificate.RowMoves326337.m683 v12902/EN.Certificate.RowMoves326337.m690;v07857/EN.Certificate.RowMoves326337.m683 v12992/EN.Certificate.RowMoves326337.m690;v11247/EN.Certificate.RowMoves326337.m684 v14870/EN.Certificate.RowMoves326337.m692;v11112/EN.Certificate.RowMoves326337.m684 v14821/EN.Certificate.RowMoves326337.m691;v11253/EN.Certificate.RowMoves326337.m684 v14845/EN.Certificate.RowMoves326337.m692;v11160/EN.Certificate.RowMoves326337.m684 v14775/EN.Certificate.RowMoves326337.m691;v11220/EN.Certificate.RowMoves326337.m684 v14863/EN.Certificate.RowMoves326337.m692;v11167/EN.Certificate.RowMoves326337.m685 v14714/EN.Certificate.RowMoves326337.m692;v11227/EN.Certificate.RowMoves326337.m685 v14767/EN.Certificate.RowMoves326337.m692;v10685/EN.Certificate.RowMoves326337.m686 v13770/EN.Certificate.RowMoves326337.m693;v10601/EN.Certificate.RowMoves326337.m686 v13777/EN.Certificate.RowMoves326337.m693;v10454/EN.Certificate.RowMoves326337.m686 v13643/EN.Certificate.RowMoves326337.m693;v10636/EN.Certificate.RowMoves326337.m686 v13730/EN.Certificate.RowMoves326337.m693;v10664/EN.Certificate.RowMoves326337.m686 v13676/EN.Certificate.RowMoves326337.m693;v10510/EN.Certificate.RowMoves326337.m686 v13695/EN.Certificate.RowMoves326337.m694;v10692/EN.Certificate.RowMoves326337.m686 v13789/EN.Certificate.RowMoves326337.m693;v14040/EN.Certificate.RowMoves326337.m687 v15103/EN.Certificate.RowMoves326337.m695;v13928/EN.Certificate.RowMoves326337.m687 v15110/EN.Certificate.RowMoves326337.m695;v14047/EN.Certificate.RowMoves326337.m687 v15034/EN.Certificate.RowMoves326337.m695;v13883/EN.Certificate.RowMoves326337.m687 v15058/EN.Certificate.RowMoves326337.m695;v13994/EN.Certificate.RowMoves326337.m687 v15077/EN.Certificate.RowMoves326337.m695;v14033/EN.Certificate.RowMoves326337.m687 v14928/EN.Certificate.RowMoves326337.m695;v13890/EN.Certificate.RowMoves326337.m688 v14942/EN.Certificate.RowMoves326337.m696;v14001/EN.Certificate.RowMoves326337.m688 v15003/EN.Certificate.RowMoves326337.m696;v02718/EN.Certificate.RowMoves326337.m35;v02739/EN.Certificate.RowMoves326337.m35;v02587/EN.Certificate.RowMoves326337.m35;v02642/EN.Certificate.RowMoves326337.m35"
 
+def Row084From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape220, shape220, shape220, shape220, shape220, shape220, shape221, shape221, shape221, shape221, shape221, shape221, shape221, shape222, shape222, shape222, shape222, shape222, shape222, shape222, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape224, shape224, shape224, shape224]
+
 noncomputable def Row084From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row084From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 84) (Row084From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 84) (Row084From000Column j)
+      (stored _) (stored _) (Row084From000Shapes[j.val]?.getD shape0)
       (Row084From000Witnesses[j.val]?.getD []) (Row084From000[j.val]?.getD ([], [])).1
 
 abbrev Row084From000Claim (j : Fin 116) : Prop := Row084From000Test j = true
@@ -514,7 +553,8 @@ theorem Row084From000OK (j : Fin 116) (hupper : 84 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 84).val] = some F ∧
       decodeFlag root block.flags[(Row084From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row084From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row084From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 84) (Row084From000Column j) (stored _) (stored _) (Row084From000Shapes[j.val]?.getD shape0) _ _ (Row084From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -524,12 +564,14 @@ noncomputable def Row085From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row085From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07751/EN.Certificate.RowMoves326337.m682 v12930/EN.Certificate.RowMoves326337.m689;v07719/EN.Certificate.RowMoves326337.m682 v12844/EN.Certificate.RowMoves326337.m689;v07764/EN.Certificate.RowMoves326337.m682 v12936/EN.Certificate.RowMoves326337.m689;v07758/EN.Certificate.RowMoves326337.m683 v12888/EN.Certificate.RowMoves326337.m690;v07771/EN.Certificate.RowMoves326337.m683 v12948/EN.Certificate.RowMoves326337.m690;v11112/EN.Certificate.RowMoves326337.m684 v14821/EN.Certificate.RowMoves326337.m691;v11079/EN.Certificate.RowMoves326337.m684 v14782/EN.Certificate.RowMoves326337.m691;v11112/EN.Certificate.RowMoves326337.m685 v14796/EN.Certificate.RowMoves326337.m691;v11086/EN.Certificate.RowMoves326337.m684 v14729/EN.Certificate.RowMoves326337.m691;v11099/EN.Certificate.RowMoves326337.m684 v14807/EN.Certificate.RowMoves326337.m691;v11086/EN.Certificate.RowMoves326337.m685 v14697/EN.Certificate.RowMoves326337.m691;v11099/EN.Certificate.RowMoves326337.m685 v14753/EN.Certificate.RowMoves326337.m692;v10601/EN.Certificate.RowMoves326337.m686 v13777/EN.Certificate.RowMoves326337.m693;v10580/EN.Certificate.RowMoves326337.m686 v13770/EN.Certificate.RowMoves326337.m694;v10433/EN.Certificate.RowMoves326337.m686 v13643/EN.Certificate.RowMoves326337.m694;v10587/EN.Certificate.RowMoves326337.m686 v13742/EN.Certificate.RowMoves326337.m693;v10594/EN.Certificate.RowMoves326337.m686 v13695/EN.Certificate.RowMoves326337.m693;v10489/EN.Certificate.RowMoves326337.m686 v13676/EN.Certificate.RowMoves326337.m694;v10608/EN.Certificate.RowMoves326337.m686 v13782/EN.Certificate.RowMoves326337.m694;v13928/EN.Certificate.RowMoves326337.m687 v15110/EN.Certificate.RowMoves326337.m695;v13897/EN.Certificate.RowMoves326337.m687 v15103/EN.Certificate.RowMoves326337.m696;v13928/EN.Certificate.RowMoves326337.m688 v15034/EN.Certificate.RowMoves326337.m696;v13841/EN.Certificate.RowMoves326337.m687 v15058/EN.Certificate.RowMoves326337.m696;v13909/EN.Certificate.RowMoves326337.m687 v15089/EN.Certificate.RowMoves326337.m695;v13922/EN.Certificate.RowMoves326337.m687 v14942/EN.Certificate.RowMoves326337.m695;v13841/EN.Certificate.RowMoves326337.m688 v14928/EN.Certificate.RowMoves326337.m696;v13909/EN.Certificate.RowMoves326337.m688 v14989/EN.Certificate.RowMoves326337.m696;v02739/EN.Certificate.RowMoves326337.m35;v02718/EN.Certificate.RowMoves326337.m36;v02587/EN.Certificate.RowMoves326337.m36;v02676/EN.Certificate.RowMoves326337.m35"
 
+def Row085From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape220, shape220, shape220, shape220, shape220, shape221, shape221, shape221, shape221, shape221, shape221, shape221, shape222, shape222, shape222, shape222, shape222, shape222, shape222, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape224, shape224, shape224, shape224]
+
 noncomputable def Row085From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row085From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 85) (Row085From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 85) (Row085From000Column j)
+      (stored _) (stored _) (Row085From000Shapes[j.val]?.getD shape0)
       (Row085From000Witnesses[j.val]?.getD []) (Row085From000[j.val]?.getD ([], [])).1
 
 abbrev Row085From000Claim (j : Fin 116) : Prop := Row085From000Test j = true
@@ -546,7 +588,8 @@ theorem Row085From000OK (j : Fin 116) (hupper : 85 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 85).val] = some F ∧
       decodeFlag root block.flags[(Row085From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row085From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row085From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 85) (Row085From000Column j) (stored _) (stored _) (Row085From000Shapes[j.val]?.getD shape0) _ _ (Row085From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows080From000
 end
@@ -564,12 +607,14 @@ noncomputable def Row086From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row086From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07713/EN.Certificate.RowMoves326337.m682 v12831/EN.Certificate.RowMoves326337.m689;v07732/EN.Certificate.RowMoves326337.m682 v12850/EN.Certificate.RowMoves326337.m689;v07726/EN.Certificate.RowMoves326337.m683 v12837/EN.Certificate.RowMoves326337.m690;v07739/EN.Certificate.RowMoves326337.m683 v12862/EN.Certificate.RowMoves326337.m690;v11160/EN.Certificate.RowMoves326337.m684 v14775/EN.Certificate.RowMoves326337.m691;v11086/EN.Certificate.RowMoves326337.m684 v14729/EN.Certificate.RowMoves326337.m691;v11167/EN.Certificate.RowMoves326337.m684 v14747/EN.Certificate.RowMoves326337.m691;v11119/EN.Certificate.RowMoves326337.m684 v14722/EN.Certificate.RowMoves326337.m691;v11139/EN.Certificate.RowMoves326337.m684 v14761/EN.Certificate.RowMoves326337.m691;v11125/EN.Certificate.RowMoves326337.m684 v14690/EN.Certificate.RowMoves326337.m691;v11146/EN.Certificate.RowMoves326337.m684 v14742/EN.Certificate.RowMoves326337.m692;v10454/EN.Certificate.RowMoves326337.m686 v13643/EN.Certificate.RowMoves326337.m693;v10433/EN.Certificate.RowMoves326337.m686 v13643/EN.Certificate.RowMoves326337.m694;v10412/EN.Certificate.RowMoves326337.m686 v13624/EN.Certificate.RowMoves326337.m693;v10440/EN.Certificate.RowMoves326337.m686 v13636/EN.Certificate.RowMoves326337.m693;v10447/EN.Certificate.RowMoves326337.m686 v13629/EN.Certificate.RowMoves326337.m693;v10419/EN.Certificate.RowMoves326337.m686 v13629/EN.Certificate.RowMoves326337.m694;v10461/EN.Certificate.RowMoves326337.m686 v13650/EN.Certificate.RowMoves326337.m694;v13883/EN.Certificate.RowMoves326337.m687 v15058/EN.Certificate.RowMoves326337.m695;v13841/EN.Certificate.RowMoves326337.m687 v15058/EN.Certificate.RowMoves326337.m696;v13890/EN.Certificate.RowMoves326337.m687 v15022/EN.Certificate.RowMoves326337.m695;v13828/EN.Certificate.RowMoves326337.m687 v15046/EN.Certificate.RowMoves326337.m695;v13855/EN.Certificate.RowMoves326337.m687 v15051/EN.Certificate.RowMoves326337.m695;v13876/EN.Certificate.RowMoves326337.m687 v14914/EN.Certificate.RowMoves326337.m695;v13835/EN.Certificate.RowMoves326337.m687 v14914/EN.Certificate.RowMoves326337.m696;v13862/EN.Certificate.RowMoves326337.m687 v14975/EN.Certificate.RowMoves326337.m696;v02587/EN.Certificate.RowMoves326337.m35;v02587/EN.Certificate.RowMoves326337.m36;v02553/EN.Certificate.RowMoves326337.m35;v02566/EN.Certificate.RowMoves326337.m35"
 
+def Row086From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape220, shape220, shape220, shape220, shape221, shape221, shape221, shape221, shape221, shape221, shape221, shape222, shape222, shape222, shape222, shape222, shape222, shape222, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape224, shape224, shape224, shape224]
+
 noncomputable def Row086From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row086From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 86) (Row086From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 86) (Row086From000Column j)
+      (stored _) (stored _) (Row086From000Shapes[j.val]?.getD shape0)
       (Row086From000Witnesses[j.val]?.getD []) (Row086From000[j.val]?.getD ([], [])).1
 
 abbrev Row086From000Claim (j : Fin 116) : Prop := Row086From000Test j = true
@@ -586,7 +631,8 @@ theorem Row086From000OK (j : Fin 116) (hupper : 86 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 86).val] = some F ∧
       decodeFlag root block.flags[(Row086From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row086From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row086From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 86) (Row086From000Column j) (stored _) (stored _) (Row086From000Shapes[j.val]?.getD shape0) _ _ (Row086From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -596,12 +642,14 @@ noncomputable def Row087From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row087From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07824/EN.Certificate.RowMoves326337.m682 v12961/EN.Certificate.RowMoves326337.m689;v07797/EN.Certificate.RowMoves326337.m683 v12895/EN.Certificate.RowMoves326337.m690;v07831/EN.Certificate.RowMoves326337.m683 v12973/EN.Certificate.RowMoves326337.m690;v11220/EN.Certificate.RowMoves326337.m684 v14863/EN.Certificate.RowMoves326337.m692;v11099/EN.Certificate.RowMoves326337.m684 v14807/EN.Certificate.RowMoves326337.m691;v11227/EN.Certificate.RowMoves326337.m684 v14838/EN.Certificate.RowMoves326337.m692;v11139/EN.Certificate.RowMoves326337.m684 v14761/EN.Certificate.RowMoves326337.m691;v11200/EN.Certificate.RowMoves326337.m684 v14859/EN.Certificate.RowMoves326337.m692;v11146/EN.Certificate.RowMoves326337.m685 v14710/EN.Certificate.RowMoves326337.m692;v11206/EN.Certificate.RowMoves326337.m684 v14760/EN.Certificate.RowMoves326337.m692;v10636/EN.Certificate.RowMoves326337.m686 v13730/EN.Certificate.RowMoves326337.m693;v10587/EN.Certificate.RowMoves326337.m686 v13742/EN.Certificate.RowMoves326337.m693;v10440/EN.Certificate.RowMoves326337.m686 v13636/EN.Certificate.RowMoves326337.m693;v10622/EN.Certificate.RowMoves326337.m686 v13723/EN.Certificate.RowMoves326337.m693;v10629/EN.Certificate.RowMoves326337.m686 v13669/EN.Certificate.RowMoves326337.m693;v10496/EN.Certificate.RowMoves326337.m686 v13688/EN.Certificate.RowMoves326337.m694;v10643/EN.Certificate.RowMoves326337.m686 v13756/EN.Certificate.RowMoves326337.m693;v13994/EN.Certificate.RowMoves326337.m687 v15077/EN.Certificate.RowMoves326337.m695;v13909/EN.Certificate.RowMoves326337.m687 v15089/EN.Certificate.RowMoves326337.m695;v14001/EN.Certificate.RowMoves326337.m687 v15027/EN.Certificate.RowMoves326337.m695;v13855/EN.Certificate.RowMoves326337.m687 v15051/EN.Certificate.RowMoves326337.m695;v13967/EN.Certificate.RowMoves326337.m687 v15070/EN.Certificate.RowMoves326337.m695;v13987/EN.Certificate.RowMoves326337.m687 v14921/EN.Certificate.RowMoves326337.m695;v13862/EN.Certificate.RowMoves326337.m688 v14935/EN.Certificate.RowMoves326337.m696;v13974/EN.Certificate.RowMoves326337.m687 v14996/EN.Certificate.RowMoves326337.m696;v02642/EN.Certificate.RowMoves326337.m35;v02676/EN.Certificate.RowMoves326337.m35;v02566/EN.Certificate.RowMoves326337.m35;v02621/EN.Certificate.RowMoves326337.m35"
 
+def Row087From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape220, shape220, shape220, shape221, shape221, shape221, shape221, shape221, shape221, shape221, shape222, shape222, shape222, shape222, shape222, shape222, shape222, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape224, shape224, shape224, shape224]
+
 noncomputable def Row087From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row087From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 87) (Row087From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 87) (Row087From000Column j)
+      (stored _) (stored _) (Row087From000Shapes[j.val]?.getD shape0)
       (Row087From000Witnesses[j.val]?.getD []) (Row087From000[j.val]?.getD ([], [])).1
 
 abbrev Row087From000Claim (j : Fin 116) : Prop := Row087From000Test j = true
@@ -618,7 +666,8 @@ theorem Row087From000OK (j : Fin 116) (hupper : 87 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 87).val] = some F ∧
       decodeFlag root block.flags[(Row087From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row087From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row087From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 87) (Row087From000Column j) (stored _) (stored _) (Row087From000Shapes[j.val]?.getD shape0) _ _ (Row087From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows080From000
 end
@@ -636,12 +685,14 @@ noncomputable def Row088From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row088From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07790/EN.Certificate.RowMoves326337.m682 v12882/EN.Certificate.RowMoves326337.m689;v07811/EN.Certificate.RowMoves326337.m682 v12916/EN.Certificate.RowMoves326337.m689;v11193/EN.Certificate.RowMoves326337.m684 v14853/EN.Certificate.RowMoves326337.m691;v11092/EN.Certificate.RowMoves326337.m684 v14789/EN.Certificate.RowMoves326337.m691;v11193/EN.Certificate.RowMoves326337.m685 v14834/EN.Certificate.RowMoves326337.m692;v11132/EN.Certificate.RowMoves326337.m684 v14736/EN.Certificate.RowMoves326337.m691;v11180/EN.Certificate.RowMoves326337.m684 v14839/EN.Certificate.RowMoves326337.m691;v11132/EN.Certificate.RowMoves326337.m685 v14704/EN.Certificate.RowMoves326337.m691;v11180/EN.Certificate.RowMoves326337.m685 v14746/EN.Certificate.RowMoves326337.m692;v10559/EN.Certificate.RowMoves326337.m686 v13742/EN.Certificate.RowMoves326337.m694;v10538/EN.Certificate.RowMoves326337.m686 v13730/EN.Certificate.RowMoves326337.m694;v10426/EN.Certificate.RowMoves326337.m686 v13636/EN.Certificate.RowMoves326337.m694;v10545/EN.Certificate.RowMoves326337.m686 v13737/EN.Certificate.RowMoves326337.m693;v10552/EN.Certificate.RowMoves326337.m686 v13688/EN.Certificate.RowMoves326337.m693;v10482/EN.Certificate.RowMoves326337.m686 v13669/EN.Certificate.RowMoves326337.m694;v10566/EN.Certificate.RowMoves326337.m686 v13749/EN.Certificate.RowMoves326337.m694;v13960/EN.Certificate.RowMoves326337.m687 v15089/EN.Certificate.RowMoves326337.m696;v13903/EN.Certificate.RowMoves326337.m687 v15077/EN.Certificate.RowMoves326337.m696;v13960/EN.Certificate.RowMoves326337.m688 v15027/EN.Certificate.RowMoves326337.m696;v13848/EN.Certificate.RowMoves326337.m687 v15051/EN.Certificate.RowMoves326337.m696;v13941/EN.Certificate.RowMoves326337.m687 v15084/EN.Certificate.RowMoves326337.m695;v13954/EN.Certificate.RowMoves326337.m687 v14935/EN.Certificate.RowMoves326337.m695;v13848/EN.Certificate.RowMoves326337.m688 v14921/EN.Certificate.RowMoves326337.m696;v13941/EN.Certificate.RowMoves326337.m688 v14982/EN.Certificate.RowMoves326337.m696;v02676/EN.Certificate.RowMoves326337.m36;v02642/EN.Certificate.RowMoves326337.m36;v02566/EN.Certificate.RowMoves326337.m36;v02663/EN.Certificate.RowMoves326337.m35"
 
+def Row088From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape220, shape220, shape221, shape221, shape221, shape221, shape221, shape221, shape221, shape222, shape222, shape222, shape222, shape222, shape222, shape222, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape224, shape224, shape224, shape224]
+
 noncomputable def Row088From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row088From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 88) (Row088From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 88) (Row088From000Column j)
+      (stored _) (stored _) (Row088From000Shapes[j.val]?.getD shape0)
       (Row088From000Witnesses[j.val]?.getD []) (Row088From000[j.val]?.getD ([], [])).1
 
 abbrev Row088From000Claim (j : Fin 116) : Prop := Row088From000Test j = true
@@ -658,7 +709,8 @@ theorem Row088From000OK (j : Fin 116) (hupper : 88 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 88).val] = some F ∧
       decodeFlag root block.flags[(Row088From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row088From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row088From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 88) (Row088From000Column j) (stored _) (stored _) (Row088From000Shapes[j.val]?.getD shape0) _ _ (Row088From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -668,12 +720,14 @@ noncomputable def Row089From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row089From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v07850/EN.Certificate.RowMoves326337.m682 v13012/EN.Certificate.RowMoves326337.m689;v11240/EN.Certificate.RowMoves326337.m684 v14877/EN.Certificate.RowMoves326337.m692;v11105/EN.Certificate.RowMoves326337.m684 v14814/EN.Certificate.RowMoves326337.m691;v11240/EN.Certificate.RowMoves326337.m685 v14852/EN.Certificate.RowMoves326337.m692;v11153/EN.Certificate.RowMoves326337.m684 v14768/EN.Certificate.RowMoves326337.m691;v11213/EN.Certificate.RowMoves326337.m684 v14864/EN.Certificate.RowMoves326337.m691;v11153/EN.Certificate.RowMoves326337.m685 v14715/EN.Certificate.RowMoves326337.m691;v11213/EN.Certificate.RowMoves326337.m685 v14774/EN.Certificate.RowMoves326337.m692;v10699/EN.Certificate.RowMoves326337.m686 v13796/EN.Certificate.RowMoves326337.m693;v10615/EN.Certificate.RowMoves326337.m686 v13796/EN.Certificate.RowMoves326337.m694;v10468/EN.Certificate.RowMoves326337.m686 v13657/EN.Certificate.RowMoves326337.m693;v10650/EN.Certificate.RowMoves326337.m686 v13763/EN.Certificate.RowMoves326337.m693;v10678/EN.Certificate.RowMoves326337.m686 v13716/EN.Certificate.RowMoves326337.m693;v10524/EN.Certificate.RowMoves326337.m686 v13716/EN.Certificate.RowMoves326337.m694;v10713/EN.Certificate.RowMoves326337.m686 v13815/EN.Certificate.RowMoves326337.m694;v14020/EN.Certificate.RowMoves326337.m687 v15115/EN.Certificate.RowMoves326337.m695;v13916/EN.Certificate.RowMoves326337.m687 v15115/EN.Certificate.RowMoves326337.m696;v14020/EN.Certificate.RowMoves326337.m688 v15041/EN.Certificate.RowMoves326337.m695;v13869/EN.Certificate.RowMoves326337.m687 v15065/EN.Certificate.RowMoves326337.m695;v13980/EN.Certificate.RowMoves326337.m687 v15096/EN.Certificate.RowMoves326337.m695;v14014/EN.Certificate.RowMoves326337.m687 v14949/EN.Certificate.RowMoves326337.m695;v13869/EN.Certificate.RowMoves326337.m688 v14949/EN.Certificate.RowMoves326337.m696;v13980/EN.Certificate.RowMoves326337.m688 v15010/EN.Certificate.RowMoves326337.m696;v02752/EN.Certificate.RowMoves326337.m35;v02752/EN.Certificate.RowMoves326337.m36;v02608/EN.Certificate.RowMoves326337.m35;v02697/EN.Certificate.RowMoves326337.m35"
 
+def Row089From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape220, shape221, shape221, shape221, shape221, shape221, shape221, shape221, shape222, shape222, shape222, shape222, shape222, shape222, shape222, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape223, shape224, shape224, shape224, shape224]
+
 noncomputable def Row089From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row089From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 89) (Row089From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 89) (Row089From000Column j)
+      (stored _) (stored _) (Row089From000Shapes[j.val]?.getD shape0)
       (Row089From000Witnesses[j.val]?.getD []) (Row089From000[j.val]?.getD ([], [])).1
 
 abbrev Row089From000Claim (j : Fin 116) : Prop := Row089From000Test j = true
@@ -690,7 +744,8 @@ theorem Row089From000OK (j : Fin 116) (hupper : 89 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 89).val] = some F ∧
       decodeFlag root block.flags[(Row089From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row089From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row089From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 89) (Row089From000Column j) (stored _) (stored _) (Row089From000Shapes[j.val]?.getD shape0) _ _ (Row089From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows088From000
 end
@@ -708,12 +763,14 @@ noncomputable def Row090From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row090From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11792/EN.Certificate.RowMoves326337.m697 v15490/EN.Certificate.RowMoves326337.m718;v11781/EN.Certificate.RowMoves326337.m697 v15439/EN.Certificate.RowMoves326337.m718;v11798/EN.Certificate.RowMoves326337.m698 v15470/EN.Certificate.RowMoves326337.m719;v11803/EN.Certificate.RowMoves326337.m703 v15495/EN.Certificate.RowMoves326337.m720;v11814/EN.Certificate.RowMoves326337.m697 v15505/EN.Certificate.RowMoves326337.m718;v11808/EN.Certificate.RowMoves326337.m705 v15479/EN.Certificate.RowMoves326337.m721;v11821/EN.Certificate.RowMoves326337.m698 v15499/EN.Certificate.RowMoves326337.m723;v14827/EN.Certificate.RowMoves326337.m709 v15199/EN.Certificate.RowMoves326337.m726;v14796/EN.Certificate.RowMoves326337.m708 v15235/EN.Certificate.RowMoves326337.m726;v14703/EN.Certificate.RowMoves326337.m709 v15146/EN.Certificate.RowMoves326337.m728;v14735/EN.Certificate.RowMoves326337.m709 v15205/EN.Certificate.RowMoves326337.m728;v14788/EN.Certificate.RowMoves326337.m709 v15140/EN.Certificate.RowMoves326337.m726;v14834/EN.Certificate.RowMoves326337.m709 v15221/EN.Certificate.RowMoves326337.m726;v14852/EN.Certificate.RowMoves326337.m709 v15228/EN.Certificate.RowMoves326337.m726;v15457/EN.Certificate.RowMoves326337.m714 v15635/EN.Certificate.RowMoves326337.m730;v15433/EN.Certificate.RowMoves326337.m710 v15673/EN.Certificate.RowMoves326337.m730;v15463/EN.Certificate.RowMoves326337.m710 v15585/EN.Certificate.RowMoves326337.m730;v15460/EN.Certificate.RowMoves326337.m716 v15641/EN.Certificate.RowMoves326337.m732;v15467/EN.Certificate.RowMoves326337.m714 v15648/EN.Certificate.RowMoves326337.m730;v15430/EN.Certificate.RowMoves326337.m714 v15536/EN.Certificate.RowMoves326337.m730;v15473/EN.Certificate.RowMoves326337.m717 v15591/EN.Certificate.RowMoves326337.m732;v15477/EN.Certificate.RowMoves326337.m714 v15617/EN.Certificate.RowMoves326337.m730;v03095/EN.Certificate.RowMoves326337.m37;v03203/EN.Certificate.RowMoves326337.m37;v03113/EN.Certificate.RowMoves326337.m39;v03132/EN.Certificate.RowMoves326337.m37"
 
+def Row090From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape225, shape225, shape225, shape225, shape225, shape225, shape225, shape226, shape226, shape226, shape226, shape226, shape226, shape226, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape228, shape228, shape228, shape228]
+
 noncomputable def Row090From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row090From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 90) (Row090From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 90) (Row090From000Column j)
+      (stored _) (stored _) (Row090From000Shapes[j.val]?.getD shape0)
       (Row090From000Witnesses[j.val]?.getD []) (Row090From000[j.val]?.getD ([], [])).1
 
 abbrev Row090From000Claim (j : Fin 116) : Prop := Row090From000Test j = true
@@ -730,7 +787,8 @@ theorem Row090From000OK (j : Fin 116) (hupper : 90 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 90).val] = some F ∧
       decodeFlag root block.flags[(Row090From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row090From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row090From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 90) (Row090From000Column j) (stored _) (stored _) (Row090From000Shapes[j.val]?.getD shape0) _ _ (Row090From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -740,12 +798,14 @@ noncomputable def Row091From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row091From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11775/EN.Certificate.RowMoves326337.m703 v15426/EN.Certificate.RowMoves326337.m720;v11781/EN.Certificate.RowMoves326337.m700 v15433/EN.Certificate.RowMoves326337.m719;v11780/EN.Certificate.RowMoves326337.m703 v15438/EN.Certificate.RowMoves326337.m720;v11786/EN.Certificate.RowMoves326337.m703 v15450/EN.Certificate.RowMoves326337.m720;v11780/EN.Certificate.RowMoves326337.m705 v15432/EN.Certificate.RowMoves326337.m721;v11786/EN.Certificate.RowMoves326337.m705 v15445/EN.Certificate.RowMoves326337.m721;v14796/EN.Certificate.RowMoves326337.m708 v15235/EN.Certificate.RowMoves326337.m726;v14782/EN.Certificate.RowMoves326337.m708 v15251/EN.Certificate.RowMoves326337.m728;v14697/EN.Certificate.RowMoves326337.m708 v15184/EN.Certificate.RowMoves326337.m728;v14753/EN.Certificate.RowMoves326337.m709 v15227/EN.Certificate.RowMoves326337.m728;v14802/EN.Certificate.RowMoves326337.m709 v15192/EN.Certificate.RowMoves326337.m726;v14789/EN.Certificate.RowMoves326337.m708 v15245/EN.Certificate.RowMoves326337.m728;v14814/EN.Certificate.RowMoves326337.m708 v15257/EN.Certificate.RowMoves326337.m728;v15433/EN.Certificate.RowMoves326337.m710 v15673/EN.Certificate.RowMoves326337.m730;v15426/EN.Certificate.RowMoves326337.m712 v15696/EN.Certificate.RowMoves326337.m732;v15433/EN.Certificate.RowMoves326337.m711 v15606/EN.Certificate.RowMoves326337.m730;v15432/EN.Certificate.RowMoves326337.m712 v15672/EN.Certificate.RowMoves326337.m732;v15445/EN.Certificate.RowMoves326337.m712 v15690/EN.Certificate.RowMoves326337.m732;v15453/EN.Certificate.RowMoves326337.m717 v15561/EN.Certificate.RowMoves326337.m732;v15432/EN.Certificate.RowMoves326337.m713 v15605/EN.Certificate.RowMoves326337.m732;v15445/EN.Certificate.RowMoves326337.m713 v15629/EN.Certificate.RowMoves326337.m732;v03203/EN.Certificate.RowMoves326337.m37;v03265/EN.Certificate.RowMoves326337.m39;v03200/EN.Certificate.RowMoves326337.m39;v03249/EN.Certificate.RowMoves326337.m39"
 
+def Row091From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape225, shape225, shape225, shape225, shape225, shape225, shape226, shape226, shape226, shape226, shape226, shape226, shape226, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape228, shape228, shape228, shape228]
+
 noncomputable def Row091From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row091From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 91) (Row091From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 91) (Row091From000Column j)
+      (stored _) (stored _) (Row091From000Shapes[j.val]?.getD shape0)
       (Row091From000Witnesses[j.val]?.getD []) (Row091From000[j.val]?.getD ([], [])).1
 
 abbrev Row091From000Claim (j : Fin 116) : Prop := Row091From000Test j = true
@@ -762,7 +822,8 @@ theorem Row091From000OK (j : Fin 116) (hupper : 91 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 91).val] = some F ∧
       decodeFlag root block.flags[(Row091From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row091From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row091From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 91) (Row091From000Column j) (stored _) (stored _) (Row091From000Shapes[j.val]?.getD shape0) _ _ (Row091From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows088From000
 end
@@ -780,12 +841,14 @@ noncomputable def Row092From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row092From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11798/EN.Certificate.RowMoves326337.m702 v15463/EN.Certificate.RowMoves326337.m718;v11808/EN.Certificate.RowMoves326337.m703 v15480/EN.Certificate.RowMoves326337.m718;v11821/EN.Certificate.RowMoves326337.m699 v15484/EN.Certificate.RowMoves326337.m722;v11808/EN.Certificate.RowMoves326337.m707 v15473/EN.Certificate.RowMoves326337.m725;v11821/EN.Certificate.RowMoves326337.m701 v15477/EN.Certificate.RowMoves326337.m722;v14845/EN.Certificate.RowMoves326337.m709 v15211/EN.Certificate.RowMoves326337.m726;v14821/EN.Certificate.RowMoves326337.m708 v15235/EN.Certificate.RowMoves326337.m727;v14714/EN.Certificate.RowMoves326337.m709 v15170/EN.Certificate.RowMoves326337.m728;v14767/EN.Certificate.RowMoves326337.m709 v15216/EN.Certificate.RowMoves326337.m728;v14813/EN.Certificate.RowMoves326337.m709 v15164/EN.Certificate.RowMoves326337.m726;v14853/EN.Certificate.RowMoves326337.m708 v15221/EN.Certificate.RowMoves326337.m727;v14877/EN.Certificate.RowMoves326337.m709 v15228/EN.Certificate.RowMoves326337.m727;v15470/EN.Certificate.RowMoves326337.m710 v15655/EN.Certificate.RowMoves326337.m730;v15439/EN.Certificate.RowMoves326337.m710 v15673/EN.Certificate.RowMoves326337.m731;v15470/EN.Certificate.RowMoves326337.m711 v15585/EN.Certificate.RowMoves326337.m731;v15479/EN.Certificate.RowMoves326337.m712 v15660/EN.Certificate.RowMoves326337.m732;v15499/EN.Certificate.RowMoves326337.m714 v15666/EN.Certificate.RowMoves326337.m731;v15443/EN.Certificate.RowMoves326337.m714 v15549/EN.Certificate.RowMoves326337.m730;v15479/EN.Certificate.RowMoves326337.m713 v15591/EN.Certificate.RowMoves326337.m733;v15499/EN.Certificate.RowMoves326337.m715 v15617/EN.Certificate.RowMoves326337.m731;v03153/EN.Certificate.RowMoves326337.m37;v03203/EN.Certificate.RowMoves326337.m38;v03166/EN.Certificate.RowMoves326337.m39;v03182/EN.Certificate.RowMoves326337.m38"
 
+def Row092From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape225, shape225, shape225, shape225, shape225, shape226, shape226, shape226, shape226, shape226, shape226, shape226, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape228, shape228, shape228, shape228]
+
 noncomputable def Row092From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row092From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 92) (Row092From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 92) (Row092From000Column j)
+      (stored _) (stored _) (Row092From000Shapes[j.val]?.getD shape0)
       (Row092From000Witnesses[j.val]?.getD []) (Row092From000[j.val]?.getD ([], [])).1
 
 abbrev Row092From000Claim (j : Fin 116) : Prop := Row092From000Test j = true
@@ -802,7 +865,8 @@ theorem Row092From000OK (j : Fin 116) (hupper : 92 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 92).val] = some F ∧
       decodeFlag root block.flags[(Row092From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row092From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row092From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 92) (Row092From000Column j) (stored _) (stored _) (Row092From000Shapes[j.val]?.getD shape0) _ _ (Row092From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -812,12 +876,14 @@ noncomputable def Row093From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row093From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11791/EN.Certificate.RowMoves326337.m703 v15489/EN.Certificate.RowMoves326337.m720;v11813/EN.Certificate.RowMoves326337.m703 v15504/EN.Certificate.RowMoves326337.m720;v11797/EN.Certificate.RowMoves326337.m704 v15469/EN.Certificate.RowMoves326337.m721;v11820/EN.Certificate.RowMoves326337.m704 v15498/EN.Certificate.RowMoves326337.m725;v14703/EN.Certificate.RowMoves326337.m709 v15146/EN.Certificate.RowMoves326337.m728;v14697/EN.Certificate.RowMoves326337.m708 v15184/EN.Certificate.RowMoves326337.m728;v14685/EN.Certificate.RowMoves326337.m709 v15127/EN.Certificate.RowMoves326337.m728;v14689/EN.Certificate.RowMoves326337.m709 v15139/EN.Certificate.RowMoves326337.m728;v14696/EN.Certificate.RowMoves326337.m709 v15134/EN.Certificate.RowMoves326337.m728;v14704/EN.Certificate.RowMoves326337.m708 v15177/EN.Certificate.RowMoves326337.m728;v14715/EN.Certificate.RowMoves326337.m708 v15191/EN.Certificate.RowMoves326337.m728;v15460/EN.Certificate.RowMoves326337.m716 v15641/EN.Certificate.RowMoves326337.m732;v15432/EN.Certificate.RowMoves326337.m712 v15672/EN.Certificate.RowMoves326337.m732;v15473/EN.Certificate.RowMoves326337.m716 v15592/EN.Certificate.RowMoves326337.m730;v15456/EN.Certificate.RowMoves326337.m716 v15634/EN.Certificate.RowMoves326337.m732;v15466/EN.Certificate.RowMoves326337.m716 v15647/EN.Certificate.RowMoves326337.m732;v15429/EN.Certificate.RowMoves326337.m716 v15535/EN.Certificate.RowMoves326337.m732;v15462/EN.Certificate.RowMoves326337.m712 v15584/EN.Certificate.RowMoves326337.m732;v15476/EN.Certificate.RowMoves326337.m716 v15616/EN.Certificate.RowMoves326337.m732;v03113/EN.Certificate.RowMoves326337.m39;v03200/EN.Certificate.RowMoves326337.m39;v03092/EN.Certificate.RowMoves326337.m39;v03129/EN.Certificate.RowMoves326337.m39"
 
+def Row093From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape225, shape225, shape225, shape225, shape226, shape226, shape226, shape226, shape226, shape226, shape226, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape228, shape228, shape228, shape228]
+
 noncomputable def Row093From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row093From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 93) (Row093From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 93) (Row093From000Column j)
+      (stored _) (stored _) (Row093From000Shapes[j.val]?.getD shape0)
       (Row093From000Witnesses[j.val]?.getD []) (Row093From000[j.val]?.getD ([], [])).1
 
 abbrev Row093From000Claim (j : Fin 116) : Prop := Row093From000Test j = true
@@ -834,7 +900,8 @@ theorem Row093From000OK (j : Fin 116) (hupper : 93 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 93).val] = some F ∧
       decodeFlag root block.flags[(Row093From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row093From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row093From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 93) (Row093From000Column j) (stored _) (stored _) (Row093From000Shapes[j.val]?.getD shape0) _ _ (Row093From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows088From000
 end
@@ -852,12 +919,14 @@ noncomputable def Row094From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row094From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11826/EN.Certificate.RowMoves326337.m703 v15508/EN.Certificate.RowMoves326337.m725;v11820/EN.Certificate.RowMoves326337.m705 v15483/EN.Certificate.RowMoves326337.m725;v11831/EN.Certificate.RowMoves326337.m704 v15502/EN.Certificate.RowMoves326337.m725;v14735/EN.Certificate.RowMoves326337.m709 v15205/EN.Certificate.RowMoves326337.m728;v14753/EN.Certificate.RowMoves326337.m709 v15227/EN.Certificate.RowMoves326337.m728;v14689/EN.Certificate.RowMoves326337.m709 v15139/EN.Certificate.RowMoves326337.m728;v14721/EN.Certificate.RowMoves326337.m709 v15198/EN.Certificate.RowMoves326337.m728;v14728/EN.Certificate.RowMoves326337.m709 v15147/EN.Certificate.RowMoves326337.m726;v14746/EN.Certificate.RowMoves326337.m709 v15220/EN.Certificate.RowMoves326337.m728;v14774/EN.Certificate.RowMoves326337.m709 v15234/EN.Certificate.RowMoves326337.m728;v15467/EN.Certificate.RowMoves326337.m714 v15648/EN.Certificate.RowMoves326337.m730;v15445/EN.Certificate.RowMoves326337.m712 v15690/EN.Certificate.RowMoves326337.m732;v15477/EN.Certificate.RowMoves326337.m715 v15599/EN.Certificate.RowMoves326337.m730;v15466/EN.Certificate.RowMoves326337.m716 v15647/EN.Certificate.RowMoves326337.m732;v15487/EN.Certificate.RowMoves326337.m716 v15679/EN.Certificate.RowMoves326337.m732;v15436/EN.Certificate.RowMoves326337.m716 v15542/EN.Certificate.RowMoves326337.m732;v15476/EN.Certificate.RowMoves326337.m717 v15598/EN.Certificate.RowMoves326337.m732;v15493/EN.Certificate.RowMoves326337.m717 v15623/EN.Certificate.RowMoves326337.m732;v03132/EN.Certificate.RowMoves326337.m37;v03249/EN.Certificate.RowMoves326337.m39;v03129/EN.Certificate.RowMoves326337.m39;v03221/EN.Certificate.RowMoves326337.m39"
 
+def Row094From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape225, shape225, shape225, shape226, shape226, shape226, shape226, shape226, shape226, shape226, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape228, shape228, shape228, shape228]
+
 noncomputable def Row094From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row094From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 94) (Row094From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 94) (Row094From000Column j)
+      (stored _) (stored _) (Row094From000Shapes[j.val]?.getD shape0)
       (Row094From000Witnesses[j.val]?.getD []) (Row094From000[j.val]?.getD ([], [])).1
 
 abbrev Row094From000Claim (j : Fin 116) : Prop := Row094From000Test j = true
@@ -874,7 +943,8 @@ theorem Row094From000OK (j : Fin 116) (hupper : 94 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 94).val] = some F ∧
       decodeFlag root block.flags[(Row094From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row094From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row094From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 94) (Row094From000Column j) (stored _) (stored _) (Row094From000Shapes[j.val]?.getD shape0) _ _ (Row094From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -884,12 +954,14 @@ noncomputable def Row095From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row095From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v11797/EN.Certificate.RowMoves326337.m707 v15462/EN.Certificate.RowMoves326337.m720;v11820/EN.Certificate.RowMoves326337.m706 v15476/EN.Certificate.RowMoves326337.m724;v14747/EN.Certificate.RowMoves326337.m708 v15170/EN.Certificate.RowMoves326337.m729;v14729/EN.Certificate.RowMoves326337.m708 v15184/EN.Certificate.RowMoves326337.m729;v14690/EN.Certificate.RowMoves326337.m708 v15153/EN.Certificate.RowMoves326337.m728;v14742/EN.Certificate.RowMoves326337.m709 v15163/EN.Certificate.RowMoves326337.m729;v14754/EN.Certificate.RowMoves326337.m708 v15159/EN.Certificate.RowMoves326337.m729;v14736/EN.Certificate.RowMoves326337.m708 v15177/EN.Certificate.RowMoves326337.m729;v14768/EN.Certificate.RowMoves326337.m708 v15191/EN.Certificate.RowMoves326337.m729;v15480/EN.Certificate.RowMoves326337.m710 v15660/EN.Certificate.RowMoves326337.m733;v15438/EN.Certificate.RowMoves326337.m712 v15672/EN.Certificate.RowMoves326337.m733;v15480/EN.Certificate.RowMoves326337.m711 v15592/EN.Certificate.RowMoves326337.m731;v15469/EN.Certificate.RowMoves326337.m712 v15654/EN.Certificate.RowMoves326337.m732;v15498/EN.Certificate.RowMoves326337.m716 v15665/EN.Certificate.RowMoves326337.m733;v15442/EN.Certificate.RowMoves326337.m717 v15548/EN.Certificate.RowMoves326337.m732;v15469/EN.Certificate.RowMoves326337.m713 v15584/EN.Certificate.RowMoves326337.m733;v15498/EN.Certificate.RowMoves326337.m717 v15616/EN.Certificate.RowMoves326337.m733;v03166/EN.Certificate.RowMoves326337.m40;v03200/EN.Certificate.RowMoves326337.m40;v03150/EN.Certificate.RowMoves326337.m39;v03179/EN.Certificate.RowMoves326337.m40"
 
+def Row095From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape225, shape225, shape226, shape226, shape226, shape226, shape226, shape226, shape226, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape227, shape228, shape228, shape228, shape228]
+
 noncomputable def Row095From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row095From000Test (j : Fin 116) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 95) (Row095From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 95) (Row095From000Column j)
+      (stored _) (stored _) (Row095From000Shapes[j.val]?.getD shape0)
       (Row095From000Witnesses[j.val]?.getD []) (Row095From000[j.val]?.getD ([], [])).1
 
 abbrev Row095From000Claim (j : Fin 116) : Prop := Row095From000Test j = true
@@ -906,7 +978,8 @@ theorem Row095From000OK (j : Fin 116) (hupper : 95 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 95).val] = some F ∧
       decodeFlag root block.flags[(Row095From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row095From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row095From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 95) (Row095From000Column j) (stored _) (stored _) (Row095From000Shapes[j.val]?.getD shape0) _ _ (Row095From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows088From000
 end

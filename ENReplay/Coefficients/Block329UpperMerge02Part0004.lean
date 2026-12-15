@@ -2,9 +2,9 @@ module
 public import ENReplay.ReplayPlan326_337
 meta import ENReplay.ReplayLiteral
 meta import ENReplay.KernelRfl
-public import ENReplay.Coefficients.Block329UpperMerge00Part0018
-public import ENReplay.Coefficients.Block329UpperMerge01Part0009
 public import ENReplay.Coefficients.Block329UpperMerge01Part0011
+public import ENReplay.Coefficients.Block329UpperMerge01Part0009
+
 public import EN.Certificate.ReplayMergePageWindow
 
 public import ENReplay.PrefixCheck326_337
