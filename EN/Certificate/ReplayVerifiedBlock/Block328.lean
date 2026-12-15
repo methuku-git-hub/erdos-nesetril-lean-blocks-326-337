@@ -5334,9 +5334,9 @@ open EN.Certificate.ReplayGluingRows.Block328 VerifiedFlagAction
 theorem RouteRow000Valid (j : Fin 265) (h : 0 ≤ j.val) :
     let route := (RouteRow000[j.val - 0]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 0, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 0 < 265 := by have := j.isLt; omega
+  have hj : j.val - 0 < 265 := @Nat.sub_lt_sub_right j.val 265 0 h j.isLt
   let k : Fin 265 := ⟨j.val - 0, hj⟩
-  have he : 0 + (j.val - 0) = j.val := by omega
+  have he : 0 + (j.val - 0) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow000OK k
   unfold RouteRow000Check at hk
   dsimp only [k] at hk
@@ -5346,9 +5346,9 @@ theorem RouteRow000Valid (j : Fin 265) (h : 0 ≤ j.val) :
 theorem RouteRow001Valid (j : Fin 265) (h : 1 ≤ j.val) :
     let route := (RouteRow001[j.val - 1]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 1, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 1 < 264 := by have := j.isLt; omega
+  have hj : j.val - 1 < 264 := @Nat.sub_lt_sub_right j.val 265 1 h j.isLt
   let k : Fin 264 := ⟨j.val - 1, hj⟩
-  have he : 1 + (j.val - 1) = j.val := by omega
+  have he : 1 + (j.val - 1) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow001OK k
   unfold RouteRow001Check at hk
   dsimp only [k] at hk
@@ -5358,9 +5358,9 @@ theorem RouteRow001Valid (j : Fin 265) (h : 1 ≤ j.val) :
 theorem RouteRow002Valid (j : Fin 265) (h : 2 ≤ j.val) :
     let route := (RouteRow002[j.val - 2]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 2, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 2 < 263 := by have := j.isLt; omega
+  have hj : j.val - 2 < 263 := @Nat.sub_lt_sub_right j.val 265 2 h j.isLt
   let k : Fin 263 := ⟨j.val - 2, hj⟩
-  have he : 2 + (j.val - 2) = j.val := by omega
+  have he : 2 + (j.val - 2) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow002OK k
   unfold RouteRow002Check at hk
   dsimp only [k] at hk
@@ -5370,9 +5370,9 @@ theorem RouteRow002Valid (j : Fin 265) (h : 2 ≤ j.val) :
 theorem RouteRow005Valid (j : Fin 265) (h : 5 ≤ j.val) :
     let route := (RouteRow005[j.val - 5]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 5, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 5 < 260 := by have := j.isLt; omega
+  have hj : j.val - 5 < 260 := @Nat.sub_lt_sub_right j.val 265 5 h j.isLt
   let k : Fin 260 := ⟨j.val - 5, hj⟩
-  have he : 5 + (j.val - 5) = j.val := by omega
+  have he : 5 + (j.val - 5) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow005OK k
   unfold RouteRow005Check at hk
   dsimp only [k] at hk
@@ -5382,9 +5382,9 @@ theorem RouteRow005Valid (j : Fin 265) (h : 5 ≤ j.val) :
 theorem RouteRow006Valid (j : Fin 265) (h : 6 ≤ j.val) :
     let route := (RouteRow006[j.val - 6]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 6, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 6 < 259 := by have := j.isLt; omega
+  have hj : j.val - 6 < 259 := @Nat.sub_lt_sub_right j.val 265 6 h j.isLt
   let k : Fin 259 := ⟨j.val - 6, hj⟩
-  have he : 6 + (j.val - 6) = j.val := by omega
+  have he : 6 + (j.val - 6) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow006OK k
   unfold RouteRow006Check at hk
   dsimp only [k] at hk
@@ -5394,9 +5394,9 @@ theorem RouteRow006Valid (j : Fin 265) (h : 6 ≤ j.val) :
 theorem RouteRow007Valid (j : Fin 265) (h : 7 ≤ j.val) :
     let route := (RouteRow007[j.val - 7]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 7, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 7 < 258 := by have := j.isLt; omega
+  have hj : j.val - 7 < 258 := @Nat.sub_lt_sub_right j.val 265 7 h j.isLt
   let k : Fin 258 := ⟨j.val - 7, hj⟩
-  have he : 7 + (j.val - 7) = j.val := by omega
+  have he : 7 + (j.val - 7) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow007OK k
   unfold RouteRow007Check at hk
   dsimp only [k] at hk
@@ -5406,9 +5406,9 @@ theorem RouteRow007Valid (j : Fin 265) (h : 7 ≤ j.val) :
 theorem RouteRow008Valid (j : Fin 265) (h : 8 ≤ j.val) :
     let route := (RouteRow008[j.val - 8]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 8, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 8 < 257 := by have := j.isLt; omega
+  have hj : j.val - 8 < 257 := @Nat.sub_lt_sub_right j.val 265 8 h j.isLt
   let k : Fin 257 := ⟨j.val - 8, hj⟩
-  have he : 8 + (j.val - 8) = j.val := by omega
+  have he : 8 + (j.val - 8) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow008OK k
   unfold RouteRow008Check at hk
   dsimp only [k] at hk
@@ -5418,9 +5418,9 @@ theorem RouteRow008Valid (j : Fin 265) (h : 8 ≤ j.val) :
 theorem RouteRow009Valid (j : Fin 265) (h : 9 ≤ j.val) :
     let route := (RouteRow009[j.val - 9]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 9, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 9 < 256 := by have := j.isLt; omega
+  have hj : j.val - 9 < 256 := @Nat.sub_lt_sub_right j.val 265 9 h j.isLt
   let k : Fin 256 := ⟨j.val - 9, hj⟩
-  have he : 9 + (j.val - 9) = j.val := by omega
+  have he : 9 + (j.val - 9) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow009OK k
   unfold RouteRow009Check at hk
   dsimp only [k] at hk
@@ -5430,9 +5430,9 @@ theorem RouteRow009Valid (j : Fin 265) (h : 9 ≤ j.val) :
 theorem RouteRow010Valid (j : Fin 265) (h : 10 ≤ j.val) :
     let route := (RouteRow010[j.val - 10]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 10, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 10 < 255 := by have := j.isLt; omega
+  have hj : j.val - 10 < 255 := @Nat.sub_lt_sub_right j.val 265 10 h j.isLt
   let k : Fin 255 := ⟨j.val - 10, hj⟩
-  have he : 10 + (j.val - 10) = j.val := by omega
+  have he : 10 + (j.val - 10) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow010OK k
   unfold RouteRow010Check at hk
   dsimp only [k] at hk
@@ -5442,9 +5442,9 @@ theorem RouteRow010Valid (j : Fin 265) (h : 10 ≤ j.val) :
 theorem RouteRow011Valid (j : Fin 265) (h : 11 ≤ j.val) :
     let route := (RouteRow011[j.val - 11]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 11, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 11 < 254 := by have := j.isLt; omega
+  have hj : j.val - 11 < 254 := @Nat.sub_lt_sub_right j.val 265 11 h j.isLt
   let k : Fin 254 := ⟨j.val - 11, hj⟩
-  have he : 11 + (j.val - 11) = j.val := by omega
+  have he : 11 + (j.val - 11) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow011OK k
   unfold RouteRow011Check at hk
   dsimp only [k] at hk
@@ -5454,9 +5454,9 @@ theorem RouteRow011Valid (j : Fin 265) (h : 11 ≤ j.val) :
 theorem RouteRow012Valid (j : Fin 265) (h : 12 ≤ j.val) :
     let route := (RouteRow012[j.val - 12]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 12, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 12 < 253 := by have := j.isLt; omega
+  have hj : j.val - 12 < 253 := @Nat.sub_lt_sub_right j.val 265 12 h j.isLt
   let k : Fin 253 := ⟨j.val - 12, hj⟩
-  have he : 12 + (j.val - 12) = j.val := by omega
+  have he : 12 + (j.val - 12) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow012OK k
   unfold RouteRow012Check at hk
   dsimp only [k] at hk
@@ -5466,9 +5466,9 @@ theorem RouteRow012Valid (j : Fin 265) (h : 12 ≤ j.val) :
 theorem RouteRow013Valid (j : Fin 265) (h : 13 ≤ j.val) :
     let route := (RouteRow013[j.val - 13]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 13, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 13 < 252 := by have := j.isLt; omega
+  have hj : j.val - 13 < 252 := @Nat.sub_lt_sub_right j.val 265 13 h j.isLt
   let k : Fin 252 := ⟨j.val - 13, hj⟩
-  have he : 13 + (j.val - 13) = j.val := by omega
+  have he : 13 + (j.val - 13) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow013OK k
   unfold RouteRow013Check at hk
   dsimp only [k] at hk
@@ -5478,9 +5478,9 @@ theorem RouteRow013Valid (j : Fin 265) (h : 13 ≤ j.val) :
 theorem RouteRow014Valid (j : Fin 265) (h : 14 ≤ j.val) :
     let route := (RouteRow014[j.val - 14]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 14, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 14 < 251 := by have := j.isLt; omega
+  have hj : j.val - 14 < 251 := @Nat.sub_lt_sub_right j.val 265 14 h j.isLt
   let k : Fin 251 := ⟨j.val - 14, hj⟩
-  have he : 14 + (j.val - 14) = j.val := by omega
+  have he : 14 + (j.val - 14) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow014OK k
   unfold RouteRow014Check at hk
   dsimp only [k] at hk
@@ -5490,9 +5490,9 @@ theorem RouteRow014Valid (j : Fin 265) (h : 14 ≤ j.val) :
 theorem RouteRow015Valid (j : Fin 265) (h : 15 ≤ j.val) :
     let route := (RouteRow015[j.val - 15]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 15, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 15 < 250 := by have := j.isLt; omega
+  have hj : j.val - 15 < 250 := @Nat.sub_lt_sub_right j.val 265 15 h j.isLt
   let k : Fin 250 := ⟨j.val - 15, hj⟩
-  have he : 15 + (j.val - 15) = j.val := by omega
+  have he : 15 + (j.val - 15) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow015OK k
   unfold RouteRow015Check at hk
   dsimp only [k] at hk
@@ -5502,9 +5502,9 @@ theorem RouteRow015Valid (j : Fin 265) (h : 15 ≤ j.val) :
 theorem RouteRow027Valid (j : Fin 265) (h : 27 ≤ j.val) :
     let route := (RouteRow027[j.val - 27]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 27, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 27 < 238 := by have := j.isLt; omega
+  have hj : j.val - 27 < 238 := @Nat.sub_lt_sub_right j.val 265 27 h j.isLt
   let k : Fin 238 := ⟨j.val - 27, hj⟩
-  have he : 27 + (j.val - 27) = j.val := by omega
+  have he : 27 + (j.val - 27) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow027OK k
   unfold RouteRow027Check at hk
   dsimp only [k] at hk
@@ -5514,9 +5514,9 @@ theorem RouteRow027Valid (j : Fin 265) (h : 27 ≤ j.val) :
 theorem RouteRow028Valid (j : Fin 265) (h : 28 ≤ j.val) :
     let route := (RouteRow028[j.val - 28]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 28, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 28 < 237 := by have := j.isLt; omega
+  have hj : j.val - 28 < 237 := @Nat.sub_lt_sub_right j.val 265 28 h j.isLt
   let k : Fin 237 := ⟨j.val - 28, hj⟩
-  have he : 28 + (j.val - 28) = j.val := by omega
+  have he : 28 + (j.val - 28) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow028OK k
   unfold RouteRow028Check at hk
   dsimp only [k] at hk
@@ -5526,9 +5526,9 @@ theorem RouteRow028Valid (j : Fin 265) (h : 28 ≤ j.val) :
 theorem RouteRow029Valid (j : Fin 265) (h : 29 ≤ j.val) :
     let route := (RouteRow029[j.val - 29]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 29, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 29 < 236 := by have := j.isLt; omega
+  have hj : j.val - 29 < 236 := @Nat.sub_lt_sub_right j.val 265 29 h j.isLt
   let k : Fin 236 := ⟨j.val - 29, hj⟩
-  have he : 29 + (j.val - 29) = j.val := by omega
+  have he : 29 + (j.val - 29) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow029OK k
   unfold RouteRow029Check at hk
   dsimp only [k] at hk
@@ -5538,9 +5538,9 @@ theorem RouteRow029Valid (j : Fin 265) (h : 29 ≤ j.val) :
 theorem RouteRow030Valid (j : Fin 265) (h : 30 ≤ j.val) :
     let route := (RouteRow030[j.val - 30]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 30, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 30 < 235 := by have := j.isLt; omega
+  have hj : j.val - 30 < 235 := @Nat.sub_lt_sub_right j.val 265 30 h j.isLt
   let k : Fin 235 := ⟨j.val - 30, hj⟩
-  have he : 30 + (j.val - 30) = j.val := by omega
+  have he : 30 + (j.val - 30) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow030OK k
   unfold RouteRow030Check at hk
   dsimp only [k] at hk
@@ -5550,9 +5550,9 @@ theorem RouteRow030Valid (j : Fin 265) (h : 30 ≤ j.val) :
 theorem RouteRow034Valid (j : Fin 265) (h : 34 ≤ j.val) :
     let route := (RouteRow034[j.val - 34]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 34, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 34 < 231 := by have := j.isLt; omega
+  have hj : j.val - 34 < 231 := @Nat.sub_lt_sub_right j.val 265 34 h j.isLt
   let k : Fin 231 := ⟨j.val - 34, hj⟩
-  have he : 34 + (j.val - 34) = j.val := by omega
+  have he : 34 + (j.val - 34) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow034OK k
   unfold RouteRow034Check at hk
   dsimp only [k] at hk
@@ -5562,9 +5562,9 @@ theorem RouteRow034Valid (j : Fin 265) (h : 34 ≤ j.val) :
 theorem RouteRow035Valid (j : Fin 265) (h : 35 ≤ j.val) :
     let route := (RouteRow035[j.val - 35]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 35, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 35 < 230 := by have := j.isLt; omega
+  have hj : j.val - 35 < 230 := @Nat.sub_lt_sub_right j.val 265 35 h j.isLt
   let k : Fin 230 := ⟨j.val - 35, hj⟩
-  have he : 35 + (j.val - 35) = j.val := by omega
+  have he : 35 + (j.val - 35) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow035OK k
   unfold RouteRow035Check at hk
   dsimp only [k] at hk
@@ -5574,9 +5574,9 @@ theorem RouteRow035Valid (j : Fin 265) (h : 35 ≤ j.val) :
 theorem RouteRow036Valid (j : Fin 265) (h : 36 ≤ j.val) :
     let route := (RouteRow036[j.val - 36]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 36, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 36 < 229 := by have := j.isLt; omega
+  have hj : j.val - 36 < 229 := @Nat.sub_lt_sub_right j.val 265 36 h j.isLt
   let k : Fin 229 := ⟨j.val - 36, hj⟩
-  have he : 36 + (j.val - 36) = j.val := by omega
+  have he : 36 + (j.val - 36) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow036OK k
   unfold RouteRow036Check at hk
   dsimp only [k] at hk
@@ -5586,9 +5586,9 @@ theorem RouteRow036Valid (j : Fin 265) (h : 36 ≤ j.val) :
 theorem RouteRow037Valid (j : Fin 265) (h : 37 ≤ j.val) :
     let route := (RouteRow037[j.val - 37]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 37, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 37 < 228 := by have := j.isLt; omega
+  have hj : j.val - 37 < 228 := @Nat.sub_lt_sub_right j.val 265 37 h j.isLt
   let k : Fin 228 := ⟨j.val - 37, hj⟩
-  have he : 37 + (j.val - 37) = j.val := by omega
+  have he : 37 + (j.val - 37) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow037OK k
   unfold RouteRow037Check at hk
   dsimp only [k] at hk
@@ -5598,9 +5598,9 @@ theorem RouteRow037Valid (j : Fin 265) (h : 37 ≤ j.val) :
 theorem RouteRow038Valid (j : Fin 265) (h : 38 ≤ j.val) :
     let route := (RouteRow038[j.val - 38]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 38, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 38 < 227 := by have := j.isLt; omega
+  have hj : j.val - 38 < 227 := @Nat.sub_lt_sub_right j.val 265 38 h j.isLt
   let k : Fin 227 := ⟨j.val - 38, hj⟩
-  have he : 38 + (j.val - 38) = j.val := by omega
+  have he : 38 + (j.val - 38) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow038OK k
   unfold RouteRow038Check at hk
   dsimp only [k] at hk
@@ -5610,9 +5610,9 @@ theorem RouteRow038Valid (j : Fin 265) (h : 38 ≤ j.val) :
 theorem RouteRow039Valid (j : Fin 265) (h : 39 ≤ j.val) :
     let route := (RouteRow039[j.val - 39]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 39, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 39 < 226 := by have := j.isLt; omega
+  have hj : j.val - 39 < 226 := @Nat.sub_lt_sub_right j.val 265 39 h j.isLt
   let k : Fin 226 := ⟨j.val - 39, hj⟩
-  have he : 39 + (j.val - 39) = j.val := by omega
+  have he : 39 + (j.val - 39) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow039OK k
   unfold RouteRow039Check at hk
   dsimp only [k] at hk
@@ -5622,9 +5622,9 @@ theorem RouteRow039Valid (j : Fin 265) (h : 39 ≤ j.val) :
 theorem RouteRow044Valid (j : Fin 265) (h : 44 ≤ j.val) :
     let route := (RouteRow044[j.val - 44]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 44, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 44 < 221 := by have := j.isLt; omega
+  have hj : j.val - 44 < 221 := @Nat.sub_lt_sub_right j.val 265 44 h j.isLt
   let k : Fin 221 := ⟨j.val - 44, hj⟩
-  have he : 44 + (j.val - 44) = j.val := by omega
+  have he : 44 + (j.val - 44) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow044OK k
   unfold RouteRow044Check at hk
   dsimp only [k] at hk
@@ -5634,9 +5634,9 @@ theorem RouteRow044Valid (j : Fin 265) (h : 44 ≤ j.val) :
 theorem RouteRow045Valid (j : Fin 265) (h : 45 ≤ j.val) :
     let route := (RouteRow045[j.val - 45]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 45, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 45 < 220 := by have := j.isLt; omega
+  have hj : j.val - 45 < 220 := @Nat.sub_lt_sub_right j.val 265 45 h j.isLt
   let k : Fin 220 := ⟨j.val - 45, hj⟩
-  have he : 45 + (j.val - 45) = j.val := by omega
+  have he : 45 + (j.val - 45) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow045OK k
   unfold RouteRow045Check at hk
   dsimp only [k] at hk
@@ -5646,9 +5646,9 @@ theorem RouteRow045Valid (j : Fin 265) (h : 45 ≤ j.val) :
 theorem RouteRow046Valid (j : Fin 265) (h : 46 ≤ j.val) :
     let route := (RouteRow046[j.val - 46]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 46, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 46 < 219 := by have := j.isLt; omega
+  have hj : j.val - 46 < 219 := @Nat.sub_lt_sub_right j.val 265 46 h j.isLt
   let k : Fin 219 := ⟨j.val - 46, hj⟩
-  have he : 46 + (j.val - 46) = j.val := by omega
+  have he : 46 + (j.val - 46) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow046OK k
   unfold RouteRow046Check at hk
   dsimp only [k] at hk
@@ -5658,9 +5658,9 @@ theorem RouteRow046Valid (j : Fin 265) (h : 46 ≤ j.val) :
 theorem RouteRow047Valid (j : Fin 265) (h : 47 ≤ j.val) :
     let route := (RouteRow047[j.val - 47]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 47, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 47 < 218 := by have := j.isLt; omega
+  have hj : j.val - 47 < 218 := @Nat.sub_lt_sub_right j.val 265 47 h j.isLt
   let k : Fin 218 := ⟨j.val - 47, hj⟩
-  have he : 47 + (j.val - 47) = j.val := by omega
+  have he : 47 + (j.val - 47) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow047OK k
   unfold RouteRow047Check at hk
   dsimp only [k] at hk
@@ -5670,9 +5670,9 @@ theorem RouteRow047Valid (j : Fin 265) (h : 47 ≤ j.val) :
 theorem RouteRow048Valid (j : Fin 265) (h : 48 ≤ j.val) :
     let route := (RouteRow048[j.val - 48]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 48, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 48 < 217 := by have := j.isLt; omega
+  have hj : j.val - 48 < 217 := @Nat.sub_lt_sub_right j.val 265 48 h j.isLt
   let k : Fin 217 := ⟨j.val - 48, hj⟩
-  have he : 48 + (j.val - 48) = j.val := by omega
+  have he : 48 + (j.val - 48) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow048OK k
   unfold RouteRow048Check at hk
   dsimp only [k] at hk
@@ -5682,9 +5682,9 @@ theorem RouteRow048Valid (j : Fin 265) (h : 48 ≤ j.val) :
 theorem RouteRow049Valid (j : Fin 265) (h : 49 ≤ j.val) :
     let route := (RouteRow049[j.val - 49]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 49, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 49 < 216 := by have := j.isLt; omega
+  have hj : j.val - 49 < 216 := @Nat.sub_lt_sub_right j.val 265 49 h j.isLt
   let k : Fin 216 := ⟨j.val - 49, hj⟩
-  have he : 49 + (j.val - 49) = j.val := by omega
+  have he : 49 + (j.val - 49) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow049OK k
   unfold RouteRow049Check at hk
   dsimp only [k] at hk
@@ -5694,9 +5694,9 @@ theorem RouteRow049Valid (j : Fin 265) (h : 49 ≤ j.val) :
 theorem RouteRow050Valid (j : Fin 265) (h : 50 ≤ j.val) :
     let route := (RouteRow050[j.val - 50]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 50, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 50 < 215 := by have := j.isLt; omega
+  have hj : j.val - 50 < 215 := @Nat.sub_lt_sub_right j.val 265 50 h j.isLt
   let k : Fin 215 := ⟨j.val - 50, hj⟩
-  have he : 50 + (j.val - 50) = j.val := by omega
+  have he : 50 + (j.val - 50) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow050OK k
   unfold RouteRow050Check at hk
   dsimp only [k] at hk
@@ -5706,9 +5706,9 @@ theorem RouteRow050Valid (j : Fin 265) (h : 50 ≤ j.val) :
 theorem RouteRow051Valid (j : Fin 265) (h : 51 ≤ j.val) :
     let route := (RouteRow051[j.val - 51]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 51, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 51 < 214 := by have := j.isLt; omega
+  have hj : j.val - 51 < 214 := @Nat.sub_lt_sub_right j.val 265 51 h j.isLt
   let k : Fin 214 := ⟨j.val - 51, hj⟩
-  have he : 51 + (j.val - 51) = j.val := by omega
+  have he : 51 + (j.val - 51) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow051OK k
   unfold RouteRow051Check at hk
   dsimp only [k] at hk
@@ -5718,9 +5718,9 @@ theorem RouteRow051Valid (j : Fin 265) (h : 51 ≤ j.val) :
 theorem RouteRow059Valid (j : Fin 265) (h : 59 ≤ j.val) :
     let route := (RouteRow059[j.val - 59]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 59, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 59 < 206 := by have := j.isLt; omega
+  have hj : j.val - 59 < 206 := @Nat.sub_lt_sub_right j.val 265 59 h j.isLt
   let k : Fin 206 := ⟨j.val - 59, hj⟩
-  have he : 59 + (j.val - 59) = j.val := by omega
+  have he : 59 + (j.val - 59) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow059OK k
   unfold RouteRow059Check at hk
   dsimp only [k] at hk
@@ -5730,9 +5730,9 @@ theorem RouteRow059Valid (j : Fin 265) (h : 59 ≤ j.val) :
 theorem RouteRow060Valid (j : Fin 265) (h : 60 ≤ j.val) :
     let route := (RouteRow060[j.val - 60]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 60, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 60 < 205 := by have := j.isLt; omega
+  have hj : j.val - 60 < 205 := @Nat.sub_lt_sub_right j.val 265 60 h j.isLt
   let k : Fin 205 := ⟨j.val - 60, hj⟩
-  have he : 60 + (j.val - 60) = j.val := by omega
+  have he : 60 + (j.val - 60) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow060OK k
   unfold RouteRow060Check at hk
   dsimp only [k] at hk
@@ -5742,9 +5742,9 @@ theorem RouteRow060Valid (j : Fin 265) (h : 60 ≤ j.val) :
 theorem RouteRow061Valid (j : Fin 265) (h : 61 ≤ j.val) :
     let route := (RouteRow061[j.val - 61]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 61, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 61 < 204 := by have := j.isLt; omega
+  have hj : j.val - 61 < 204 := @Nat.sub_lt_sub_right j.val 265 61 h j.isLt
   let k : Fin 204 := ⟨j.val - 61, hj⟩
-  have he : 61 + (j.val - 61) = j.val := by omega
+  have he : 61 + (j.val - 61) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow061OK k
   unfold RouteRow061Check at hk
   dsimp only [k] at hk
@@ -5754,9 +5754,9 @@ theorem RouteRow061Valid (j : Fin 265) (h : 61 ≤ j.val) :
 theorem RouteRow062Valid (j : Fin 265) (h : 62 ≤ j.val) :
     let route := (RouteRow062[j.val - 62]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 62, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 62 < 203 := by have := j.isLt; omega
+  have hj : j.val - 62 < 203 := @Nat.sub_lt_sub_right j.val 265 62 h j.isLt
   let k : Fin 203 := ⟨j.val - 62, hj⟩
-  have he : 62 + (j.val - 62) = j.val := by omega
+  have he : 62 + (j.val - 62) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow062OK k
   unfold RouteRow062Check at hk
   dsimp only [k] at hk
@@ -5766,9 +5766,9 @@ theorem RouteRow062Valid (j : Fin 265) (h : 62 ≤ j.val) :
 theorem RouteRow066Valid (j : Fin 265) (h : 66 ≤ j.val) :
     let route := (RouteRow066[j.val - 66]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 66, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 66 < 199 := by have := j.isLt; omega
+  have hj : j.val - 66 < 199 := @Nat.sub_lt_sub_right j.val 265 66 h j.isLt
   let k : Fin 199 := ⟨j.val - 66, hj⟩
-  have he : 66 + (j.val - 66) = j.val := by omega
+  have he : 66 + (j.val - 66) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow066OK k
   unfold RouteRow066Check at hk
   dsimp only [k] at hk
@@ -5778,9 +5778,9 @@ theorem RouteRow066Valid (j : Fin 265) (h : 66 ≤ j.val) :
 theorem RouteRow067Valid (j : Fin 265) (h : 67 ≤ j.val) :
     let route := (RouteRow067[j.val - 67]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 67, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 67 < 198 := by have := j.isLt; omega
+  have hj : j.val - 67 < 198 := @Nat.sub_lt_sub_right j.val 265 67 h j.isLt
   let k : Fin 198 := ⟨j.val - 67, hj⟩
-  have he : 67 + (j.val - 67) = j.val := by omega
+  have he : 67 + (j.val - 67) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow067OK k
   unfold RouteRow067Check at hk
   dsimp only [k] at hk
@@ -5790,9 +5790,9 @@ theorem RouteRow067Valid (j : Fin 265) (h : 67 ≤ j.val) :
 theorem RouteRow068Valid (j : Fin 265) (h : 68 ≤ j.val) :
     let route := (RouteRow068[j.val - 68]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 68, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 68 < 197 := by have := j.isLt; omega
+  have hj : j.val - 68 < 197 := @Nat.sub_lt_sub_right j.val 265 68 h j.isLt
   let k : Fin 197 := ⟨j.val - 68, hj⟩
-  have he : 68 + (j.val - 68) = j.val := by omega
+  have he : 68 + (j.val - 68) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow068OK k
   unfold RouteRow068Check at hk
   dsimp only [k] at hk
@@ -5802,9 +5802,9 @@ theorem RouteRow068Valid (j : Fin 265) (h : 68 ≤ j.val) :
 theorem RouteRow069Valid (j : Fin 265) (h : 69 ≤ j.val) :
     let route := (RouteRow069[j.val - 69]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 69, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 69 < 196 := by have := j.isLt; omega
+  have hj : j.val - 69 < 196 := @Nat.sub_lt_sub_right j.val 265 69 h j.isLt
   let k : Fin 196 := ⟨j.val - 69, hj⟩
-  have he : 69 + (j.val - 69) = j.val := by omega
+  have he : 69 + (j.val - 69) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow069OK k
   unfold RouteRow069Check at hk
   dsimp only [k] at hk
@@ -5814,9 +5814,9 @@ theorem RouteRow069Valid (j : Fin 265) (h : 69 ≤ j.val) :
 theorem RouteRow070Valid (j : Fin 265) (h : 70 ≤ j.val) :
     let route := (RouteRow070[j.val - 70]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 70, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 70 < 195 := by have := j.isLt; omega
+  have hj : j.val - 70 < 195 := @Nat.sub_lt_sub_right j.val 265 70 h j.isLt
   let k : Fin 195 := ⟨j.val - 70, hj⟩
-  have he : 70 + (j.val - 70) = j.val := by omega
+  have he : 70 + (j.val - 70) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow070OK k
   unfold RouteRow070Check at hk
   dsimp only [k] at hk
@@ -5826,9 +5826,9 @@ theorem RouteRow070Valid (j : Fin 265) (h : 70 ≤ j.val) :
 theorem RouteRow071Valid (j : Fin 265) (h : 71 ≤ j.val) :
     let route := (RouteRow071[j.val - 71]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 71, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 71 < 194 := by have := j.isLt; omega
+  have hj : j.val - 71 < 194 := @Nat.sub_lt_sub_right j.val 265 71 h j.isLt
   let k : Fin 194 := ⟨j.val - 71, hj⟩
-  have he : 71 + (j.val - 71) = j.val := by omega
+  have he : 71 + (j.val - 71) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow071OK k
   unfold RouteRow071Check at hk
   dsimp only [k] at hk
@@ -5838,9 +5838,9 @@ theorem RouteRow071Valid (j : Fin 265) (h : 71 ≤ j.val) :
 theorem RouteRow072Valid (j : Fin 265) (h : 72 ≤ j.val) :
     let route := (RouteRow072[j.val - 72]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 72, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 72 < 193 := by have := j.isLt; omega
+  have hj : j.val - 72 < 193 := @Nat.sub_lt_sub_right j.val 265 72 h j.isLt
   let k : Fin 193 := ⟨j.val - 72, hj⟩
-  have he : 72 + (j.val - 72) = j.val := by omega
+  have he : 72 + (j.val - 72) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow072OK k
   unfold RouteRow072Check at hk
   dsimp only [k] at hk
@@ -5850,9 +5850,9 @@ theorem RouteRow072Valid (j : Fin 265) (h : 72 ≤ j.val) :
 theorem RouteRow073Valid (j : Fin 265) (h : 73 ≤ j.val) :
     let route := (RouteRow073[j.val - 73]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 73, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 73 < 192 := by have := j.isLt; omega
+  have hj : j.val - 73 < 192 := @Nat.sub_lt_sub_right j.val 265 73 h j.isLt
   let k : Fin 192 := ⟨j.val - 73, hj⟩
-  have he : 73 + (j.val - 73) = j.val := by omega
+  have he : 73 + (j.val - 73) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow073OK k
   unfold RouteRow073Check at hk
   dsimp only [k] at hk
@@ -5862,9 +5862,9 @@ theorem RouteRow073Valid (j : Fin 265) (h : 73 ≤ j.val) :
 theorem RouteRow074Valid (j : Fin 265) (h : 74 ≤ j.val) :
     let route := (RouteRow074[j.val - 74]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 74, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 74 < 191 := by have := j.isLt; omega
+  have hj : j.val - 74 < 191 := @Nat.sub_lt_sub_right j.val 265 74 h j.isLt
   let k : Fin 191 := ⟨j.val - 74, hj⟩
-  have he : 74 + (j.val - 74) = j.val := by omega
+  have he : 74 + (j.val - 74) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow074OK k
   unfold RouteRow074Check at hk
   dsimp only [k] at hk
@@ -5874,9 +5874,9 @@ theorem RouteRow074Valid (j : Fin 265) (h : 74 ≤ j.val) :
 theorem RouteRow075Valid (j : Fin 265) (h : 75 ≤ j.val) :
     let route := (RouteRow075[j.val - 75]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 75, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 75 < 190 := by have := j.isLt; omega
+  have hj : j.val - 75 < 190 := @Nat.sub_lt_sub_right j.val 265 75 h j.isLt
   let k : Fin 190 := ⟨j.val - 75, hj⟩
-  have he : 75 + (j.val - 75) = j.val := by omega
+  have he : 75 + (j.val - 75) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow075OK k
   unfold RouteRow075Check at hk
   dsimp only [k] at hk
@@ -5886,9 +5886,9 @@ theorem RouteRow075Valid (j : Fin 265) (h : 75 ≤ j.val) :
 theorem RouteRow076Valid (j : Fin 265) (h : 76 ≤ j.val) :
     let route := (RouteRow076[j.val - 76]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 76, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 76 < 189 := by have := j.isLt; omega
+  have hj : j.val - 76 < 189 := @Nat.sub_lt_sub_right j.val 265 76 h j.isLt
   let k : Fin 189 := ⟨j.val - 76, hj⟩
-  have he : 76 + (j.val - 76) = j.val := by omega
+  have he : 76 + (j.val - 76) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow076OK k
   unfold RouteRow076Check at hk
   dsimp only [k] at hk
@@ -5898,9 +5898,9 @@ theorem RouteRow076Valid (j : Fin 265) (h : 76 ≤ j.val) :
 theorem RouteRow077Valid (j : Fin 265) (h : 77 ≤ j.val) :
     let route := (RouteRow077[j.val - 77]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 77, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 77 < 188 := by have := j.isLt; omega
+  have hj : j.val - 77 < 188 := @Nat.sub_lt_sub_right j.val 265 77 h j.isLt
   let k : Fin 188 := ⟨j.val - 77, hj⟩
-  have he : 77 + (j.val - 77) = j.val := by omega
+  have he : 77 + (j.val - 77) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow077OK k
   unfold RouteRow077Check at hk
   dsimp only [k] at hk
@@ -5910,9 +5910,9 @@ theorem RouteRow077Valid (j : Fin 265) (h : 77 ≤ j.val) :
 theorem RouteRow078Valid (j : Fin 265) (h : 78 ≤ j.val) :
     let route := (RouteRow078[j.val - 78]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 78, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 78 < 187 := by have := j.isLt; omega
+  have hj : j.val - 78 < 187 := @Nat.sub_lt_sub_right j.val 265 78 h j.isLt
   let k : Fin 187 := ⟨j.val - 78, hj⟩
-  have he : 78 + (j.val - 78) = j.val := by omega
+  have he : 78 + (j.val - 78) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow078OK k
   unfold RouteRow078Check at hk
   dsimp only [k] at hk
@@ -5922,9 +5922,9 @@ theorem RouteRow078Valid (j : Fin 265) (h : 78 ≤ j.val) :
 theorem RouteRow079Valid (j : Fin 265) (h : 79 ≤ j.val) :
     let route := (RouteRow079[j.val - 79]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 79, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 79 < 186 := by have := j.isLt; omega
+  have hj : j.val - 79 < 186 := @Nat.sub_lt_sub_right j.val 265 79 h j.isLt
   let k : Fin 186 := ⟨j.val - 79, hj⟩
-  have he : 79 + (j.val - 79) = j.val := by omega
+  have he : 79 + (j.val - 79) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow079OK k
   unfold RouteRow079Check at hk
   dsimp only [k] at hk
@@ -5934,9 +5934,9 @@ theorem RouteRow079Valid (j : Fin 265) (h : 79 ≤ j.val) :
 theorem RouteRow080Valid (j : Fin 265) (h : 80 ≤ j.val) :
     let route := (RouteRow080[j.val - 80]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 80, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 80 < 185 := by have := j.isLt; omega
+  have hj : j.val - 80 < 185 := @Nat.sub_lt_sub_right j.val 265 80 h j.isLt
   let k : Fin 185 := ⟨j.val - 80, hj⟩
-  have he : 80 + (j.val - 80) = j.val := by omega
+  have he : 80 + (j.val - 80) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow080OK k
   unfold RouteRow080Check at hk
   dsimp only [k] at hk
@@ -5946,9 +5946,9 @@ theorem RouteRow080Valid (j : Fin 265) (h : 80 ≤ j.val) :
 theorem RouteRow081Valid (j : Fin 265) (h : 81 ≤ j.val) :
     let route := (RouteRow081[j.val - 81]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 81, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 81 < 184 := by have := j.isLt; omega
+  have hj : j.val - 81 < 184 := @Nat.sub_lt_sub_right j.val 265 81 h j.isLt
   let k : Fin 184 := ⟨j.val - 81, hj⟩
-  have he : 81 + (j.val - 81) = j.val := by omega
+  have he : 81 + (j.val - 81) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow081OK k
   unfold RouteRow081Check at hk
   dsimp only [k] at hk
@@ -5958,9 +5958,9 @@ theorem RouteRow081Valid (j : Fin 265) (h : 81 ≤ j.val) :
 theorem RouteRow082Valid (j : Fin 265) (h : 82 ≤ j.val) :
     let route := (RouteRow082[j.val - 82]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 82, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 82 < 183 := by have := j.isLt; omega
+  have hj : j.val - 82 < 183 := @Nat.sub_lt_sub_right j.val 265 82 h j.isLt
   let k : Fin 183 := ⟨j.val - 82, hj⟩
-  have he : 82 + (j.val - 82) = j.val := by omega
+  have he : 82 + (j.val - 82) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow082OK k
   unfold RouteRow082Check at hk
   dsimp only [k] at hk
@@ -5970,9 +5970,9 @@ theorem RouteRow082Valid (j : Fin 265) (h : 82 ≤ j.val) :
 theorem RouteRow083Valid (j : Fin 265) (h : 83 ≤ j.val) :
     let route := (RouteRow083[j.val - 83]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 83, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 83 < 182 := by have := j.isLt; omega
+  have hj : j.val - 83 < 182 := @Nat.sub_lt_sub_right j.val 265 83 h j.isLt
   let k : Fin 182 := ⟨j.val - 83, hj⟩
-  have he : 83 + (j.val - 83) = j.val := by omega
+  have he : 83 + (j.val - 83) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow083OK k
   unfold RouteRow083Check at hk
   dsimp only [k] at hk
@@ -5982,9 +5982,9 @@ theorem RouteRow083Valid (j : Fin 265) (h : 83 ≤ j.val) :
 theorem RouteRow084Valid (j : Fin 265) (h : 84 ≤ j.val) :
     let route := (RouteRow084[j.val - 84]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 84, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 84 < 181 := by have := j.isLt; omega
+  have hj : j.val - 84 < 181 := @Nat.sub_lt_sub_right j.val 265 84 h j.isLt
   let k : Fin 181 := ⟨j.val - 84, hj⟩
-  have he : 84 + (j.val - 84) = j.val := by omega
+  have he : 84 + (j.val - 84) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow084OK k
   unfold RouteRow084Check at hk
   dsimp only [k] at hk
@@ -5994,9 +5994,9 @@ theorem RouteRow084Valid (j : Fin 265) (h : 84 ≤ j.val) :
 theorem RouteRow085Valid (j : Fin 265) (h : 85 ≤ j.val) :
     let route := (RouteRow085[j.val - 85]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 85, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 85 < 180 := by have := j.isLt; omega
+  have hj : j.val - 85 < 180 := @Nat.sub_lt_sub_right j.val 265 85 h j.isLt
   let k : Fin 180 := ⟨j.val - 85, hj⟩
-  have he : 85 + (j.val - 85) = j.val := by omega
+  have he : 85 + (j.val - 85) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow085OK k
   unfold RouteRow085Check at hk
   dsimp only [k] at hk
@@ -6006,9 +6006,9 @@ theorem RouteRow085Valid (j : Fin 265) (h : 85 ≤ j.val) :
 theorem RouteRow086Valid (j : Fin 265) (h : 86 ≤ j.val) :
     let route := (RouteRow086[j.val - 86]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 86, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 86 < 179 := by have := j.isLt; omega
+  have hj : j.val - 86 < 179 := @Nat.sub_lt_sub_right j.val 265 86 h j.isLt
   let k : Fin 179 := ⟨j.val - 86, hj⟩
-  have he : 86 + (j.val - 86) = j.val := by omega
+  have he : 86 + (j.val - 86) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow086OK k
   unfold RouteRow086Check at hk
   dsimp only [k] at hk
@@ -6018,9 +6018,9 @@ theorem RouteRow086Valid (j : Fin 265) (h : 86 ≤ j.val) :
 theorem RouteRow087Valid (j : Fin 265) (h : 87 ≤ j.val) :
     let route := (RouteRow087[j.val - 87]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 87, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 87 < 178 := by have := j.isLt; omega
+  have hj : j.val - 87 < 178 := @Nat.sub_lt_sub_right j.val 265 87 h j.isLt
   let k : Fin 178 := ⟨j.val - 87, hj⟩
-  have he : 87 + (j.val - 87) = j.val := by omega
+  have he : 87 + (j.val - 87) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow087OK k
   unfold RouteRow087Check at hk
   dsimp only [k] at hk
@@ -6030,9 +6030,9 @@ theorem RouteRow087Valid (j : Fin 265) (h : 87 ≤ j.val) :
 theorem RouteRow088Valid (j : Fin 265) (h : 88 ≤ j.val) :
     let route := (RouteRow088[j.val - 88]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 88, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 88 < 177 := by have := j.isLt; omega
+  have hj : j.val - 88 < 177 := @Nat.sub_lt_sub_right j.val 265 88 h j.isLt
   let k : Fin 177 := ⟨j.val - 88, hj⟩
-  have he : 88 + (j.val - 88) = j.val := by omega
+  have he : 88 + (j.val - 88) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow088OK k
   unfold RouteRow088Check at hk
   dsimp only [k] at hk
@@ -6042,9 +6042,9 @@ theorem RouteRow088Valid (j : Fin 265) (h : 88 ≤ j.val) :
 theorem RouteRow089Valid (j : Fin 265) (h : 89 ≤ j.val) :
     let route := (RouteRow089[j.val - 89]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 89, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 89 < 176 := by have := j.isLt; omega
+  have hj : j.val - 89 < 176 := @Nat.sub_lt_sub_right j.val 265 89 h j.isLt
   let k : Fin 176 := ⟨j.val - 89, hj⟩
-  have he : 89 + (j.val - 89) = j.val := by omega
+  have he : 89 + (j.val - 89) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow089OK k
   unfold RouteRow089Check at hk
   dsimp only [k] at hk
@@ -6054,9 +6054,9 @@ theorem RouteRow089Valid (j : Fin 265) (h : 89 ≤ j.val) :
 theorem RouteRow090Valid (j : Fin 265) (h : 90 ≤ j.val) :
     let route := (RouteRow090[j.val - 90]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 90, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 90 < 175 := by have := j.isLt; omega
+  have hj : j.val - 90 < 175 := @Nat.sub_lt_sub_right j.val 265 90 h j.isLt
   let k : Fin 175 := ⟨j.val - 90, hj⟩
-  have he : 90 + (j.val - 90) = j.val := by omega
+  have he : 90 + (j.val - 90) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow090OK k
   unfold RouteRow090Check at hk
   dsimp only [k] at hk
@@ -6066,9 +6066,9 @@ theorem RouteRow090Valid (j : Fin 265) (h : 90 ≤ j.val) :
 theorem RouteRow091Valid (j : Fin 265) (h : 91 ≤ j.val) :
     let route := (RouteRow091[j.val - 91]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 91, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 91 < 174 := by have := j.isLt; omega
+  have hj : j.val - 91 < 174 := @Nat.sub_lt_sub_right j.val 265 91 h j.isLt
   let k : Fin 174 := ⟨j.val - 91, hj⟩
-  have he : 91 + (j.val - 91) = j.val := by omega
+  have he : 91 + (j.val - 91) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow091OK k
   unfold RouteRow091Check at hk
   dsimp only [k] at hk
@@ -6078,9 +6078,9 @@ theorem RouteRow091Valid (j : Fin 265) (h : 91 ≤ j.val) :
 theorem RouteRow092Valid (j : Fin 265) (h : 92 ≤ j.val) :
     let route := (RouteRow092[j.val - 92]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 92, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 92 < 173 := by have := j.isLt; omega
+  have hj : j.val - 92 < 173 := @Nat.sub_lt_sub_right j.val 265 92 h j.isLt
   let k : Fin 173 := ⟨j.val - 92, hj⟩
-  have he : 92 + (j.val - 92) = j.val := by omega
+  have he : 92 + (j.val - 92) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow092OK k
   unfold RouteRow092Check at hk
   dsimp only [k] at hk
@@ -6090,9 +6090,9 @@ theorem RouteRow092Valid (j : Fin 265) (h : 92 ≤ j.val) :
 theorem RouteRow093Valid (j : Fin 265) (h : 93 ≤ j.val) :
     let route := (RouteRow093[j.val - 93]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 93, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 93 < 172 := by have := j.isLt; omega
+  have hj : j.val - 93 < 172 := @Nat.sub_lt_sub_right j.val 265 93 h j.isLt
   let k : Fin 172 := ⟨j.val - 93, hj⟩
-  have he : 93 + (j.val - 93) = j.val := by omega
+  have he : 93 + (j.val - 93) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow093OK k
   unfold RouteRow093Check at hk
   dsimp only [k] at hk
@@ -6102,9 +6102,9 @@ theorem RouteRow093Valid (j : Fin 265) (h : 93 ≤ j.val) :
 theorem RouteRow094Valid (j : Fin 265) (h : 94 ≤ j.val) :
     let route := (RouteRow094[j.val - 94]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 94, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 94 < 171 := by have := j.isLt; omega
+  have hj : j.val - 94 < 171 := @Nat.sub_lt_sub_right j.val 265 94 h j.isLt
   let k : Fin 171 := ⟨j.val - 94, hj⟩
-  have he : 94 + (j.val - 94) = j.val := by omega
+  have he : 94 + (j.val - 94) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow094OK k
   unfold RouteRow094Check at hk
   dsimp only [k] at hk
@@ -6114,9 +6114,9 @@ theorem RouteRow094Valid (j : Fin 265) (h : 94 ≤ j.val) :
 theorem RouteRow095Valid (j : Fin 265) (h : 95 ≤ j.val) :
     let route := (RouteRow095[j.val - 95]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 95, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 95 < 170 := by have := j.isLt; omega
+  have hj : j.val - 95 < 170 := @Nat.sub_lt_sub_right j.val 265 95 h j.isLt
   let k : Fin 170 := ⟨j.val - 95, hj⟩
-  have he : 95 + (j.val - 95) = j.val := by omega
+  have he : 95 + (j.val - 95) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow095OK k
   unfold RouteRow095Check at hk
   dsimp only [k] at hk
@@ -6126,9 +6126,9 @@ theorem RouteRow095Valid (j : Fin 265) (h : 95 ≤ j.val) :
 theorem RouteRow096Valid (j : Fin 265) (h : 96 ≤ j.val) :
     let route := (RouteRow096[j.val - 96]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 96, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 96 < 169 := by have := j.isLt; omega
+  have hj : j.val - 96 < 169 := @Nat.sub_lt_sub_right j.val 265 96 h j.isLt
   let k : Fin 169 := ⟨j.val - 96, hj⟩
-  have he : 96 + (j.val - 96) = j.val := by omega
+  have he : 96 + (j.val - 96) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow096OK k
   unfold RouteRow096Check at hk
   dsimp only [k] at hk
@@ -6138,9 +6138,9 @@ theorem RouteRow096Valid (j : Fin 265) (h : 96 ≤ j.val) :
 theorem RouteRow097Valid (j : Fin 265) (h : 97 ≤ j.val) :
     let route := (RouteRow097[j.val - 97]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 97, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 97 < 168 := by have := j.isLt; omega
+  have hj : j.val - 97 < 168 := @Nat.sub_lt_sub_right j.val 265 97 h j.isLt
   let k : Fin 168 := ⟨j.val - 97, hj⟩
-  have he : 97 + (j.val - 97) = j.val := by omega
+  have he : 97 + (j.val - 97) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow097OK k
   unfold RouteRow097Check at hk
   dsimp only [k] at hk
@@ -6150,9 +6150,9 @@ theorem RouteRow097Valid (j : Fin 265) (h : 97 ≤ j.val) :
 theorem RouteRow098Valid (j : Fin 265) (h : 98 ≤ j.val) :
     let route := (RouteRow098[j.val - 98]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 98, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 98 < 167 := by have := j.isLt; omega
+  have hj : j.val - 98 < 167 := @Nat.sub_lt_sub_right j.val 265 98 h j.isLt
   let k : Fin 167 := ⟨j.val - 98, hj⟩
-  have he : 98 + (j.val - 98) = j.val := by omega
+  have he : 98 + (j.val - 98) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow098OK k
   unfold RouteRow098Check at hk
   dsimp only [k] at hk
@@ -6162,9 +6162,9 @@ theorem RouteRow098Valid (j : Fin 265) (h : 98 ≤ j.val) :
 theorem RouteRow099Valid (j : Fin 265) (h : 99 ≤ j.val) :
     let route := (RouteRow099[j.val - 99]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 99, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 99 < 166 := by have := j.isLt; omega
+  have hj : j.val - 99 < 166 := @Nat.sub_lt_sub_right j.val 265 99 h j.isLt
   let k : Fin 166 := ⟨j.val - 99, hj⟩
-  have he : 99 + (j.val - 99) = j.val := by omega
+  have he : 99 + (j.val - 99) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow099OK k
   unfold RouteRow099Check at hk
   dsimp only [k] at hk
@@ -6174,9 +6174,9 @@ theorem RouteRow099Valid (j : Fin 265) (h : 99 ≤ j.val) :
 theorem RouteRow100Valid (j : Fin 265) (h : 100 ≤ j.val) :
     let route := (RouteRow100[j.val - 100]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 100, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 100 < 165 := by have := j.isLt; omega
+  have hj : j.val - 100 < 165 := @Nat.sub_lt_sub_right j.val 265 100 h j.isLt
   let k : Fin 165 := ⟨j.val - 100, hj⟩
-  have he : 100 + (j.val - 100) = j.val := by omega
+  have he : 100 + (j.val - 100) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow100OK k
   unfold RouteRow100Check at hk
   dsimp only [k] at hk
@@ -6186,9 +6186,9 @@ theorem RouteRow100Valid (j : Fin 265) (h : 100 ≤ j.val) :
 theorem RouteRow101Valid (j : Fin 265) (h : 101 ≤ j.val) :
     let route := (RouteRow101[j.val - 101]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 101, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 101 < 164 := by have := j.isLt; omega
+  have hj : j.val - 101 < 164 := @Nat.sub_lt_sub_right j.val 265 101 h j.isLt
   let k : Fin 164 := ⟨j.val - 101, hj⟩
-  have he : 101 + (j.val - 101) = j.val := by omega
+  have he : 101 + (j.val - 101) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow101OK k
   unfold RouteRow101Check at hk
   dsimp only [k] at hk
@@ -6198,9 +6198,9 @@ theorem RouteRow101Valid (j : Fin 265) (h : 101 ≤ j.val) :
 theorem RouteRow102Valid (j : Fin 265) (h : 102 ≤ j.val) :
     let route := (RouteRow102[j.val - 102]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 102, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 102 < 163 := by have := j.isLt; omega
+  have hj : j.val - 102 < 163 := @Nat.sub_lt_sub_right j.val 265 102 h j.isLt
   let k : Fin 163 := ⟨j.val - 102, hj⟩
-  have he : 102 + (j.val - 102) = j.val := by omega
+  have he : 102 + (j.val - 102) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow102OK k
   unfold RouteRow102Check at hk
   dsimp only [k] at hk
@@ -6210,9 +6210,9 @@ theorem RouteRow102Valid (j : Fin 265) (h : 102 ≤ j.val) :
 theorem RouteRow103Valid (j : Fin 265) (h : 103 ≤ j.val) :
     let route := (RouteRow103[j.val - 103]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 103, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 103 < 162 := by have := j.isLt; omega
+  have hj : j.val - 103 < 162 := @Nat.sub_lt_sub_right j.val 265 103 h j.isLt
   let k : Fin 162 := ⟨j.val - 103, hj⟩
-  have he : 103 + (j.val - 103) = j.val := by omega
+  have he : 103 + (j.val - 103) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow103OK k
   unfold RouteRow103Check at hk
   dsimp only [k] at hk
@@ -6222,9 +6222,9 @@ theorem RouteRow103Valid (j : Fin 265) (h : 103 ≤ j.val) :
 theorem RouteRow104Valid (j : Fin 265) (h : 104 ≤ j.val) :
     let route := (RouteRow104[j.val - 104]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 104, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 104 < 161 := by have := j.isLt; omega
+  have hj : j.val - 104 < 161 := @Nat.sub_lt_sub_right j.val 265 104 h j.isLt
   let k : Fin 161 := ⟨j.val - 104, hj⟩
-  have he : 104 + (j.val - 104) = j.val := by omega
+  have he : 104 + (j.val - 104) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow104OK k
   unfold RouteRow104Check at hk
   dsimp only [k] at hk
@@ -6234,9 +6234,9 @@ theorem RouteRow104Valid (j : Fin 265) (h : 104 ≤ j.val) :
 theorem RouteRow105Valid (j : Fin 265) (h : 105 ≤ j.val) :
     let route := (RouteRow105[j.val - 105]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 105, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 105 < 160 := by have := j.isLt; omega
+  have hj : j.val - 105 < 160 := @Nat.sub_lt_sub_right j.val 265 105 h j.isLt
   let k : Fin 160 := ⟨j.val - 105, hj⟩
-  have he : 105 + (j.val - 105) = j.val := by omega
+  have he : 105 + (j.val - 105) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow105OK k
   unfold RouteRow105Check at hk
   dsimp only [k] at hk
@@ -6246,9 +6246,9 @@ theorem RouteRow105Valid (j : Fin 265) (h : 105 ≤ j.val) :
 theorem RouteRow106Valid (j : Fin 265) (h : 106 ≤ j.val) :
     let route := (RouteRow106[j.val - 106]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 106, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 106 < 159 := by have := j.isLt; omega
+  have hj : j.val - 106 < 159 := @Nat.sub_lt_sub_right j.val 265 106 h j.isLt
   let k : Fin 159 := ⟨j.val - 106, hj⟩
-  have he : 106 + (j.val - 106) = j.val := by omega
+  have he : 106 + (j.val - 106) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow106OK k
   unfold RouteRow106Check at hk
   dsimp only [k] at hk
@@ -6258,9 +6258,9 @@ theorem RouteRow106Valid (j : Fin 265) (h : 106 ≤ j.val) :
 theorem RouteRow107Valid (j : Fin 265) (h : 107 ≤ j.val) :
     let route := (RouteRow107[j.val - 107]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 107, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 107 < 158 := by have := j.isLt; omega
+  have hj : j.val - 107 < 158 := @Nat.sub_lt_sub_right j.val 265 107 h j.isLt
   let k : Fin 158 := ⟨j.val - 107, hj⟩
-  have he : 107 + (j.val - 107) = j.val := by omega
+  have he : 107 + (j.val - 107) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow107OK k
   unfold RouteRow107Check at hk
   dsimp only [k] at hk
@@ -6270,9 +6270,9 @@ theorem RouteRow107Valid (j : Fin 265) (h : 107 ≤ j.val) :
 theorem RouteRow108Valid (j : Fin 265) (h : 108 ≤ j.val) :
     let route := (RouteRow108[j.val - 108]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 108, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 108 < 157 := by have := j.isLt; omega
+  have hj : j.val - 108 < 157 := @Nat.sub_lt_sub_right j.val 265 108 h j.isLt
   let k : Fin 157 := ⟨j.val - 108, hj⟩
-  have he : 108 + (j.val - 108) = j.val := by omega
+  have he : 108 + (j.val - 108) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow108OK k
   unfold RouteRow108Check at hk
   dsimp only [k] at hk
@@ -6282,9 +6282,9 @@ theorem RouteRow108Valid (j : Fin 265) (h : 108 ≤ j.val) :
 theorem RouteRow109Valid (j : Fin 265) (h : 109 ≤ j.val) :
     let route := (RouteRow109[j.val - 109]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 109, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 109 < 156 := by have := j.isLt; omega
+  have hj : j.val - 109 < 156 := @Nat.sub_lt_sub_right j.val 265 109 h j.isLt
   let k : Fin 156 := ⟨j.val - 109, hj⟩
-  have he : 109 + (j.val - 109) = j.val := by omega
+  have he : 109 + (j.val - 109) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow109OK k
   unfold RouteRow109Check at hk
   dsimp only [k] at hk
@@ -6294,9 +6294,9 @@ theorem RouteRow109Valid (j : Fin 265) (h : 109 ≤ j.val) :
 theorem RouteRow110Valid (j : Fin 265) (h : 110 ≤ j.val) :
     let route := (RouteRow110[j.val - 110]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 110, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 110 < 155 := by have := j.isLt; omega
+  have hj : j.val - 110 < 155 := @Nat.sub_lt_sub_right j.val 265 110 h j.isLt
   let k : Fin 155 := ⟨j.val - 110, hj⟩
-  have he : 110 + (j.val - 110) = j.val := by omega
+  have he : 110 + (j.val - 110) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow110OK k
   unfold RouteRow110Check at hk
   dsimp only [k] at hk
@@ -6306,9 +6306,9 @@ theorem RouteRow110Valid (j : Fin 265) (h : 110 ≤ j.val) :
 theorem RouteRow111Valid (j : Fin 265) (h : 111 ≤ j.val) :
     let route := (RouteRow111[j.val - 111]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 111, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 111 < 154 := by have := j.isLt; omega
+  have hj : j.val - 111 < 154 := @Nat.sub_lt_sub_right j.val 265 111 h j.isLt
   let k : Fin 154 := ⟨j.val - 111, hj⟩
-  have he : 111 + (j.val - 111) = j.val := by omega
+  have he : 111 + (j.val - 111) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow111OK k
   unfold RouteRow111Check at hk
   dsimp only [k] at hk
@@ -6318,9 +6318,9 @@ theorem RouteRow111Valid (j : Fin 265) (h : 111 ≤ j.val) :
 theorem RouteRow112Valid (j : Fin 265) (h : 112 ≤ j.val) :
     let route := (RouteRow112[j.val - 112]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 112, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 112 < 153 := by have := j.isLt; omega
+  have hj : j.val - 112 < 153 := @Nat.sub_lt_sub_right j.val 265 112 h j.isLt
   let k : Fin 153 := ⟨j.val - 112, hj⟩
-  have he : 112 + (j.val - 112) = j.val := by omega
+  have he : 112 + (j.val - 112) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow112OK k
   unfold RouteRow112Check at hk
   dsimp only [k] at hk
@@ -6330,9 +6330,9 @@ theorem RouteRow112Valid (j : Fin 265) (h : 112 ≤ j.val) :
 theorem RouteRow113Valid (j : Fin 265) (h : 113 ≤ j.val) :
     let route := (RouteRow113[j.val - 113]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 113, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 113 < 152 := by have := j.isLt; omega
+  have hj : j.val - 113 < 152 := @Nat.sub_lt_sub_right j.val 265 113 h j.isLt
   let k : Fin 152 := ⟨j.val - 113, hj⟩
-  have he : 113 + (j.val - 113) = j.val := by omega
+  have he : 113 + (j.val - 113) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow113OK k
   unfold RouteRow113Check at hk
   dsimp only [k] at hk
@@ -6342,9 +6342,9 @@ theorem RouteRow113Valid (j : Fin 265) (h : 113 ≤ j.val) :
 theorem RouteRow114Valid (j : Fin 265) (h : 114 ≤ j.val) :
     let route := (RouteRow114[j.val - 114]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 114, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 114 < 151 := by have := j.isLt; omega
+  have hj : j.val - 114 < 151 := @Nat.sub_lt_sub_right j.val 265 114 h j.isLt
   let k : Fin 151 := ⟨j.val - 114, hj⟩
-  have he : 114 + (j.val - 114) = j.val := by omega
+  have he : 114 + (j.val - 114) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow114OK k
   unfold RouteRow114Check at hk
   dsimp only [k] at hk
@@ -6354,9 +6354,9 @@ theorem RouteRow114Valid (j : Fin 265) (h : 114 ≤ j.val) :
 theorem RouteRow115Valid (j : Fin 265) (h : 115 ≤ j.val) :
     let route := (RouteRow115[j.val - 115]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 115, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 115 < 150 := by have := j.isLt; omega
+  have hj : j.val - 115 < 150 := @Nat.sub_lt_sub_right j.val 265 115 h j.isLt
   let k : Fin 150 := ⟨j.val - 115, hj⟩
-  have he : 115 + (j.val - 115) = j.val := by omega
+  have he : 115 + (j.val - 115) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow115OK k
   unfold RouteRow115Check at hk
   dsimp only [k] at hk
@@ -6366,9 +6366,9 @@ theorem RouteRow115Valid (j : Fin 265) (h : 115 ≤ j.val) :
 theorem RouteRow116Valid (j : Fin 265) (h : 116 ≤ j.val) :
     let route := (RouteRow116[j.val - 116]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 116, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 116 < 149 := by have := j.isLt; omega
+  have hj : j.val - 116 < 149 := @Nat.sub_lt_sub_right j.val 265 116 h j.isLt
   let k : Fin 149 := ⟨j.val - 116, hj⟩
-  have he : 116 + (j.val - 116) = j.val := by omega
+  have he : 116 + (j.val - 116) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow116OK k
   unfold RouteRow116Check at hk
   dsimp only [k] at hk
@@ -6378,9 +6378,9 @@ theorem RouteRow116Valid (j : Fin 265) (h : 116 ≤ j.val) :
 theorem RouteRow117Valid (j : Fin 265) (h : 117 ≤ j.val) :
     let route := (RouteRow117[j.val - 117]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 117, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 117 < 148 := by have := j.isLt; omega
+  have hj : j.val - 117 < 148 := @Nat.sub_lt_sub_right j.val 265 117 h j.isLt
   let k : Fin 148 := ⟨j.val - 117, hj⟩
-  have he : 117 + (j.val - 117) = j.val := by omega
+  have he : 117 + (j.val - 117) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow117OK k
   unfold RouteRow117Check at hk
   dsimp only [k] at hk
@@ -6390,9 +6390,9 @@ theorem RouteRow117Valid (j : Fin 265) (h : 117 ≤ j.val) :
 theorem RouteRow118Valid (j : Fin 265) (h : 118 ≤ j.val) :
     let route := (RouteRow118[j.val - 118]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 118, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 118 < 147 := by have := j.isLt; omega
+  have hj : j.val - 118 < 147 := @Nat.sub_lt_sub_right j.val 265 118 h j.isLt
   let k : Fin 147 := ⟨j.val - 118, hj⟩
-  have he : 118 + (j.val - 118) = j.val := by omega
+  have he : 118 + (j.val - 118) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow118OK k
   unfold RouteRow118Check at hk
   dsimp only [k] at hk
@@ -6402,9 +6402,9 @@ theorem RouteRow118Valid (j : Fin 265) (h : 118 ≤ j.val) :
 theorem RouteRow119Valid (j : Fin 265) (h : 119 ≤ j.val) :
     let route := (RouteRow119[j.val - 119]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 119, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 119 < 146 := by have := j.isLt; omega
+  have hj : j.val - 119 < 146 := @Nat.sub_lt_sub_right j.val 265 119 h j.isLt
   let k : Fin 146 := ⟨j.val - 119, hj⟩
-  have he : 119 + (j.val - 119) = j.val := by omega
+  have he : 119 + (j.val - 119) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow119OK k
   unfold RouteRow119Check at hk
   dsimp only [k] at hk
@@ -6414,9 +6414,9 @@ theorem RouteRow119Valid (j : Fin 265) (h : 119 ≤ j.val) :
 theorem RouteRow120Valid (j : Fin 265) (h : 120 ≤ j.val) :
     let route := (RouteRow120[j.val - 120]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 120, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 120 < 145 := by have := j.isLt; omega
+  have hj : j.val - 120 < 145 := @Nat.sub_lt_sub_right j.val 265 120 h j.isLt
   let k : Fin 145 := ⟨j.val - 120, hj⟩
-  have he : 120 + (j.val - 120) = j.val := by omega
+  have he : 120 + (j.val - 120) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow120OK k
   unfold RouteRow120Check at hk
   dsimp only [k] at hk
@@ -6426,9 +6426,9 @@ theorem RouteRow120Valid (j : Fin 265) (h : 120 ≤ j.val) :
 theorem RouteRow121Valid (j : Fin 265) (h : 121 ≤ j.val) :
     let route := (RouteRow121[j.val - 121]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 121, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 121 < 144 := by have := j.isLt; omega
+  have hj : j.val - 121 < 144 := @Nat.sub_lt_sub_right j.val 265 121 h j.isLt
   let k : Fin 144 := ⟨j.val - 121, hj⟩
-  have he : 121 + (j.val - 121) = j.val := by omega
+  have he : 121 + (j.val - 121) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow121OK k
   unfold RouteRow121Check at hk
   dsimp only [k] at hk
@@ -6438,9 +6438,9 @@ theorem RouteRow121Valid (j : Fin 265) (h : 121 ≤ j.val) :
 theorem RouteRow122Valid (j : Fin 265) (h : 122 ≤ j.val) :
     let route := (RouteRow122[j.val - 122]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 122, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 122 < 143 := by have := j.isLt; omega
+  have hj : j.val - 122 < 143 := @Nat.sub_lt_sub_right j.val 265 122 h j.isLt
   let k : Fin 143 := ⟨j.val - 122, hj⟩
-  have he : 122 + (j.val - 122) = j.val := by omega
+  have he : 122 + (j.val - 122) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow122OK k
   unfold RouteRow122Check at hk
   dsimp only [k] at hk
@@ -6450,9 +6450,9 @@ theorem RouteRow122Valid (j : Fin 265) (h : 122 ≤ j.val) :
 theorem RouteRow123Valid (j : Fin 265) (h : 123 ≤ j.val) :
     let route := (RouteRow123[j.val - 123]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 123, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 123 < 142 := by have := j.isLt; omega
+  have hj : j.val - 123 < 142 := @Nat.sub_lt_sub_right j.val 265 123 h j.isLt
   let k : Fin 142 := ⟨j.val - 123, hj⟩
-  have he : 123 + (j.val - 123) = j.val := by omega
+  have he : 123 + (j.val - 123) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow123OK k
   unfold RouteRow123Check at hk
   dsimp only [k] at hk
@@ -6462,9 +6462,9 @@ theorem RouteRow123Valid (j : Fin 265) (h : 123 ≤ j.val) :
 theorem RouteRow124Valid (j : Fin 265) (h : 124 ≤ j.val) :
     let route := (RouteRow124[j.val - 124]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 124, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 124 < 141 := by have := j.isLt; omega
+  have hj : j.val - 124 < 141 := @Nat.sub_lt_sub_right j.val 265 124 h j.isLt
   let k : Fin 141 := ⟨j.val - 124, hj⟩
-  have he : 124 + (j.val - 124) = j.val := by omega
+  have he : 124 + (j.val - 124) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow124OK k
   unfold RouteRow124Check at hk
   dsimp only [k] at hk
@@ -6474,9 +6474,9 @@ theorem RouteRow124Valid (j : Fin 265) (h : 124 ≤ j.val) :
 theorem RouteRow125Valid (j : Fin 265) (h : 125 ≤ j.val) :
     let route := (RouteRow125[j.val - 125]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 125, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 125 < 140 := by have := j.isLt; omega
+  have hj : j.val - 125 < 140 := @Nat.sub_lt_sub_right j.val 265 125 h j.isLt
   let k : Fin 140 := ⟨j.val - 125, hj⟩
-  have he : 125 + (j.val - 125) = j.val := by omega
+  have he : 125 + (j.val - 125) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow125OK k
   unfold RouteRow125Check at hk
   dsimp only [k] at hk
@@ -6486,9 +6486,9 @@ theorem RouteRow125Valid (j : Fin 265) (h : 125 ≤ j.val) :
 theorem RouteRow126Valid (j : Fin 265) (h : 126 ≤ j.val) :
     let route := (RouteRow126[j.val - 126]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 126, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 126 < 139 := by have := j.isLt; omega
+  have hj : j.val - 126 < 139 := @Nat.sub_lt_sub_right j.val 265 126 h j.isLt
   let k : Fin 139 := ⟨j.val - 126, hj⟩
-  have he : 126 + (j.val - 126) = j.val := by omega
+  have he : 126 + (j.val - 126) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow126OK k
   unfold RouteRow126Check at hk
   dsimp only [k] at hk
@@ -6498,9 +6498,9 @@ theorem RouteRow126Valid (j : Fin 265) (h : 126 ≤ j.val) :
 theorem RouteRow127Valid (j : Fin 265) (h : 127 ≤ j.val) :
     let route := (RouteRow127[j.val - 127]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 127, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 127 < 138 := by have := j.isLt; omega
+  have hj : j.val - 127 < 138 := @Nat.sub_lt_sub_right j.val 265 127 h j.isLt
   let k : Fin 138 := ⟨j.val - 127, hj⟩
-  have he : 127 + (j.val - 127) = j.val := by omega
+  have he : 127 + (j.val - 127) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow127OK k
   unfold RouteRow127Check at hk
   dsimp only [k] at hk
@@ -6510,9 +6510,9 @@ theorem RouteRow127Valid (j : Fin 265) (h : 127 ≤ j.val) :
 theorem RouteRow128Valid (j : Fin 265) (h : 128 ≤ j.val) :
     let route := (RouteRow128[j.val - 128]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 128, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 128 < 137 := by have := j.isLt; omega
+  have hj : j.val - 128 < 137 := @Nat.sub_lt_sub_right j.val 265 128 h j.isLt
   let k : Fin 137 := ⟨j.val - 128, hj⟩
-  have he : 128 + (j.val - 128) = j.val := by omega
+  have he : 128 + (j.val - 128) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow128OK k
   unfold RouteRow128Check at hk
   dsimp only [k] at hk
@@ -6522,9 +6522,9 @@ theorem RouteRow128Valid (j : Fin 265) (h : 128 ≤ j.val) :
 theorem RouteRow129Valid (j : Fin 265) (h : 129 ≤ j.val) :
     let route := (RouteRow129[j.val - 129]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 129, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 129 < 136 := by have := j.isLt; omega
+  have hj : j.val - 129 < 136 := @Nat.sub_lt_sub_right j.val 265 129 h j.isLt
   let k : Fin 136 := ⟨j.val - 129, hj⟩
-  have he : 129 + (j.val - 129) = j.val := by omega
+  have he : 129 + (j.val - 129) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow129OK k
   unfold RouteRow129Check at hk
   dsimp only [k] at hk
@@ -6534,9 +6534,9 @@ theorem RouteRow129Valid (j : Fin 265) (h : 129 ≤ j.val) :
 theorem RouteRow130Valid (j : Fin 265) (h : 130 ≤ j.val) :
     let route := (RouteRow130[j.val - 130]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 130, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 130 < 135 := by have := j.isLt; omega
+  have hj : j.val - 130 < 135 := @Nat.sub_lt_sub_right j.val 265 130 h j.isLt
   let k : Fin 135 := ⟨j.val - 130, hj⟩
-  have he : 130 + (j.val - 130) = j.val := by omega
+  have he : 130 + (j.val - 130) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow130OK k
   unfold RouteRow130Check at hk
   dsimp only [k] at hk
@@ -6546,9 +6546,9 @@ theorem RouteRow130Valid (j : Fin 265) (h : 130 ≤ j.val) :
 theorem RouteRow131Valid (j : Fin 265) (h : 131 ≤ j.val) :
     let route := (RouteRow131[j.val - 131]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 131, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 131 < 134 := by have := j.isLt; omega
+  have hj : j.val - 131 < 134 := @Nat.sub_lt_sub_right j.val 265 131 h j.isLt
   let k : Fin 134 := ⟨j.val - 131, hj⟩
-  have he : 131 + (j.val - 131) = j.val := by omega
+  have he : 131 + (j.val - 131) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow131OK k
   unfold RouteRow131Check at hk
   dsimp only [k] at hk
@@ -6558,9 +6558,9 @@ theorem RouteRow131Valid (j : Fin 265) (h : 131 ≤ j.val) :
 theorem RouteRow197Valid (j : Fin 265) (h : 197 ≤ j.val) :
     let route := (RouteRow197[j.val - 197]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 197, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 197 < 68 := by have := j.isLt; omega
+  have hj : j.val - 197 < 68 := @Nat.sub_lt_sub_right j.val 265 197 h j.isLt
   let k : Fin 68 := ⟨j.val - 197, hj⟩
-  have he : 197 + (j.val - 197) = j.val := by omega
+  have he : 197 + (j.val - 197) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow197OK k
   unfold RouteRow197Check at hk
   dsimp only [k] at hk
@@ -6570,9 +6570,9 @@ theorem RouteRow197Valid (j : Fin 265) (h : 197 ≤ j.val) :
 theorem RouteRow198Valid (j : Fin 265) (h : 198 ≤ j.val) :
     let route := (RouteRow198[j.val - 198]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 198, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 198 < 67 := by have := j.isLt; omega
+  have hj : j.val - 198 < 67 := @Nat.sub_lt_sub_right j.val 265 198 h j.isLt
   let k : Fin 67 := ⟨j.val - 198, hj⟩
-  have he : 198 + (j.val - 198) = j.val := by omega
+  have he : 198 + (j.val - 198) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow198OK k
   unfold RouteRow198Check at hk
   dsimp only [k] at hk
@@ -6582,9 +6582,9 @@ theorem RouteRow198Valid (j : Fin 265) (h : 198 ≤ j.val) :
 theorem RouteRow199Valid (j : Fin 265) (h : 199 ≤ j.val) :
     let route := (RouteRow199[j.val - 199]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 199, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 199 < 66 := by have := j.isLt; omega
+  have hj : j.val - 199 < 66 := @Nat.sub_lt_sub_right j.val 265 199 h j.isLt
   let k : Fin 66 := ⟨j.val - 199, hj⟩
-  have he : 199 + (j.val - 199) = j.val := by omega
+  have he : 199 + (j.val - 199) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow199OK k
   unfold RouteRow199Check at hk
   dsimp only [k] at hk
@@ -6594,9 +6594,9 @@ theorem RouteRow199Valid (j : Fin 265) (h : 199 ≤ j.val) :
 theorem RouteRow202Valid (j : Fin 265) (h : 202 ≤ j.val) :
     let route := (RouteRow202[j.val - 202]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 202, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 202 < 63 := by have := j.isLt; omega
+  have hj : j.val - 202 < 63 := @Nat.sub_lt_sub_right j.val 265 202 h j.isLt
   let k : Fin 63 := ⟨j.val - 202, hj⟩
-  have he : 202 + (j.val - 202) = j.val := by omega
+  have he : 202 + (j.val - 202) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow202OK k
   unfold RouteRow202Check at hk
   dsimp only [k] at hk
@@ -6606,9 +6606,9 @@ theorem RouteRow202Valid (j : Fin 265) (h : 202 ≤ j.val) :
 theorem RouteRow204Valid (j : Fin 265) (h : 204 ≤ j.val) :
     let route := (RouteRow204[j.val - 204]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 204, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 204 < 61 := by have := j.isLt; omega
+  have hj : j.val - 204 < 61 := @Nat.sub_lt_sub_right j.val 265 204 h j.isLt
   let k : Fin 61 := ⟨j.val - 204, hj⟩
-  have he : 204 + (j.val - 204) = j.val := by omega
+  have he : 204 + (j.val - 204) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow204OK k
   unfold RouteRow204Check at hk
   dsimp only [k] at hk
@@ -6618,9 +6618,9 @@ theorem RouteRow204Valid (j : Fin 265) (h : 204 ≤ j.val) :
 theorem RouteRow205Valid (j : Fin 265) (h : 205 ≤ j.val) :
     let route := (RouteRow205[j.val - 205]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 205, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 205 < 60 := by have := j.isLt; omega
+  have hj : j.val - 205 < 60 := @Nat.sub_lt_sub_right j.val 265 205 h j.isLt
   let k : Fin 60 := ⟨j.val - 205, hj⟩
-  have he : 205 + (j.val - 205) = j.val := by omega
+  have he : 205 + (j.val - 205) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow205OK k
   unfold RouteRow205Check at hk
   dsimp only [k] at hk
@@ -6630,9 +6630,9 @@ theorem RouteRow205Valid (j : Fin 265) (h : 205 ≤ j.val) :
 theorem RouteRow206Valid (j : Fin 265) (h : 206 ≤ j.val) :
     let route := (RouteRow206[j.val - 206]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 206, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 206 < 59 := by have := j.isLt; omega
+  have hj : j.val - 206 < 59 := @Nat.sub_lt_sub_right j.val 265 206 h j.isLt
   let k : Fin 59 := ⟨j.val - 206, hj⟩
-  have he : 206 + (j.val - 206) = j.val := by omega
+  have he : 206 + (j.val - 206) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow206OK k
   unfold RouteRow206Check at hk
   dsimp only [k] at hk
@@ -6642,9 +6642,9 @@ theorem RouteRow206Valid (j : Fin 265) (h : 206 ≤ j.val) :
 theorem RouteRow207Valid (j : Fin 265) (h : 207 ≤ j.val) :
     let route := (RouteRow207[j.val - 207]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 207, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 207 < 58 := by have := j.isLt; omega
+  have hj : j.val - 207 < 58 := @Nat.sub_lt_sub_right j.val 265 207 h j.isLt
   let k : Fin 58 := ⟨j.val - 207, hj⟩
-  have he : 207 + (j.val - 207) = j.val := by omega
+  have he : 207 + (j.val - 207) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow207OK k
   unfold RouteRow207Check at hk
   dsimp only [k] at hk
@@ -6654,9 +6654,9 @@ theorem RouteRow207Valid (j : Fin 265) (h : 207 ≤ j.val) :
 theorem RouteRow208Valid (j : Fin 265) (h : 208 ≤ j.val) :
     let route := (RouteRow208[j.val - 208]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 208, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 208 < 57 := by have := j.isLt; omega
+  have hj : j.val - 208 < 57 := @Nat.sub_lt_sub_right j.val 265 208 h j.isLt
   let k : Fin 57 := ⟨j.val - 208, hj⟩
-  have he : 208 + (j.val - 208) = j.val := by omega
+  have he : 208 + (j.val - 208) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow208OK k
   unfold RouteRow208Check at hk
   dsimp only [k] at hk
@@ -6666,9 +6666,9 @@ theorem RouteRow208Valid (j : Fin 265) (h : 208 ≤ j.val) :
 theorem RouteRow209Valid (j : Fin 265) (h : 209 ≤ j.val) :
     let route := (RouteRow209[j.val - 209]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 209, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 209 < 56 := by have := j.isLt; omega
+  have hj : j.val - 209 < 56 := @Nat.sub_lt_sub_right j.val 265 209 h j.isLt
   let k : Fin 56 := ⟨j.val - 209, hj⟩
-  have he : 209 + (j.val - 209) = j.val := by omega
+  have he : 209 + (j.val - 209) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow209OK k
   unfold RouteRow209Check at hk
   dsimp only [k] at hk
@@ -6678,9 +6678,9 @@ theorem RouteRow209Valid (j : Fin 265) (h : 209 ≤ j.val) :
 theorem RouteRow210Valid (j : Fin 265) (h : 210 ≤ j.val) :
     let route := (RouteRow210[j.val - 210]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 210, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 210 < 55 := by have := j.isLt; omega
+  have hj : j.val - 210 < 55 := @Nat.sub_lt_sub_right j.val 265 210 h j.isLt
   let k : Fin 55 := ⟨j.val - 210, hj⟩
-  have he : 210 + (j.val - 210) = j.val := by omega
+  have he : 210 + (j.val - 210) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow210OK k
   unfold RouteRow210Check at hk
   dsimp only [k] at hk
@@ -6690,9 +6690,9 @@ theorem RouteRow210Valid (j : Fin 265) (h : 210 ≤ j.val) :
 theorem RouteRow211Valid (j : Fin 265) (h : 211 ≤ j.val) :
     let route := (RouteRow211[j.val - 211]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 211, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 211 < 54 := by have := j.isLt; omega
+  have hj : j.val - 211 < 54 := @Nat.sub_lt_sub_right j.val 265 211 h j.isLt
   let k : Fin 54 := ⟨j.val - 211, hj⟩
-  have he : 211 + (j.val - 211) = j.val := by omega
+  have he : 211 + (j.val - 211) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow211OK k
   unfold RouteRow211Check at hk
   dsimp only [k] at hk
@@ -6702,9 +6702,9 @@ theorem RouteRow211Valid (j : Fin 265) (h : 211 ≤ j.val) :
 theorem RouteRow220Valid (j : Fin 265) (h : 220 ≤ j.val) :
     let route := (RouteRow220[j.val - 220]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 220, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 220 < 45 := by have := j.isLt; omega
+  have hj : j.val - 220 < 45 := @Nat.sub_lt_sub_right j.val 265 220 h j.isLt
   let k : Fin 45 := ⟨j.val - 220, hj⟩
-  have he : 220 + (j.val - 220) = j.val := by omega
+  have he : 220 + (j.val - 220) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow220OK k
   unfold RouteRow220Check at hk
   dsimp only [k] at hk
@@ -6714,9 +6714,9 @@ theorem RouteRow220Valid (j : Fin 265) (h : 220 ≤ j.val) :
 theorem RouteRow221Valid (j : Fin 265) (h : 221 ≤ j.val) :
     let route := (RouteRow221[j.val - 221]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 221, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 221 < 44 := by have := j.isLt; omega
+  have hj : j.val - 221 < 44 := @Nat.sub_lt_sub_right j.val 265 221 h j.isLt
   let k : Fin 44 := ⟨j.val - 221, hj⟩
-  have he : 221 + (j.val - 221) = j.val := by omega
+  have he : 221 + (j.val - 221) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow221OK k
   unfold RouteRow221Check at hk
   dsimp only [k] at hk
@@ -6726,9 +6726,9 @@ theorem RouteRow221Valid (j : Fin 265) (h : 221 ≤ j.val) :
 theorem RouteRow222Valid (j : Fin 265) (h : 222 ≤ j.val) :
     let route := (RouteRow222[j.val - 222]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 222, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 222 < 43 := by have := j.isLt; omega
+  have hj : j.val - 222 < 43 := @Nat.sub_lt_sub_right j.val 265 222 h j.isLt
   let k : Fin 43 := ⟨j.val - 222, hj⟩
-  have he : 222 + (j.val - 222) = j.val := by omega
+  have he : 222 + (j.val - 222) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow222OK k
   unfold RouteRow222Check at hk
   dsimp only [k] at hk
@@ -6738,9 +6738,9 @@ theorem RouteRow222Valid (j : Fin 265) (h : 222 ≤ j.val) :
 theorem RouteRow223Valid (j : Fin 265) (h : 223 ≤ j.val) :
     let route := (RouteRow223[j.val - 223]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 223, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 223 < 42 := by have := j.isLt; omega
+  have hj : j.val - 223 < 42 := @Nat.sub_lt_sub_right j.val 265 223 h j.isLt
   let k : Fin 42 := ⟨j.val - 223, hj⟩
-  have he : 223 + (j.val - 223) = j.val := by omega
+  have he : 223 + (j.val - 223) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow223OK k
   unfold RouteRow223Check at hk
   dsimp only [k] at hk
@@ -6750,9 +6750,9 @@ theorem RouteRow223Valid (j : Fin 265) (h : 223 ≤ j.val) :
 theorem RouteRow227Valid (j : Fin 265) (h : 227 ≤ j.val) :
     let route := (RouteRow227[j.val - 227]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 227, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 227 < 38 := by have := j.isLt; omega
+  have hj : j.val - 227 < 38 := @Nat.sub_lt_sub_right j.val 265 227 h j.isLt
   let k : Fin 38 := ⟨j.val - 227, hj⟩
-  have he : 227 + (j.val - 227) = j.val := by omega
+  have he : 227 + (j.val - 227) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow227OK k
   unfold RouteRow227Check at hk
   dsimp only [k] at hk
@@ -6762,9 +6762,9 @@ theorem RouteRow227Valid (j : Fin 265) (h : 227 ≤ j.val) :
 theorem RouteRow229Valid (j : Fin 265) (h : 229 ≤ j.val) :
     let route := (RouteRow229[j.val - 229]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 229, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 229 < 36 := by have := j.isLt; omega
+  have hj : j.val - 229 < 36 := @Nat.sub_lt_sub_right j.val 265 229 h j.isLt
   let k : Fin 36 := ⟨j.val - 229, hj⟩
-  have he : 229 + (j.val - 229) = j.val := by omega
+  have he : 229 + (j.val - 229) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow229OK k
   unfold RouteRow229Check at hk
   dsimp only [k] at hk
@@ -6774,9 +6774,9 @@ theorem RouteRow229Valid (j : Fin 265) (h : 229 ≤ j.val) :
 theorem RouteRow230Valid (j : Fin 265) (h : 230 ≤ j.val) :
     let route := (RouteRow230[j.val - 230]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 230, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 230 < 35 := by have := j.isLt; omega
+  have hj : j.val - 230 < 35 := @Nat.sub_lt_sub_right j.val 265 230 h j.isLt
   let k : Fin 35 := ⟨j.val - 230, hj⟩
-  have he : 230 + (j.val - 230) = j.val := by omega
+  have he : 230 + (j.val - 230) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow230OK k
   unfold RouteRow230Check at hk
   dsimp only [k] at hk
@@ -6786,9 +6786,9 @@ theorem RouteRow230Valid (j : Fin 265) (h : 230 ≤ j.val) :
 theorem RouteRow231Valid (j : Fin 265) (h : 231 ≤ j.val) :
     let route := (RouteRow231[j.val - 231]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 231, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 231 < 34 := by have := j.isLt; omega
+  have hj : j.val - 231 < 34 := @Nat.sub_lt_sub_right j.val 265 231 h j.isLt
   let k : Fin 34 := ⟨j.val - 231, hj⟩
-  have he : 231 + (j.val - 231) = j.val := by omega
+  have he : 231 + (j.val - 231) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow231OK k
   unfold RouteRow231Check at hk
   dsimp only [k] at hk
@@ -6798,9 +6798,9 @@ theorem RouteRow231Valid (j : Fin 265) (h : 231 ≤ j.val) :
 theorem RouteRow234Valid (j : Fin 265) (h : 234 ≤ j.val) :
     let route := (RouteRow234[j.val - 234]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 234, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 234 < 31 := by have := j.isLt; omega
+  have hj : j.val - 234 < 31 := @Nat.sub_lt_sub_right j.val 265 234 h j.isLt
   let k : Fin 31 := ⟨j.val - 234, hj⟩
-  have he : 234 + (j.val - 234) = j.val := by omega
+  have he : 234 + (j.val - 234) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow234OK k
   unfold RouteRow234Check at hk
   dsimp only [k] at hk
@@ -6810,9 +6810,9 @@ theorem RouteRow234Valid (j : Fin 265) (h : 234 ≤ j.val) :
 theorem RouteRow235Valid (j : Fin 265) (h : 235 ≤ j.val) :
     let route := (RouteRow235[j.val - 235]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 235, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 235 < 30 := by have := j.isLt; omega
+  have hj : j.val - 235 < 30 := @Nat.sub_lt_sub_right j.val 265 235 h j.isLt
   let k : Fin 30 := ⟨j.val - 235, hj⟩
-  have he : 235 + (j.val - 235) = j.val := by omega
+  have he : 235 + (j.val - 235) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow235OK k
   unfold RouteRow235Check at hk
   dsimp only [k] at hk
@@ -6822,9 +6822,9 @@ theorem RouteRow235Valid (j : Fin 265) (h : 235 ≤ j.val) :
 theorem RouteRow237Valid (j : Fin 265) (h : 237 ≤ j.val) :
     let route := (RouteRow237[j.val - 237]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 237, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 237 < 28 := by have := j.isLt; omega
+  have hj : j.val - 237 < 28 := @Nat.sub_lt_sub_right j.val 265 237 h j.isLt
   let k : Fin 28 := ⟨j.val - 237, hj⟩
-  have he : 237 + (j.val - 237) = j.val := by omega
+  have he : 237 + (j.val - 237) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow237OK k
   unfold RouteRow237Check at hk
   dsimp only [k] at hk
@@ -6834,9 +6834,9 @@ theorem RouteRow237Valid (j : Fin 265) (h : 237 ≤ j.val) :
 theorem RouteRow238Valid (j : Fin 265) (h : 238 ≤ j.val) :
     let route := (RouteRow238[j.val - 238]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 238, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 238 < 27 := by have := j.isLt; omega
+  have hj : j.val - 238 < 27 := @Nat.sub_lt_sub_right j.val 265 238 h j.isLt
   let k : Fin 27 := ⟨j.val - 238, hj⟩
-  have he : 238 + (j.val - 238) = j.val := by omega
+  have he : 238 + (j.val - 238) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow238OK k
   unfold RouteRow238Check at hk
   dsimp only [k] at hk
@@ -6846,9 +6846,9 @@ theorem RouteRow238Valid (j : Fin 265) (h : 238 ≤ j.val) :
 theorem RouteRow239Valid (j : Fin 265) (h : 239 ≤ j.val) :
     let route := (RouteRow239[j.val - 239]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 239, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 239 < 26 := by have := j.isLt; omega
+  have hj : j.val - 239 < 26 := @Nat.sub_lt_sub_right j.val 265 239 h j.isLt
   let k : Fin 26 := ⟨j.val - 239, hj⟩
-  have he : 239 + (j.val - 239) = j.val := by omega
+  have he : 239 + (j.val - 239) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow239OK k
   unfold RouteRow239Check at hk
   dsimp only [k] at hk
@@ -6858,9 +6858,9 @@ theorem RouteRow239Valid (j : Fin 265) (h : 239 ≤ j.val) :
 theorem RouteRow240Valid (j : Fin 265) (h : 240 ≤ j.val) :
     let route := (RouteRow240[j.val - 240]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 240, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 240 < 25 := by have := j.isLt; omega
+  have hj : j.val - 240 < 25 := @Nat.sub_lt_sub_right j.val 265 240 h j.isLt
   let k : Fin 25 := ⟨j.val - 240, hj⟩
-  have he : 240 + (j.val - 240) = j.val := by omega
+  have he : 240 + (j.val - 240) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow240OK k
   unfold RouteRow240Check at hk
   dsimp only [k] at hk
@@ -6870,9 +6870,9 @@ theorem RouteRow240Valid (j : Fin 265) (h : 240 ≤ j.val) :
 theorem RouteRow241Valid (j : Fin 265) (h : 241 ≤ j.val) :
     let route := (RouteRow241[j.val - 241]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 241, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 241 < 24 := by have := j.isLt; omega
+  have hj : j.val - 241 < 24 := @Nat.sub_lt_sub_right j.val 265 241 h j.isLt
   let k : Fin 24 := ⟨j.val - 241, hj⟩
-  have he : 241 + (j.val - 241) = j.val := by omega
+  have he : 241 + (j.val - 241) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow241OK k
   unfold RouteRow241Check at hk
   dsimp only [k] at hk
@@ -6882,9 +6882,9 @@ theorem RouteRow241Valid (j : Fin 265) (h : 241 ≤ j.val) :
 theorem RouteRow242Valid (j : Fin 265) (h : 242 ≤ j.val) :
     let route := (RouteRow242[j.val - 242]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 242, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 242 < 23 := by have := j.isLt; omega
+  have hj : j.val - 242 < 23 := @Nat.sub_lt_sub_right j.val 265 242 h j.isLt
   let k : Fin 23 := ⟨j.val - 242, hj⟩
-  have he : 242 + (j.val - 242) = j.val := by omega
+  have he : 242 + (j.val - 242) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow242OK k
   unfold RouteRow242Check at hk
   dsimp only [k] at hk
@@ -6894,9 +6894,9 @@ theorem RouteRow242Valid (j : Fin 265) (h : 242 ≤ j.val) :
 theorem RouteRow243Valid (j : Fin 265) (h : 243 ≤ j.val) :
     let route := (RouteRow243[j.val - 243]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 243, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 243 < 22 := by have := j.isLt; omega
+  have hj : j.val - 243 < 22 := @Nat.sub_lt_sub_right j.val 265 243 h j.isLt
   let k : Fin 22 := ⟨j.val - 243, hj⟩
-  have he : 243 + (j.val - 243) = j.val := by omega
+  have he : 243 + (j.val - 243) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow243OK k
   unfold RouteRow243Check at hk
   dsimp only [k] at hk
@@ -6906,9 +6906,9 @@ theorem RouteRow243Valid (j : Fin 265) (h : 243 ≤ j.val) :
 theorem RouteRow244Valid (j : Fin 265) (h : 244 ≤ j.val) :
     let route := (RouteRow244[j.val - 244]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 244, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 244 < 21 := by have := j.isLt; omega
+  have hj : j.val - 244 < 21 := @Nat.sub_lt_sub_right j.val 265 244 h j.isLt
   let k : Fin 21 := ⟨j.val - 244, hj⟩
-  have he : 244 + (j.val - 244) = j.val := by omega
+  have he : 244 + (j.val - 244) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow244OK k
   unfold RouteRow244Check at hk
   dsimp only [k] at hk
@@ -6918,9 +6918,9 @@ theorem RouteRow244Valid (j : Fin 265) (h : 244 ≤ j.val) :
 theorem RouteRow245Valid (j : Fin 265) (h : 245 ≤ j.val) :
     let route := (RouteRow245[j.val - 245]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 245, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 245 < 20 := by have := j.isLt; omega
+  have hj : j.val - 245 < 20 := @Nat.sub_lt_sub_right j.val 265 245 h j.isLt
   let k : Fin 20 := ⟨j.val - 245, hj⟩
-  have he : 245 + (j.val - 245) = j.val := by omega
+  have he : 245 + (j.val - 245) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow245OK k
   unfold RouteRow245Check at hk
   dsimp only [k] at hk
@@ -6930,9 +6930,9 @@ theorem RouteRow245Valid (j : Fin 265) (h : 245 ≤ j.val) :
 theorem RouteRow255Valid (j : Fin 265) (h : 255 ≤ j.val) :
     let route := (RouteRow255[j.val - 255]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 255, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 255 < 10 := by have := j.isLt; omega
+  have hj : j.val - 255 < 10 := @Nat.sub_lt_sub_right j.val 265 255 h j.isLt
   let k : Fin 10 := ⟨j.val - 255, hj⟩
-  have he : 255 + (j.val - 255) = j.val := by omega
+  have he : 255 + (j.val - 255) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow255OK k
   unfold RouteRow255Check at hk
   dsimp only [k] at hk
@@ -6942,9 +6942,9 @@ theorem RouteRow255Valid (j : Fin 265) (h : 255 ≤ j.val) :
 theorem RouteRow256Valid (j : Fin 265) (h : 256 ≤ j.val) :
     let route := (RouteRow256[j.val - 256]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 256, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 256 < 9 := by have := j.isLt; omega
+  have hj : j.val - 256 < 9 := @Nat.sub_lt_sub_right j.val 265 256 h j.isLt
   let k : Fin 9 := ⟨j.val - 256, hj⟩
-  have he : 256 + (j.val - 256) = j.val := by omega
+  have he : 256 + (j.val - 256) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow256OK k
   unfold RouteRow256Check at hk
   dsimp only [k] at hk
@@ -6954,9 +6954,9 @@ theorem RouteRow256Valid (j : Fin 265) (h : 256 ≤ j.val) :
 theorem RouteRow257Valid (j : Fin 265) (h : 257 ≤ j.val) :
     let route := (RouteRow257[j.val - 257]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 257, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 257 < 8 := by have := j.isLt; omega
+  have hj : j.val - 257 < 8 := @Nat.sub_lt_sub_right j.val 265 257 h j.isLt
   let k : Fin 8 := ⟨j.val - 257, hj⟩
-  have he : 257 + (j.val - 257) = j.val := by omega
+  have he : 257 + (j.val - 257) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow257OK k
   unfold RouteRow257Check at hk
   dsimp only [k] at hk
@@ -6966,9 +6966,9 @@ theorem RouteRow257Valid (j : Fin 265) (h : 257 ≤ j.val) :
 theorem RouteRow258Valid (j : Fin 265) (h : 258 ≤ j.val) :
     let route := (RouteRow258[j.val - 258]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 258, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 258 < 7 := by have := j.isLt; omega
+  have hj : j.val - 258 < 7 := @Nat.sub_lt_sub_right j.val 265 258 h j.isLt
   let k : Fin 7 := ⟨j.val - 258, hj⟩
-  have he : 258 + (j.val - 258) = j.val := by omega
+  have he : 258 + (j.val - 258) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow258OK k
   unfold RouteRow258Check at hk
   dsimp only [k] at hk
@@ -6978,9 +6978,9 @@ theorem RouteRow258Valid (j : Fin 265) (h : 258 ≤ j.val) :
 theorem RouteRow262Valid (j : Fin 265) (h : 262 ≤ j.val) :
     let route := (RouteRow262[j.val - 262]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 262, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 262 < 3 := by have := j.isLt; omega
+  have hj : j.val - 262 < 3 := @Nat.sub_lt_sub_right j.val 265 262 h j.isLt
   let k : Fin 3 := ⟨j.val - 262, hj⟩
-  have he : 262 + (j.val - 262) = j.val := by omega
+  have he : 262 + (j.val - 262) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow262OK k
   unfold RouteRow262Check at hk
   dsimp only [k] at hk
@@ -6990,9 +6990,9 @@ theorem RouteRow262Valid (j : Fin 265) (h : 262 ≤ j.val) :
 theorem RouteRow263Valid (j : Fin 265) (h : 263 ≤ j.val) :
     let route := (RouteRow263[j.val - 263]?).getD default
     gluingEither (present := flagsPresent) (blockIndex 263, j) (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
-  have hj : j.val - 263 < 2 := by have := j.isLt; omega
+  have hj : j.val - 263 < 2 := @Nat.sub_lt_sub_right j.val 265 263 h j.isLt
   let k : Fin 2 := ⟨j.val - 263, hj⟩
-  have he : 263 + (j.val - 263) = j.val := by omega
+  have he : 263 + (j.val - 263) = j.val := Nat.add_sub_of_le h
   have hk := RouteRow263OK k
   unfold RouteRow263Check at hk
   dsimp only [k] at hk
