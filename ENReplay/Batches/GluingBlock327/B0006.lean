@@ -1,4 +1,5 @@
 module
+public import ENReplay.FastGluing
 public import ENReplay.GluingTables.Block327
 meta import ENReplay.RowLiteral
 public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
@@ -60,27 +61,13 @@ def Row072From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row072From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row072From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 72) (Row072From000Column j)
-      (stored _) (stored _) (Row072From000Shapes[j.val]?.getD shape0)
-      (Row072From000Witnesses[j.val]?.getD []) (Row072From000[j.val]?.getD ([], [])).1
-
-abbrev Row072From000Claim (j : Fin 116) : Prop := Row072From000Test j = true
-
-theorem Row072From000Tail : ∀ j : Fin 44, Row072From000Claim (indexAfter (n := 116) 72 j) := by
-  exact RowCheck326337.sound (fun j : Fin 44 => Row072From000Test (indexAfter (n := 116) 72 j)) (by checked_rfl)
-
-theorem Row072From000Check : ∀ j : Fin 116, 72 ≤ j.val + 0 → Row072From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 72) Row072From000Tail j hupper
-
-
 theorem Row072From000OK (j : Fin 116) (hupper : 72 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 72).val] = some F ∧
       decodeFlag root block.flags[(Row072From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row072From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 72) (Row072From000Column j) (stored _) (stored _) (Row072From000Shapes[j.val]?.getD shape0) _ _ (Row072From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 72) Row072From000Column rootTree
+    72 0 Row072From000Shapes Row072From000Witnesses Row072From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -95,27 +82,13 @@ def Row073From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row073From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row073From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 73) (Row073From000Column j)
-      (stored _) (stored _) (Row073From000Shapes[j.val]?.getD shape0)
-      (Row073From000Witnesses[j.val]?.getD []) (Row073From000[j.val]?.getD ([], [])).1
-
-abbrev Row073From000Claim (j : Fin 116) : Prop := Row073From000Test j = true
-
-theorem Row073From000Tail : ∀ j : Fin 43, Row073From000Claim (indexAfter (n := 116) 73 j) := by
-  exact RowCheck326337.sound (fun j : Fin 43 => Row073From000Test (indexAfter (n := 116) 73 j)) (by checked_rfl)
-
-theorem Row073From000Check : ∀ j : Fin 116, 73 ≤ j.val + 0 → Row073From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 73) Row073From000Tail j hupper
-
-
 theorem Row073From000OK (j : Fin 116) (hupper : 73 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 73).val] = some F ∧
       decodeFlag root block.flags[(Row073From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row073From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 73) (Row073From000Column j) (stored _) (stored _) (Row073From000Shapes[j.val]?.getD shape0) _ _ (Row073From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 73) Row073From000Column rootTree
+    73 0 Row073From000Shapes Row073From000Witnesses Row073From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows072From000
 end
@@ -138,27 +111,13 @@ def Row074From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row074From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row074From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 74) (Row074From000Column j)
-      (stored _) (stored _) (Row074From000Shapes[j.val]?.getD shape0)
-      (Row074From000Witnesses[j.val]?.getD []) (Row074From000[j.val]?.getD ([], [])).1
-
-abbrev Row074From000Claim (j : Fin 116) : Prop := Row074From000Test j = true
-
-theorem Row074From000Tail : ∀ j : Fin 42, Row074From000Claim (indexAfter (n := 116) 74 j) := by
-  exact RowCheck326337.sound (fun j : Fin 42 => Row074From000Test (indexAfter (n := 116) 74 j)) (by checked_rfl)
-
-theorem Row074From000Check : ∀ j : Fin 116, 74 ≤ j.val + 0 → Row074From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 74) Row074From000Tail j hupper
-
-
 theorem Row074From000OK (j : Fin 116) (hupper : 74 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 74).val] = some F ∧
       decodeFlag root block.flags[(Row074From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row074From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 74) (Row074From000Column j) (stored _) (stored _) (Row074From000Shapes[j.val]?.getD shape0) _ _ (Row074From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 74) Row074From000Column rootTree
+    74 0 Row074From000Shapes Row074From000Witnesses Row074From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -173,27 +132,13 @@ def Row075From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row075From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row075From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 75) (Row075From000Column j)
-      (stored _) (stored _) (Row075From000Shapes[j.val]?.getD shape0)
-      (Row075From000Witnesses[j.val]?.getD []) (Row075From000[j.val]?.getD ([], [])).1
-
-abbrev Row075From000Claim (j : Fin 116) : Prop := Row075From000Test j = true
-
-theorem Row075From000Tail : ∀ j : Fin 41, Row075From000Claim (indexAfter (n := 116) 75 j) := by
-  exact RowCheck326337.sound (fun j : Fin 41 => Row075From000Test (indexAfter (n := 116) 75 j)) (by checked_rfl)
-
-theorem Row075From000Check : ∀ j : Fin 116, 75 ≤ j.val + 0 → Row075From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 75) Row075From000Tail j hupper
-
-
 theorem Row075From000OK (j : Fin 116) (hupper : 75 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 75).val] = some F ∧
       decodeFlag root block.flags[(Row075From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row075From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 75) (Row075From000Column j) (stored _) (stored _) (Row075From000Shapes[j.val]?.getD shape0) _ _ (Row075From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 75) Row075From000Column rootTree
+    75 0 Row075From000Shapes Row075From000Witnesses Row075From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows072From000
 end
@@ -216,27 +161,13 @@ def Row076From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row076From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row076From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 76) (Row076From000Column j)
-      (stored _) (stored _) (Row076From000Shapes[j.val]?.getD shape0)
-      (Row076From000Witnesses[j.val]?.getD []) (Row076From000[j.val]?.getD ([], [])).1
-
-abbrev Row076From000Claim (j : Fin 116) : Prop := Row076From000Test j = true
-
-theorem Row076From000Tail : ∀ j : Fin 40, Row076From000Claim (indexAfter (n := 116) 76 j) := by
-  exact RowCheck326337.sound (fun j : Fin 40 => Row076From000Test (indexAfter (n := 116) 76 j)) (by checked_rfl)
-
-theorem Row076From000Check : ∀ j : Fin 116, 76 ≤ j.val + 0 → Row076From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 76) Row076From000Tail j hupper
-
-
 theorem Row076From000OK (j : Fin 116) (hupper : 76 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 76).val] = some F ∧
       decodeFlag root block.flags[(Row076From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row076From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 76) (Row076From000Column j) (stored _) (stored _) (Row076From000Shapes[j.val]?.getD shape0) _ _ (Row076From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 76) Row076From000Column rootTree
+    76 0 Row076From000Shapes Row076From000Witnesses Row076From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -251,27 +182,13 @@ def Row077From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row077From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row077From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 77) (Row077From000Column j)
-      (stored _) (stored _) (Row077From000Shapes[j.val]?.getD shape0)
-      (Row077From000Witnesses[j.val]?.getD []) (Row077From000[j.val]?.getD ([], [])).1
-
-abbrev Row077From000Claim (j : Fin 116) : Prop := Row077From000Test j = true
-
-theorem Row077From000Tail : ∀ j : Fin 39, Row077From000Claim (indexAfter (n := 116) 77 j) := by
-  exact RowCheck326337.sound (fun j : Fin 39 => Row077From000Test (indexAfter (n := 116) 77 j)) (by checked_rfl)
-
-theorem Row077From000Check : ∀ j : Fin 116, 77 ≤ j.val + 0 → Row077From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 77) Row077From000Tail j hupper
-
-
 theorem Row077From000OK (j : Fin 116) (hupper : 77 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 77).val] = some F ∧
       decodeFlag root block.flags[(Row077From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row077From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 77) (Row077From000Column j) (stored _) (stored _) (Row077From000Shapes[j.val]?.getD shape0) _ _ (Row077From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 77) Row077From000Column rootTree
+    77 0 Row077From000Shapes Row077From000Witnesses Row077From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows072From000
 end
@@ -294,27 +211,13 @@ def Row078From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row078From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row078From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 78) (Row078From000Column j)
-      (stored _) (stored _) (Row078From000Shapes[j.val]?.getD shape0)
-      (Row078From000Witnesses[j.val]?.getD []) (Row078From000[j.val]?.getD ([], [])).1
-
-abbrev Row078From000Claim (j : Fin 116) : Prop := Row078From000Test j = true
-
-theorem Row078From000Tail : ∀ j : Fin 38, Row078From000Claim (indexAfter (n := 116) 78 j) := by
-  exact RowCheck326337.sound (fun j : Fin 38 => Row078From000Test (indexAfter (n := 116) 78 j)) (by checked_rfl)
-
-theorem Row078From000Check : ∀ j : Fin 116, 78 ≤ j.val + 0 → Row078From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 78) Row078From000Tail j hupper
-
-
 theorem Row078From000OK (j : Fin 116) (hupper : 78 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 78).val] = some F ∧
       decodeFlag root block.flags[(Row078From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row078From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 78) (Row078From000Column j) (stored _) (stored _) (Row078From000Shapes[j.val]?.getD shape0) _ _ (Row078From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 78) Row078From000Column rootTree
+    78 0 Row078From000Shapes Row078From000Witnesses Row078From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -329,27 +232,13 @@ def Row079From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row079From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row079From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 79) (Row079From000Column j)
-      (stored _) (stored _) (Row079From000Shapes[j.val]?.getD shape0)
-      (Row079From000Witnesses[j.val]?.getD []) (Row079From000[j.val]?.getD ([], [])).1
-
-abbrev Row079From000Claim (j : Fin 116) : Prop := Row079From000Test j = true
-
-theorem Row079From000Tail : ∀ j : Fin 37, Row079From000Claim (indexAfter (n := 116) 79 j) := by
-  exact RowCheck326337.sound (fun j : Fin 37 => Row079From000Test (indexAfter (n := 116) 79 j)) (by checked_rfl)
-
-theorem Row079From000Check : ∀ j : Fin 116, 79 ≤ j.val + 0 → Row079From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 79) Row079From000Tail j hupper
-
-
 theorem Row079From000OK (j : Fin 116) (hupper : 79 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 79).val] = some F ∧
       decodeFlag root block.flags[(Row079From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row079From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 79) (Row079From000Column j) (stored _) (stored _) (Row079From000Shapes[j.val]?.getD shape0) _ _ (Row079From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 79) Row079From000Column rootTree
+    79 0 Row079From000Shapes Row079From000Witnesses Row079From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows072From000
 end
@@ -372,27 +261,13 @@ def Row080From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row080From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row080From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 80) (Row080From000Column j)
-      (stored _) (stored _) (Row080From000Shapes[j.val]?.getD shape0)
-      (Row080From000Witnesses[j.val]?.getD []) (Row080From000[j.val]?.getD ([], [])).1
-
-abbrev Row080From000Claim (j : Fin 116) : Prop := Row080From000Test j = true
-
-theorem Row080From000Tail : ∀ j : Fin 36, Row080From000Claim (indexAfter (n := 116) 80 j) := by
-  exact RowCheck326337.sound (fun j : Fin 36 => Row080From000Test (indexAfter (n := 116) 80 j)) (by checked_rfl)
-
-theorem Row080From000Check : ∀ j : Fin 116, 80 ≤ j.val + 0 → Row080From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 80) Row080From000Tail j hupper
-
-
 theorem Row080From000OK (j : Fin 116) (hupper : 80 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 80).val] = some F ∧
       decodeFlag root block.flags[(Row080From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row080From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 80) (Row080From000Column j) (stored _) (stored _) (Row080From000Shapes[j.val]?.getD shape0) _ _ (Row080From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 80) Row080From000Column rootTree
+    80 0 Row080From000Shapes Row080From000Witnesses Row080From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -407,27 +282,13 @@ def Row081From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row081From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row081From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 81) (Row081From000Column j)
-      (stored _) (stored _) (Row081From000Shapes[j.val]?.getD shape0)
-      (Row081From000Witnesses[j.val]?.getD []) (Row081From000[j.val]?.getD ([], [])).1
-
-abbrev Row081From000Claim (j : Fin 116) : Prop := Row081From000Test j = true
-
-theorem Row081From000Tail : ∀ j : Fin 35, Row081From000Claim (indexAfter (n := 116) 81 j) := by
-  exact RowCheck326337.sound (fun j : Fin 35 => Row081From000Test (indexAfter (n := 116) 81 j)) (by checked_rfl)
-
-theorem Row081From000Check : ∀ j : Fin 116, 81 ≤ j.val + 0 → Row081From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 81) Row081From000Tail j hupper
-
-
 theorem Row081From000OK (j : Fin 116) (hupper : 81 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 81).val] = some F ∧
       decodeFlag root block.flags[(Row081From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row081From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 81) (Row081From000Column j) (stored _) (stored _) (Row081From000Shapes[j.val]?.getD shape0) _ _ (Row081From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 81) Row081From000Column rootTree
+    81 0 Row081From000Shapes Row081From000Witnesses Row081From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows080From000
 end
@@ -450,27 +311,13 @@ def Row082From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row082From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row082From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 82) (Row082From000Column j)
-      (stored _) (stored _) (Row082From000Shapes[j.val]?.getD shape0)
-      (Row082From000Witnesses[j.val]?.getD []) (Row082From000[j.val]?.getD ([], [])).1
-
-abbrev Row082From000Claim (j : Fin 116) : Prop := Row082From000Test j = true
-
-theorem Row082From000Tail : ∀ j : Fin 34, Row082From000Claim (indexAfter (n := 116) 82 j) := by
-  exact RowCheck326337.sound (fun j : Fin 34 => Row082From000Test (indexAfter (n := 116) 82 j)) (by checked_rfl)
-
-theorem Row082From000Check : ∀ j : Fin 116, 82 ≤ j.val + 0 → Row082From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 82) Row082From000Tail j hupper
-
-
 theorem Row082From000OK (j : Fin 116) (hupper : 82 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 82).val] = some F ∧
       decodeFlag root block.flags[(Row082From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row082From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 82) (Row082From000Column j) (stored _) (stored _) (Row082From000Shapes[j.val]?.getD shape0) _ _ (Row082From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 82) Row082From000Column rootTree
+    82 0 Row082From000Shapes Row082From000Witnesses Row082From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -485,27 +332,13 @@ def Row083From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row083From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row083From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 83) (Row083From000Column j)
-      (stored _) (stored _) (Row083From000Shapes[j.val]?.getD shape0)
-      (Row083From000Witnesses[j.val]?.getD []) (Row083From000[j.val]?.getD ([], [])).1
-
-abbrev Row083From000Claim (j : Fin 116) : Prop := Row083From000Test j = true
-
-theorem Row083From000Tail : ∀ j : Fin 33, Row083From000Claim (indexAfter (n := 116) 83 j) := by
-  exact RowCheck326337.sound (fun j : Fin 33 => Row083From000Test (indexAfter (n := 116) 83 j)) (by checked_rfl)
-
-theorem Row083From000Check : ∀ j : Fin 116, 83 ≤ j.val + 0 → Row083From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 83) Row083From000Tail j hupper
-
-
 theorem Row083From000OK (j : Fin 116) (hupper : 83 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 83).val] = some F ∧
       decodeFlag root block.flags[(Row083From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row083From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 83) (Row083From000Column j) (stored _) (stored _) (Row083From000Shapes[j.val]?.getD shape0) _ _ (Row083From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 83) Row083From000Column rootTree
+    83 0 Row083From000Shapes Row083From000Witnesses Row083From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows080From000
 end
@@ -534,27 +367,13 @@ def Row084From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row084From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row084From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 84) (Row084From000Column j)
-      (stored _) (stored _) (Row084From000Shapes[j.val]?.getD shape0)
-      (Row084From000Witnesses[j.val]?.getD []) (Row084From000[j.val]?.getD ([], [])).1
-
-abbrev Row084From000Claim (j : Fin 116) : Prop := Row084From000Test j = true
-
-theorem Row084From000Tail : ∀ j : Fin 32, Row084From000Claim (indexAfter (n := 116) 84 j) := by
-  exact RowCheck326337.sound (fun j : Fin 32 => Row084From000Test (indexAfter (n := 116) 84 j)) (by checked_rfl)
-
-theorem Row084From000Check : ∀ j : Fin 116, 84 ≤ j.val + 0 → Row084From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 84) Row084From000Tail j hupper
-
-
 theorem Row084From000OK (j : Fin 116) (hupper : 84 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 84).val] = some F ∧
       decodeFlag root block.flags[(Row084From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row084From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 84) (Row084From000Column j) (stored _) (stored _) (Row084From000Shapes[j.val]?.getD shape0) _ _ (Row084From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 84) Row084From000Column rootTree
+    84 0 Row084From000Shapes Row084From000Witnesses Row084From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -569,27 +388,13 @@ def Row085From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row085From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row085From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 85) (Row085From000Column j)
-      (stored _) (stored _) (Row085From000Shapes[j.val]?.getD shape0)
-      (Row085From000Witnesses[j.val]?.getD []) (Row085From000[j.val]?.getD ([], [])).1
-
-abbrev Row085From000Claim (j : Fin 116) : Prop := Row085From000Test j = true
-
-theorem Row085From000Tail : ∀ j : Fin 31, Row085From000Claim (indexAfter (n := 116) 85 j) := by
-  exact RowCheck326337.sound (fun j : Fin 31 => Row085From000Test (indexAfter (n := 116) 85 j)) (by checked_rfl)
-
-theorem Row085From000Check : ∀ j : Fin 116, 85 ≤ j.val + 0 → Row085From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 85) Row085From000Tail j hupper
-
-
 theorem Row085From000OK (j : Fin 116) (hupper : 85 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 85).val] = some F ∧
       decodeFlag root block.flags[(Row085From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row085From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 85) (Row085From000Column j) (stored _) (stored _) (Row085From000Shapes[j.val]?.getD shape0) _ _ (Row085From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 85) Row085From000Column rootTree
+    85 0 Row085From000Shapes Row085From000Witnesses Row085From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows080From000
 end
@@ -612,27 +417,13 @@ def Row086From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row086From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row086From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 86) (Row086From000Column j)
-      (stored _) (stored _) (Row086From000Shapes[j.val]?.getD shape0)
-      (Row086From000Witnesses[j.val]?.getD []) (Row086From000[j.val]?.getD ([], [])).1
-
-abbrev Row086From000Claim (j : Fin 116) : Prop := Row086From000Test j = true
-
-theorem Row086From000Tail : ∀ j : Fin 30, Row086From000Claim (indexAfter (n := 116) 86 j) := by
-  exact RowCheck326337.sound (fun j : Fin 30 => Row086From000Test (indexAfter (n := 116) 86 j)) (by checked_rfl)
-
-theorem Row086From000Check : ∀ j : Fin 116, 86 ≤ j.val + 0 → Row086From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 86) Row086From000Tail j hupper
-
-
 theorem Row086From000OK (j : Fin 116) (hupper : 86 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 86).val] = some F ∧
       decodeFlag root block.flags[(Row086From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row086From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 86) (Row086From000Column j) (stored _) (stored _) (Row086From000Shapes[j.val]?.getD shape0) _ _ (Row086From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 86) Row086From000Column rootTree
+    86 0 Row086From000Shapes Row086From000Witnesses Row086From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -647,27 +438,13 @@ def Row087From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row087From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row087From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 87) (Row087From000Column j)
-      (stored _) (stored _) (Row087From000Shapes[j.val]?.getD shape0)
-      (Row087From000Witnesses[j.val]?.getD []) (Row087From000[j.val]?.getD ([], [])).1
-
-abbrev Row087From000Claim (j : Fin 116) : Prop := Row087From000Test j = true
-
-theorem Row087From000Tail : ∀ j : Fin 29, Row087From000Claim (indexAfter (n := 116) 87 j) := by
-  exact RowCheck326337.sound (fun j : Fin 29 => Row087From000Test (indexAfter (n := 116) 87 j)) (by checked_rfl)
-
-theorem Row087From000Check : ∀ j : Fin 116, 87 ≤ j.val + 0 → Row087From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 87) Row087From000Tail j hupper
-
-
 theorem Row087From000OK (j : Fin 116) (hupper : 87 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 87).val] = some F ∧
       decodeFlag root block.flags[(Row087From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row087From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 87) (Row087From000Column j) (stored _) (stored _) (Row087From000Shapes[j.val]?.getD shape0) _ _ (Row087From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 87) Row087From000Column rootTree
+    87 0 Row087From000Shapes Row087From000Witnesses Row087From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows080From000
 end
@@ -690,27 +467,13 @@ def Row088From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row088From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row088From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 88) (Row088From000Column j)
-      (stored _) (stored _) (Row088From000Shapes[j.val]?.getD shape0)
-      (Row088From000Witnesses[j.val]?.getD []) (Row088From000[j.val]?.getD ([], [])).1
-
-abbrev Row088From000Claim (j : Fin 116) : Prop := Row088From000Test j = true
-
-theorem Row088From000Tail : ∀ j : Fin 28, Row088From000Claim (indexAfter (n := 116) 88 j) := by
-  exact RowCheck326337.sound (fun j : Fin 28 => Row088From000Test (indexAfter (n := 116) 88 j)) (by checked_rfl)
-
-theorem Row088From000Check : ∀ j : Fin 116, 88 ≤ j.val + 0 → Row088From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 88) Row088From000Tail j hupper
-
-
 theorem Row088From000OK (j : Fin 116) (hupper : 88 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 88).val] = some F ∧
       decodeFlag root block.flags[(Row088From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row088From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 88) (Row088From000Column j) (stored _) (stored _) (Row088From000Shapes[j.val]?.getD shape0) _ _ (Row088From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 88) Row088From000Column rootTree
+    88 0 Row088From000Shapes Row088From000Witnesses Row088From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -725,27 +488,13 @@ def Row089From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row089From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row089From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 89) (Row089From000Column j)
-      (stored _) (stored _) (Row089From000Shapes[j.val]?.getD shape0)
-      (Row089From000Witnesses[j.val]?.getD []) (Row089From000[j.val]?.getD ([], [])).1
-
-abbrev Row089From000Claim (j : Fin 116) : Prop := Row089From000Test j = true
-
-theorem Row089From000Tail : ∀ j : Fin 27, Row089From000Claim (indexAfter (n := 116) 89 j) := by
-  exact RowCheck326337.sound (fun j : Fin 27 => Row089From000Test (indexAfter (n := 116) 89 j)) (by checked_rfl)
-
-theorem Row089From000Check : ∀ j : Fin 116, 89 ≤ j.val + 0 → Row089From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 89) Row089From000Tail j hupper
-
-
 theorem Row089From000OK (j : Fin 116) (hupper : 89 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 89).val] = some F ∧
       decodeFlag root block.flags[(Row089From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row089From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 89) (Row089From000Column j) (stored _) (stored _) (Row089From000Shapes[j.val]?.getD shape0) _ _ (Row089From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 89) Row089From000Column rootTree
+    89 0 Row089From000Shapes Row089From000Witnesses Row089From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows088From000
 end
@@ -768,27 +517,13 @@ def Row090From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row090From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row090From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 90) (Row090From000Column j)
-      (stored _) (stored _) (Row090From000Shapes[j.val]?.getD shape0)
-      (Row090From000Witnesses[j.val]?.getD []) (Row090From000[j.val]?.getD ([], [])).1
-
-abbrev Row090From000Claim (j : Fin 116) : Prop := Row090From000Test j = true
-
-theorem Row090From000Tail : ∀ j : Fin 26, Row090From000Claim (indexAfter (n := 116) 90 j) := by
-  exact RowCheck326337.sound (fun j : Fin 26 => Row090From000Test (indexAfter (n := 116) 90 j)) (by checked_rfl)
-
-theorem Row090From000Check : ∀ j : Fin 116, 90 ≤ j.val + 0 → Row090From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 90) Row090From000Tail j hupper
-
-
 theorem Row090From000OK (j : Fin 116) (hupper : 90 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 90).val] = some F ∧
       decodeFlag root block.flags[(Row090From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row090From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 90) (Row090From000Column j) (stored _) (stored _) (Row090From000Shapes[j.val]?.getD shape0) _ _ (Row090From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 90) Row090From000Column rootTree
+    90 0 Row090From000Shapes Row090From000Witnesses Row090From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -803,27 +538,13 @@ def Row091From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row091From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row091From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 91) (Row091From000Column j)
-      (stored _) (stored _) (Row091From000Shapes[j.val]?.getD shape0)
-      (Row091From000Witnesses[j.val]?.getD []) (Row091From000[j.val]?.getD ([], [])).1
-
-abbrev Row091From000Claim (j : Fin 116) : Prop := Row091From000Test j = true
-
-theorem Row091From000Tail : ∀ j : Fin 25, Row091From000Claim (indexAfter (n := 116) 91 j) := by
-  exact RowCheck326337.sound (fun j : Fin 25 => Row091From000Test (indexAfter (n := 116) 91 j)) (by checked_rfl)
-
-theorem Row091From000Check : ∀ j : Fin 116, 91 ≤ j.val + 0 → Row091From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 91) Row091From000Tail j hupper
-
-
 theorem Row091From000OK (j : Fin 116) (hupper : 91 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 91).val] = some F ∧
       decodeFlag root block.flags[(Row091From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row091From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 91) (Row091From000Column j) (stored _) (stored _) (Row091From000Shapes[j.val]?.getD shape0) _ _ (Row091From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 91) Row091From000Column rootTree
+    91 0 Row091From000Shapes Row091From000Witnesses Row091From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows088From000
 end
@@ -846,27 +567,13 @@ def Row092From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row092From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row092From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 92) (Row092From000Column j)
-      (stored _) (stored _) (Row092From000Shapes[j.val]?.getD shape0)
-      (Row092From000Witnesses[j.val]?.getD []) (Row092From000[j.val]?.getD ([], [])).1
-
-abbrev Row092From000Claim (j : Fin 116) : Prop := Row092From000Test j = true
-
-theorem Row092From000Tail : ∀ j : Fin 24, Row092From000Claim (indexAfter (n := 116) 92 j) := by
-  exact RowCheck326337.sound (fun j : Fin 24 => Row092From000Test (indexAfter (n := 116) 92 j)) (by checked_rfl)
-
-theorem Row092From000Check : ∀ j : Fin 116, 92 ≤ j.val + 0 → Row092From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 92) Row092From000Tail j hupper
-
-
 theorem Row092From000OK (j : Fin 116) (hupper : 92 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 92).val] = some F ∧
       decodeFlag root block.flags[(Row092From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row092From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 92) (Row092From000Column j) (stored _) (stored _) (Row092From000Shapes[j.val]?.getD shape0) _ _ (Row092From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 92) Row092From000Column rootTree
+    92 0 Row092From000Shapes Row092From000Witnesses Row092From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -881,27 +588,13 @@ def Row093From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row093From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row093From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 93) (Row093From000Column j)
-      (stored _) (stored _) (Row093From000Shapes[j.val]?.getD shape0)
-      (Row093From000Witnesses[j.val]?.getD []) (Row093From000[j.val]?.getD ([], [])).1
-
-abbrev Row093From000Claim (j : Fin 116) : Prop := Row093From000Test j = true
-
-theorem Row093From000Tail : ∀ j : Fin 23, Row093From000Claim (indexAfter (n := 116) 93 j) := by
-  exact RowCheck326337.sound (fun j : Fin 23 => Row093From000Test (indexAfter (n := 116) 93 j)) (by checked_rfl)
-
-theorem Row093From000Check : ∀ j : Fin 116, 93 ≤ j.val + 0 → Row093From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 93) Row093From000Tail j hupper
-
-
 theorem Row093From000OK (j : Fin 116) (hupper : 93 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 93).val] = some F ∧
       decodeFlag root block.flags[(Row093From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row093From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 93) (Row093From000Column j) (stored _) (stored _) (Row093From000Shapes[j.val]?.getD shape0) _ _ (Row093From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 93) Row093From000Column rootTree
+    93 0 Row093From000Shapes Row093From000Witnesses Row093From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows088From000
 end
@@ -924,27 +617,13 @@ def Row094From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row094From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row094From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 94) (Row094From000Column j)
-      (stored _) (stored _) (Row094From000Shapes[j.val]?.getD shape0)
-      (Row094From000Witnesses[j.val]?.getD []) (Row094From000[j.val]?.getD ([], [])).1
-
-abbrev Row094From000Claim (j : Fin 116) : Prop := Row094From000Test j = true
-
-theorem Row094From000Tail : ∀ j : Fin 22, Row094From000Claim (indexAfter (n := 116) 94 j) := by
-  exact RowCheck326337.sound (fun j : Fin 22 => Row094From000Test (indexAfter (n := 116) 94 j)) (by checked_rfl)
-
-theorem Row094From000Check : ∀ j : Fin 116, 94 ≤ j.val + 0 → Row094From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 94) Row094From000Tail j hupper
-
-
 theorem Row094From000OK (j : Fin 116) (hupper : 94 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 94).val] = some F ∧
       decodeFlag root block.flags[(Row094From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row094From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 94) (Row094From000Column j) (stored _) (stored _) (Row094From000Shapes[j.val]?.getD shape0) _ _ (Row094From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 94) Row094From000Column rootTree
+    94 0 Row094From000Shapes Row094From000Witnesses Row094From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -959,27 +638,13 @@ def Row095From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0
 noncomputable def Row095From000Column (j : Fin 116) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-def Row095From000Test (j : Fin 116) : Bool :=
-    checkedMarkGluingCellOK block root (blockIndex 95) (Row095From000Column j)
-      (stored _) (stored _) (Row095From000Shapes[j.val]?.getD shape0)
-      (Row095From000Witnesses[j.val]?.getD []) (Row095From000[j.val]?.getD ([], [])).1
-
-abbrev Row095From000Claim (j : Fin 116) : Prop := Row095From000Test j = true
-
-theorem Row095From000Tail : ∀ j : Fin 21, Row095From000Claim (indexAfter (n := 116) 95 j) := by
-  exact RowCheck326337.sound (fun j : Fin 21 => Row095From000Test (indexAfter (n := 116) 95 j)) (by checked_rfl)
-
-theorem Row095From000Check : ∀ j : Fin 116, 95 ≤ j.val + 0 → Row095From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 95) Row095From000Tail j hupper
-
-
 theorem Row095From000OK (j : Fin 116) (hupper : 95 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 95).val] = some F ∧
       decodeFlag root block.flags[(Row095From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row095From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
-    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 95) (Row095From000Column j) (stored _) (stored _) (Row095From000Shapes[j.val]?.getD shape0) _ _ (Row095From000Check j hupper))
+  FastGluing.row block root stored (blockIndex 95) Row095From000Column rootTree
+    95 0 Row095From000Shapes Row095From000Witnesses Row095From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block327.Rows088From000
 end
