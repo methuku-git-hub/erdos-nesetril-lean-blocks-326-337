@@ -18,14 +18,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 0 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows000Count008
 end
@@ -38,14 +38,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 8 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows008Count008
 end
@@ -58,14 +58,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 16 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows016Count008
 end
@@ -78,14 +78,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 24 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows024Count008
 end
@@ -98,14 +98,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 32 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows032Count008
 end
@@ -118,14 +118,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 40 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows040Count008
 end
@@ -138,14 +138,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 48 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows048Count008
 end
@@ -158,14 +158,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 56 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows056Count008
 end
@@ -178,14 +178,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 64 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows064Count008
 end
@@ -201,14 +201,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 72 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows072Count008
 end
@@ -221,14 +221,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 80 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows080Count008
 end
@@ -241,14 +241,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 88 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows088Count008
 end
@@ -261,14 +261,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 96 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows096Count008
 end
@@ -281,14 +281,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block327.termSlice 104 8 (by decide)
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows104Count008
 end
@@ -303,14 +303,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "49071029295507 -52 22518546229624840;-30939348246287 -51 22518545961189384;62056589000299 -52 22518545959092232;66331116037859 -52 22518545952800776;922861381639 -48 22518545826971712;2638424685121 -47 22518545826971656;1806986449411 -49 22518545824874560;-70133734215597 -52 22518545824874504;-27780471869261 -52 22518545822777352;-7448880337449 -52 22518545820680256;9708390478939 -51 22518545820680200;-18206562096251 -52 22518545818583104;-16826938499845 -51 22518545818583048;-30407264679257 -52 22518545816485896;6253267183893 -52 22518545814388800;32364894187 -43 22518545814388744;-1589374747665 -52 22518545759862792;249856241507 -46 22518545751474184;5758176222201 -52 22518545747279936;-7457043802907 -50 22518545747279880;12390760196801 -50 22518544082141192;2115214088397 -52 22518543813705736;6283722853397 -50 22518543811608584;-3837815246239 -50 22518543805317128;-4350514209139 -50 22518543679488064;-1612577843383 -52 22518543679488008;28113285242251 -52 22518543677390912;-15811869675697 -52 22518543677390856;-4687573171115 -50 22518543675293704;-5650797527677 -51 22518543673196608;1329610692623 -51 22518543673196552;3841295756417 -48 22518543671099456;-50711952082807 -52 22518543671099400;-10534259003207 -51 22518543669002248;6786206432293 -51 22518543666905152;13976102201381 -52 22518543666905096;4511167620069 -52 22518477443039296;-6703439750341 -52 22518477443039233;52015428066445 -52 22518477440942592;18819703190801 -51 22518477440942081;-16877107141369 -52 22518477306724864;8238930323739 -50 22518477306724353;32492116258015 -51 22518477174604288;9717706015935 -52 22518477174603840;-2189931517603 -49 22518477174603784;36511946042149 -52 22518477174603777;-18156591129245 -52 22518477172507136;-25943583346731 -52 22518477172506688;-895235323961 -51 22518477172506632;-14385095992659 -51 22518477172506625;-33772123895531 -52 22518477168312832;17401682333669 -52 22518477168312384;-15500408672245 -52 22518477168312328;-104910788695537 -52 22518477168312321;-16193063579419 -51 22518477166215232;-49726709792197 -52 22518477166215169;52852760468401 -52 22518477164118528;24638924788267 -52 22518477164118080;14625892002691 -52 22518477164118024;26822270343165 -51 22518477164118017;-5884472561745 -50 22518477040386560;8861861672051 -52 22518477040386112;2418250169301 -49 22518477040386056;-10535287046229 -51 22518477040386049;-8124167466119 -51 22518477038289408;12892161683441 -51 22518477038288897;915485240871 -47 22518477034095104;36613747171421 -52 22518477034094593;-41625580998039 -52 22518477031997952;3092476649301 -50 22518477031997504;-16487263780229 -52 22518477031997448;-1307541442597 -49 22518477031997441;25479317577639 -51 22518477029900800;-1667617840023 -50 22518477029900352;3853689638497 -52 22518477029900296;-3520727804847 -49 22518477029900289;-4178295616803 -50 22518477027803200;421253996929 -52 22518477027803137;-381518767019 -50 22518477025706496;109244515105 -50 22518477025705985;10015288401373 -52 22518472946749440;-9377622239945 -50 22518472946745856;-24438771532715 -52 22518472946745345;-6582018219351 -51 22518472944648704;24847951437393 -51 22518472944648193;-12511843207095 -52 22518472938360832;-6524738720017 -52 22518472938357248;-14502803620315 -52 22518472938356737;64775858666209 -52 22518472879636992;-2854453079009 -51 22518472879636481;-41366920058043 -52 22518472877543424;-43307497891989 -52 22518472877539840;22361576730511 -51 22518472877539329;77319691772803 -52 22518472873345536;32784038246097 -51 22518472873345025;-37919592501145 -52 22518472871251968;-3601989091695 -51 22518472871248384;-43620738386839 -50 22518472871247873;86425935597353 -52 22518472869151232;63633509866153 -52 22518472869150721;6611916584539 -52 22518472745419264;4310100627791 -51 22518472745418753;-14829518457845 -52 22518472737034240;-29167028172849 -52 22518472737030656;-18936235547667 -51 22518472737030145;23642635294915 -52 22518472734937088;40677621593131 -52 22518472734933504;-11485213117585 -50 22518472734932993;1845415116739 -48 22518472730739200;-5454830882969 -52 22518472730738689;-9762229587351 -52 22518443083300865;20495327055945 -52 22518443081203713;10261126333051 -52 22518442680648192;18390751984579 -52 22518442680647688;-12658483392599 -51 22518442680647681;52370283996257 -52 22518442678551040;25743581762855 -52 22518442678550536;19042123624835 -51 22518442678550529;-8193180886911 -50 22518442672259080;-14908931007795 -52 22518442672259073;10320057496317 -52 22518442668064832;9753601969483 -51 22518442668064769;-12783086654061 -51 22518442665968128;19462710970593 -52 22518442665967624;-17483753049727 -52 22518442665967617;-9205682883527 -51 22518408585150976;31540490223799 -52 22518408585150472;18008049962145 -51 22518408583053376;62503048734109 -52 22518408515944512;-14105873710631 -51 22518408515944456;11323285774481 -52 22518408513847304;-4617878765595 -52 22518408320909824;-33604563989895 -52 22518408320909320;9374582455097 -50 22518408314618368;8225968209419 -51 22518408314617920;8786531190473 -52 22518408314617864;2198200911511 -52 22518408312521216;3812488986345 -49 22518408312520712;13646250065421 -52 22518408308326464;-24332091981611 -52 22518408308326408;-7498160214593 -51 22518408306229760;14429579663 -44 22518408306229256;-2006558319529 -48 22518399995216384;-8737330472755 -51 22518399995215936;10706327503185 -51 22518399993118784;35535896844585 -52 22518399928107520;-57416818124901 -52 22518399928107072;-3257003308941 -51 22518399926009920;6696877087067 -49 22518399923912768;21803371947887 -52 22518399730975232;-2146434324241 -50 22518399730974784;-8712742113963 -52 22518399726780928;25457119365711 -52 22518399726780480;29106767643467 -52 22518399724683776;-16982829704583 -52 22518399724683328;3027389545339 -51 22518399722586624;-55699658647741 -52 22518399722586176;7517616229231 -51 22518399718391872;-19338074979701 -52 22518399716295168;4874468600627 -52 22518399716294720;26848418477825 -52 22518395905769480;-9005571025463 -50 22518395704442944;9920604967119 -52 22518395704442888;-11265324004413 -50 22518395700248584;10316192726489 -50 22518395698151488;10146804833851 -51 22518395698151432;105365133279209 -52 22518395637334024;-3534610658439 -50 22518395631042624;-20451677376121 -51 22518395631042568;-119940297254809 -52 22518395436007432;14599264324135 -51 22518395429716032;-5658538409929 -51 22518395429715976;4584756622669 -52 22518395427618824;5608701036463 -50 22518395421327368;21867283547915 -52 22518133707244032;11477027115813 -51 22518133707243528;12604378937019 -51 22518133705146880;36895871668157 -51 22518133705146432;-10191935602059 -49 22518133638038016;-66340986355161 -51 22518133638037568;-111448857901777 -52 22518133638037512;36900645276285 -52 22518133635940864;38046400567073 -51 22518133635940360;5217453480097 -50 22518133505917440;15033015038807 -52 22518133505916992;21608521995471 -52 22518133505916936;-4121093994227 -51 22518133503820288;907286239045 -51 22518133503819840;-52806948749697 -52 22518133501723136;-52504622754943 -52 22518133501722688;1606041389181 -52 22518133501722632;-7082661589791 -51 22518133499625984;998948747467 -49 22518133499625480;19572861539057 -52 22518133497528832;20979897084187 -52 22518133497528384;-36570049080317 -52 22518133436711424;39170941806931 -52 22518133436710976;6946444619415 -49 22518133436710920;10051904138121 -51 22518133434614272;-38635577068247 -51 22518133434613768;-12587790802635 -52 22518133430419968;19564475521707 -52 22518133430419520;-4013821483467 -51 22518133430419464;29125355561975 -52 22518133428322816;21382075118605 -52 22518133428322312;-4453757516219 -50 22518125050200576;-117255407750553 -52 22518125050200128;-34547832640845 -52 22518125046006272;46223140743481 -52 22518125046005824;-5707543254501 -50 22518124915986432;-3117076739741 -51 22518124915982848;38008531656645 -50 22518124915982400;-11521794033241 -52 22518124913885696;-13254024985217 -49 22518124913885248;1326307524595 -49 22518124911792128;-12912050050897 -51 22518124911788544;4394572643463 -51 22518124911788096;16008650221869 -52 22518124907597824;19856419004071 -52 22518124907594240;1662212494747 -50 22518124907593792;-1145436453783 -50 22518124844683264;-83285287440069 -52 22518124844679680;-95280787994557 -52 22518124844679232;2684088869209 -52 22518124840488960;17090152329665 -51 22518124840485376;82392427363123 -52 22518124840484928;4992212464765 -51 22518124838388224;16684559345465 -52 22518124838387776;3136394837347 -51 22518064985669696;42928214584233 -52 22518064851451968;-51635114076405 -52 22518064849354816;-3124311927211 -51 22518064847257664;-20097863012027 -52 22518064717234688;-30543498029223 -51 22518064717234240;-9855479706741 -50 22518064713040384;-33236177118819 -52 22518064713039936;6058491255021 -48 22518064710942784;-11185063536277 -52 22518064708846080;1105561654723 -51 22518064708845632;-5410902351975 -52 18014430929355272;32489726939799 -51 18014430929354824;7612092862669 -49 18014430929354768;58223236847823 -52 18014430929354761;385692414108679 -52 18014430929354760;14795833604297 -52 18014430862246408;-266313885532645 -52 18014430862245960;-341276483549071 -52 18014430862245904;-9877556174627 -49 18014430862245897;-93633247562387 -50 18014430862245896;29398446908121 -52 18014430860149256;-19472745442499 -50 18014430860148808;122387309602815 -52 18014430860148752;34372660226313 -51 18014430860148745;80759755294303 -49 18014430860148744;-17398583384691 -52 18014430728028736;6287028667413 -50 18014430728028680;6942719002783 -52 18014430728028288;68398048613257 -51 18014430728028232;-54766192263487 -52 18014430728028225;-306673950515695 -52 18014430728028224;23957841716051 -51 18014430728028176;15191762231415 -52 18014430728028169;9842024886693 -50 18014430728028168;-9690297022311 -51 18014430725931584;-18062588778355 -51 18014430725931528;-11349900911973 -50 18014430725931136;37905963511295 -52 18014430725931080;89261460647815 -52 18014430725931073;8088834351411 -52 18014430725931072;-35285560684235 -51 18014430725931024;-4126988629117 -52 18014430725931017;-445911708410735 -52 18014430725931016;-49783144916155 -52 18014430723834376;-97778575982715 -52 18014430723833928;13883059507535 -50 18014430723833872;-10203724901171 -50 18014430723833865;-137036184497997 -52 18014430723833864;11034277615123 -51 18014430721737280;8960835497933 -50 18014430721737224;-106475967285 -47 18014430721736832;74765047085231 -52 18014430721736776;2947871757885 -51 18014430721736769;12469584161171 -48 18014430721736768;10967392603241 -51 18014430721736720;-2294473145229 -51 18014430721736713;83748554787581 -51 18014430721736712"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource327Rows112Count004
 end
